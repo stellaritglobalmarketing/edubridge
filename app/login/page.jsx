@@ -77,7 +77,7 @@ function LoginPageInner() {
       </header>
 
       <div className="relative z-10 flex-1 flex items-center justify-center px-4 py-12">
-        <div className="w-full max-w-md eb-card p-8">
+        <div className="w-full max-w-md eb-card p-5 sm:p-8">
           <div className="relative z-10">
             <div className="flex justify-center mb-6">
               <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-gold-200 to-gold-400 flex items-center justify-center shadow-gold-glow">
@@ -93,7 +93,7 @@ function LoginPageInner() {
               <div className="mt-8 space-y-4">
                 <div className="flex gap-2">
                   <div className="flex items-center px-3 rounded-xl border-2 border-cream-300 bg-cream-50 text-sm font-bold text-forest-800">+91</div>
-                  <input value={phone} onChange={e => setPhone(e.target.value.replace(/\D/g,'').slice(0,10))} onKeyDown={e => e.key === 'Enter' && !loading && sendOtp()} placeholder="98765 43210" inputMode="numeric" className="flex-1 h-12 px-4 rounded-xl border-2 border-cream-300 bg-white/80 text-base font-semibold text-forest-900 focus:outline-none focus:border-forest-600 transition" />
+                  <input value={phone} onChange={e => setPhone(e.target.value.replace(/\D/g,'').slice(0,10))} onKeyDown={e => e.key === 'Enter' && !loading && sendOtp()} placeholder="98765 43210" inputMode="numeric" className="flex-1 min-w-0 w-full h-12 px-4 rounded-xl border-2 border-cream-300 bg-white/80 text-base font-semibold text-forest-900 focus:outline-none focus:border-forest-600 transition" />
                 </div>
                 <button onClick={sendOtp} disabled={loading} className="eb-btn-primary w-full disabled:opacity-50 disabled:cursor-not-allowed py-3.5">
                   {loading ? <Loader2 className="w-4 h-4 animate-spin" /> : 'Send OTP'}

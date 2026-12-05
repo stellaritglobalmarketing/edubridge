@@ -402,24 +402,33 @@ function Testimonials() {
           <h2 className="font-black tracking-tight" style={{ color: '#1a1a1a', fontSize: 'clamp(2.25rem, 4vw, 3rem)' }}>What aspirants tell us.</h2>
         </div>
         <div className="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-5">
-          {items.map((t, i) => (
-            <div key={i} className="eb-card p-7 lg:p-8 relative overflow-hidden">
-              <div className="relative z-10">
-                <Quote className="w-14 h-14 text-gold-300/60 mb-3" strokeWidth={1.5} />
-                <p className="text-base lg:text-lg leading-relaxed font-semibold" style={{ color: '#1a1a1a' }}>{t.quote}</p>
-                <div className="mt-6 pt-5 border-t border-cream-300 flex items-end justify-between gap-3">
-                  <div>
-                    <p className="font-extrabold text-forest-950">{t.name}</p>
-                    <p className="text-xs text-forest-700/70 font-semibold">{t.exam}</p>
-                  </div>
-                  <span className="eb-pill eb-pill-gold text-xs">{t.delta}</span>
-                </div>
-              </div>
-            </div>
-          ))}
+          {items.map((t, i) => <TestimonialCard key={i} t={t} />)}
         </div>
       </div>
     </section>
+  )
+}
+
+function TestimonialCard({ t }) {
+  const [open, setOpen] = useState(false)
+  const long = t.quote.length > 90
+  return (
+    <div className="eb-card p-4 md:p-6 flex flex-col h-full min-w-0">
+      <Quote className="w-6 h-6 md:w-8 md:h-8 text-gold-400 mb-2 md:mb-3 flex-shrink-0" strokeWidth={1.75} />
+      <p className={`text-sm md:text-base leading-relaxed text-forest-950 break-words ${open ? '' : 'line-clamp-4 md:line-clamp-none'}`}>“{t.quote}”</p>
+      {long && (
+        <button type="button" onClick={() => setOpen(o => !o)} className="md:hidden self-start mt-1 text-xs font-bold text-forest-700 underline underline-offset-2">
+          {open ? 'Read less' : 'Read more'}
+        </button>
+      )}
+      <div className="mt-auto pt-4">
+        <div className="pt-3 border-t border-cream-300">
+          <p className="font-bold text-sm md:text-base text-forest-950 truncate">{t.name}</p>
+          <p className="text-[11px] md:text-xs text-forest-700/70 font-medium leading-snug">{t.exam}</p>
+          <span className="inline-block mt-2 text-[11px] md:text-xs font-bold text-gold-700 bg-gold-50 border border-gold-200 rounded-md px-2 py-0.5">{t.delta}</span>
+        </div>
+      </div>
+    </div>
   )
 }
 
