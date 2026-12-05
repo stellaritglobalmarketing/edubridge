@@ -1,0 +1,3602 @@
+[
+ {
+  "id": "neet-2018-1",
+  "year": 2018,
+  "number": 1,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The volume (V) of a monatomic gas varies with its temperature (T), as shown in the graph (a straight line through the origin on a V–T graph; the gas goes from state A to state B along it). The ratio of work done by the gas, to the heat absorbed by it, when it undergoes a change from state A to state B, is",
+  "options": [
+   "1/3",
+   "2/3",
+   "2/5",
+   "2/7"
+  ],
+  "correctAnswer": 2,
+  "explanation": "V ∝ T ⇒ isobaric process. W/Q = nRΔT/(nCpΔT) = R/(5R/2) = 2/5.",
+  "topic": "Thermodynamics",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-2",
+  "year": 2018,
+  "number": 2,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The fundamental frequency in an open organ pipe is equal to the third harmonic of a closed organ pipe. If the length of the closed organ pipe is 20 cm, the length of the open organ pipe is",
+  "options": [
+   "12.5 cm",
+   "8 cm",
+   "13.2 cm",
+   "16 cm"
+  ],
+  "correctAnswer": 2,
+  "explanation": "v/2L' = 3v/(4×20) ⇒ L' = 40/3 ≈ 13.3 cm (13.2 cm).",
+  "topic": "Waves",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-3",
+  "year": 2018,
+  "number": 3,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "At what temperature will the rms speed of oxygen molecules become just sufficient for escaping from the Earth's atmosphere? (Given: Mass of oxygen molecule (m) = 2.76 × 10⁻²⁶ kg, Boltzmann's constant k_B = 1.38 × 10⁻²³ J K⁻¹)",
+  "options": [
+   "5.016 × 10⁴ K",
+   "8.360 × 10⁴ K",
+   "2.508 × 10⁴ K",
+   "1.254 × 10⁴ K"
+  ],
+  "correctAnswer": 1,
+  "explanation": "√(3kT/m) = 11.2 km/s ⇒ T = m v²/3k = 2.76×10⁻²⁶ × 1.2544×10⁸ / (4.14×10⁻²³) ≈ 8.36×10⁴ K.",
+  "topic": "Kinetic Theory",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-4",
+  "year": 2018,
+  "number": 4,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The efficiency of an ideal heat engine working between the freezing point and boiling point of water, is",
+  "options": [
+   "6.25%",
+   "20%",
+   "26.8%",
+   "12.5%"
+  ],
+  "correctAnswer": 2,
+  "explanation": "η = 1 − 273/373 = 100/373 ≈ 26.8%.",
+  "topic": "Thermodynamics",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-5",
+  "year": 2018,
+  "number": 5,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A carbon resistor of (47 ± 4.7) kΩ is to be marked with rings of different colours for its identification. The colour code sequence will be",
+  "options": [
+   "Yellow – Green – Violet – Gold",
+   "Yellow – Violet – Orange – Silver",
+   "Violet – Yellow – Orange – Silver",
+   "Green – Orange – Violet – Gold"
+  ],
+  "correctAnswer": 1,
+  "explanation": "47 × 10³ Ω: 4 = Yellow, 7 = Violet, ×10³ = Orange; ±10% = Silver.",
+  "topic": "Current Electricity",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-6",
+  "year": 2018,
+  "number": 6,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A set of 'n' equal resistors, of value 'R' each, are connected in series to a battery of emf 'E' and internal resistance 'R'. The current drawn is I. Now, the 'n' resistors are connected in parallel to the same battery. Then the current drawn from battery becomes 10 I. The value of 'n' is",
+  "options": [
+   "20",
+   "11",
+   "10",
+   "9"
+  ],
+  "correctAnswer": 2,
+  "explanation": "I = E/(nR + R); 10I = E/(R/n + R) ⇒ 10/(n+1) = n/(n+1) ⇒ n = 10.",
+  "topic": "Current Electricity",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-7",
+  "year": 2018,
+  "number": 7,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A battery consists of a variable number 'n' of identical cells (having internal resistance 'r' each) which are connected in series. The terminals of the battery are short-circuited and the current I is measured. Which of the graphs shows the correct relationship between I and n?",
+  "options": [
+   "I rises with n and saturates (concave curve)",
+   "I increases linearly with n (straight line through origin)",
+   "I is constant, independent of n (horizontal line)",
+   "I increases with n at an increasing rate (convex curve)"
+  ],
+  "correctAnswer": 2,
+  "explanation": "I = nE/(nr) = E/r, independent of n ⇒ horizontal line.",
+  "topic": "Current Electricity",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-8",
+  "year": 2018,
+  "number": 8,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "Unpolarised light is incident from air on a plane surface of a material of refractive index 'μ'. At a particular angle of incidence 'i', it is found that the reflected and refracted rays are perpendicular to each other. Which of the following options is correct for this situation?",
+  "options": [
+   "i = sin⁻¹(1/μ)",
+   "Reflected light is polarised with its electric vector perpendicular to the plane of incidence",
+   "Reflected light is polarised with its electric vector parallel to the plane of incidence",
+   "i = tan⁻¹(1/μ)"
+  ],
+  "correctAnswer": 1,
+  "explanation": "This is Brewster's angle (tan i = μ); the reflected light is plane polarised with E perpendicular to the plane of incidence.",
+  "topic": "Wave Optics",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-9",
+  "year": 2018,
+  "number": 9,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "In Young's double slit experiment the separation d between the slits is 2 mm, the wavelength λ of the light used is 5896 Å and distance D between the screen and slits is 100 cm. It is found that the angular width of the fringes is 0.20°. To increase the fringe angular width to 0.21° (with same λ and D) the separation between the slits needs to be changed to",
+  "options": [
+   "2.1 mm",
+   "1.9 mm",
+   "1.8 mm",
+   "1.7 mm"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Angular width = λ/d ∝ 1/d ⇒ d' = 2 × 0.20/0.21 ≈ 1.9 mm.",
+  "topic": "Wave Optics",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-10",
+  "year": 2018,
+  "number": 10,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "An astronomical refracting telescope will have large angular magnification and high angular resolution, when it has an objective lens of",
+  "options": [
+   "large focal length and large diameter",
+   "large focal length and small diameter",
+   "small focal length and large diameter",
+   "small focal length and small diameter"
+  ],
+  "correctAnswer": 0,
+  "explanation": "M = f₀/fₑ needs large f₀; resolving power ∝ D needs large aperture.",
+  "topic": "Ray Optics",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-11",
+  "year": 2018,
+  "number": 11,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The ratio of kinetic energy to the total energy of an electron in a Bohr orbit of the hydrogen atom, is",
+  "options": [
+   "2 : –1",
+   "1 : –1",
+   "1 : 1",
+   "1 : –2"
+  ],
+  "correctAnswer": 1,
+  "explanation": "In a Bohr orbit KE = −E (total energy) ⇒ KE : E = 1 : −1.",
+  "topic": "Atoms",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-12",
+  "year": 2018,
+  "number": 12,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "An electron of mass m with an initial velocity V⃗ = V₀ î (V₀ > 0) enters an electric field E⃗ = −E₀ î (E₀ = constant > 0) at t = 0. If λ₀ is its de-Broglie wavelength initially, then its de-Broglie wavelength at time t is",
+  "options": [
+   "λ₀ t",
+   "λ₀ (1 + eE₀t/(mV₀))",
+   "λ₀ / (1 + eE₀t/(mV₀))",
+   "λ₀"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Force on electron = +eE₀ î, so v = V₀ + eE₀t/m. λ = h/mv = λ₀/(1 + eE₀t/(mV₀)).",
+  "topic": "Dual Nature of Matter",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-13",
+  "year": 2018,
+  "number": 13,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "For a radioactive material, half-life is 10 minutes. If initially there are 600 number of nuclei, the time taken (in minutes) for the disintegration of 450 nuclei is",
+  "options": [
+   "30",
+   "10",
+   "20",
+   "15"
+  ],
+  "correctAnswer": 2,
+  "explanation": "150 remain = 600/4 ⇒ 2 half-lives = 20 min.",
+  "topic": "Nuclei",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-14",
+  "year": 2018,
+  "number": 14,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "When the light of frequency 2ν₀ (where ν₀ is threshold frequency), is incident on a metal plate, the maximum velocity of electrons emitted is v₁. When the frequency of the incident radiation is increased to 5ν₀, the maximum velocity of electrons emitted from the same plate is v₂. The ratio of v₁ to v₂ is",
+  "options": [
+   "4 : 1",
+   "1 : 4",
+   "1 : 2",
+   "2 : 1"
+  ],
+  "correctAnswer": 2,
+  "explanation": "½mv₁² = hν₀, ½mv₂² = 4hν₀ ⇒ v₁ : v₂ = 1 : 2.",
+  "topic": "Dual Nature of Matter",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-15",
+  "year": 2018,
+  "number": 15,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "In the circuit shown in the figure (common-emitter transistor: base resistor R_B = 500 kΩ from input V_i, collector resistor R_C = 4 kΩ to a 20 V supply, emitter grounded), the input voltage V_i is 20 V, V_BE = 0 and V_CE = 0. The values of I_B, I_C and β are given by",
+  "options": [
+   "I_B = 20 μA, I_C = 5 mA, β = 250",
+   "I_B = 25 μA, I_C = 5 mA, β = 200",
+   "I_B = 40 μA, I_C = 10 mA, β = 250",
+   "I_B = 40 μA, I_C = 5 mA, β = 125"
+  ],
+  "correctAnswer": 3,
+  "explanation": "I_B = 20 V/500 kΩ = 40 μA; I_C = 20 V/4 kΩ = 5 mA; β = 5 mA/40 μA = 125.",
+  "topic": "Semiconductor Electronics",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-16",
+  "year": 2018,
+  "number": 16,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "In a p-n junction diode, change in temperature due to heating",
+  "options": [
+   "does not affect resistance of p-n junction",
+   "affects only forward resistance",
+   "affects only reverse resistance",
+   "affects the overall V – I characteristics of p-n junction"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Heating changes carrier concentration, so both forward and reverse behaviour (whole V–I curve) change.",
+  "topic": "Semiconductor Electronics",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-17",
+  "year": 2018,
+  "number": 17,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "In the combination of the following gates (A and B are each fed through a NOT gate into two AND gates, one AND gets A with B̄ and the other gets Ā with B; their outputs go to an OR gate) the output Y can be written in terms of inputs A and B as",
+  "options": [
+   "(A·B)‾ + A·B",
+   "A·B̄ + Ā·B",
+   "(A·B)‾",
+   "(A + B)‾"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Y = A·B̄ + Ā·B (XOR).",
+  "topic": "Semiconductor Electronics",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-18",
+  "year": 2018,
+  "number": 18,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "An em wave is propagating in a medium with a velocity V⃗ = V î. The instantaneous oscillating electric field of this em wave is along +y axis. Then the direction of oscillating magnetic field of the em wave will be along",
+  "options": [
+   "–y direction",
+   "+z direction",
+   "–z direction",
+   "–x direction"
+  ],
+  "correctAnswer": 1,
+  "explanation": "E × B must be along +x: ĵ × k̂ = î ⇒ B along +z.",
+  "topic": "Electromagnetic Waves",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-19",
+  "year": 2018,
+  "number": 19,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The refractive index of the material of a prism is √2 and the angle of the prism is 30°. One of the two refracting surfaces of the prism is made a mirror inwards, by silver coating. A beam of monochromatic light entering the prism from the other face will retrace its path (after reflection from the silvered surface) if its angle of incidence on the prism is",
+  "options": [
+   "30°",
+   "45°",
+   "60°",
+   "zero"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Ray must hit silvered face normally ⇒ r = A = 30°. sin i = √2 sin 30° = 1/√2 ⇒ i = 45°.",
+  "topic": "Ray Optics",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-20",
+  "year": 2018,
+  "number": 20,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "An object is placed at a distance of 40 cm from a concave mirror of focal length 15 cm. If the object is displaced through a distance of 20 cm towards the mirror, the displacement of the image will be",
+  "options": [
+   "30 cm towards the mirror",
+   "36 cm away from the mirror",
+   "30 cm away from the mirror",
+   "36 cm towards the mirror"
+  ],
+  "correctAnswer": 1,
+  "explanation": "u = −40: v = −24 cm. u = −20: 1/v = −1/15 + 1/20 ⇒ v = −60 cm. Image moves 36 cm away from the mirror.",
+  "topic": "Ray Optics",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-21",
+  "year": 2018,
+  "number": 21,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The magnetic potential energy stored in a certain inductor is 25 mJ, when the current in the inductor is 60 mA. This inductor is of inductance",
+  "options": [
+   "1.389 H",
+   "138.88 H",
+   "0.138 H",
+   "13.89 H"
+  ],
+  "correctAnswer": 3,
+  "explanation": "L = 2U/I² = 0.05/(0.06)² = 13.89 H.",
+  "topic": "Electromagnetic Induction",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-22",
+  "year": 2018,
+  "number": 22,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "An electron falls from rest through a vertical distance h in a uniform and vertically upward directed electric field E. The direction of electric field is now reversed, keeping its magnitude the same. A proton is allowed to fall from rest in it through the same vertical distance h. The time of fall of the electron, in comparison to the time of fall of the proton is",
+  "options": [
+   "10 times greater",
+   "5 times greater",
+   "smaller",
+   "equal"
+  ],
+  "correctAnswer": 2,
+  "explanation": "t = √(2h/a), a = eE/m (+g); the electron's acceleration is far larger (smaller mass), so its time is smaller.",
+  "topic": "Electrostatics",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-23",
+  "year": 2018,
+  "number": 23,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The electrostatic force between the metal plates of an isolated parallel plate capacitor C having a charge Q and area A, is",
+  "options": [
+   "proportional to the square root of the distance between the plates",
+   "linearly proportional to the distance between the plates",
+   "independent of the distance between the plates",
+   "inversely proportional to the distance between the plates"
+  ],
+  "correctAnswer": 2,
+  "explanation": "F = Q²/(2Aε₀), independent of d.",
+  "topic": "Capacitance",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-24",
+  "year": 2018,
+  "number": 24,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A tuning fork is used to produce resonance in a glass tube. The length of the air column in this tube can be adjusted by a variable piston. At room temperature of 27°C two successive resonances are produced at 20 cm and 73 cm of column length. If the frequency of the tuning fork is 320 Hz, the velocity of sound in air at 27°C is",
+  "options": [
+   "350 m/s",
+   "339 m/s",
+   "330 m/s",
+   "300 m/s"
+  ],
+  "correctAnswer": 1,
+  "explanation": "λ/2 = 73 − 20 = 53 cm ⇒ v = 320 × 1.06 = 339 m/s.",
+  "topic": "Waves",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-25",
+  "year": 2018,
+  "number": 25,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A pendulum is hung from the roof of a sufficiently high building and is moving freely to and fro like a simple harmonic oscillator. The acceleration of the bob of the pendulum is 20 m/s² at a distance of 5 m from the mean position. The time period of oscillation is",
+  "options": [
+   "2 s",
+   "π s",
+   "2π s",
+   "1 s"
+  ],
+  "correctAnswer": 1,
+  "explanation": "ω² = a/x = 4 ⇒ ω = 2 rad/s ⇒ T = 2π/ω = π s.",
+  "topic": "Oscillations",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-26",
+  "year": 2018,
+  "number": 26,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A metallic rod of mass per unit length 0.5 kg m⁻¹ is lying horizontally on a smooth inclined plane which makes an angle of 30° with the horizontal. The rod is not allowed to slide down by flowing a current through it when a magnetic field of induction 0.25 T is acting on it in the vertical direction. The current flowing in the rod to keep it stationary is",
+  "options": [
+   "14.76 A",
+   "5.98 A",
+   "7.14 A",
+   "11.32 A"
+  ],
+  "correctAnswer": 3,
+  "explanation": "BIl cos 30° = mg sin 30° ⇒ I = (m/l) g tan 30°/B = 0.5 × 9.8 × 0.577/0.25 ≈ 11.32 A.",
+  "topic": "Moving Charges and Magnetism",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-27",
+  "year": 2018,
+  "number": 27,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A thin diamagnetic rod is placed vertically between the poles of an electromagnet. When the current in the electromagnet is switched on, then the diamagnetic rod is pushed up, out of the horizontal magnetic field. Hence the rod gains gravitational potential energy. The work required to do this comes from",
+  "options": [
+   "the lattice structure of the material of the rod",
+   "the magnetic field",
+   "the current source",
+   "the induced electric field due to the changing magnetic field"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The energy is ultimately supplied by the current source driving the electromagnet.",
+  "topic": "Magnetism and Matter",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-28",
+  "year": 2018,
+  "number": 28,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "An inductor 20 mH, a capacitor 100 μF and a resistor 50 Ω are connected in series across a source of emf, V = 10 sin 314 t. The power loss in the circuit is",
+  "options": [
+   "2.74 W",
+   "0.43 W",
+   "0.79 W",
+   "1.13 W"
+  ],
+  "correctAnswer": 2,
+  "explanation": "X_L = 6.28 Ω, X_C = 31.85 Ω, Z² = 50² + 25.57² ≈ 3154. P = V_rms² R/Z² = 50 × 50/3154 ≈ 0.79 W.",
+  "topic": "Alternating Current",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-29",
+  "year": 2018,
+  "number": 29,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "Current sensitivity of a moving coil galvanometer is 5 div/mA and its voltage sensitivity (angular deflection per unit voltage applied) is 20 div/V. The resistance of the galvanometer is",
+  "options": [
+   "250 Ω",
+   "25 Ω",
+   "40 Ω",
+   "500 Ω"
+  ],
+  "correctAnswer": 0,
+  "explanation": "R = current sensitivity/voltage sensitivity = 5000 div/A ÷ 20 div/V = 250 Ω.",
+  "topic": "Moving Charges and Magnetism",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-30",
+  "year": 2018,
+  "number": 30,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A body initially at rest and sliding along a frictionless track from a height h (as shown in the figure) just completes a vertical circle of diameter AB = D. The height h is equal to",
+  "options": [
+   "7D/5",
+   "D",
+   "3D/2",
+   "5D/4"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Just completing the loop needs v² = 5gR at the bottom ⇒ h = 5R/2 = 5D/4.",
+  "topic": "Work, Energy and Power",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-31",
+  "year": 2018,
+  "number": 31,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "Three objects, A : (a solid sphere), B : (a thin circular disk) and C : (a circular ring), each have the same mass M and radius R. They all spin with the same angular speed ω about their own symmetry axes. The amounts of work (W) required to bring them to rest, would satisfy the relation",
+  "options": [
+   "W_B > W_A > W_C",
+   "W_A > W_B > W_C",
+   "W_C > W_B > W_A",
+   "W_A > W_C > W_B"
+  ],
+  "correctAnswer": 2,
+  "explanation": "W = ½Iω²; I: ring (MR²) > disc (MR²/2) > sphere (2MR²/5) ⇒ W_C > W_B > W_A.",
+  "topic": "Rotational Motion",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-32",
+  "year": 2018,
+  "number": 32,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A moving block having mass m, collides with another stationary block having mass 4m. The lighter block comes to rest after collision. When the initial velocity of the lighter block is v, then the value of coefficient of restitution (e) will be",
+  "options": [
+   "0.8",
+   "0.25",
+   "0.5",
+   "0.4"
+  ],
+  "correctAnswer": 1,
+  "explanation": "mv = 4m v₂ ⇒ v₂ = v/4; e = (v₂ − 0)/v = 0.25.",
+  "topic": "Work, Energy and Power",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-33",
+  "year": 2018,
+  "number": 33,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "Which one of the following statements is incorrect?",
+  "options": [
+   "Frictional force opposes the relative motion.",
+   "Limiting value of static friction is directly proportional to normal reaction.",
+   "Rolling friction is smaller than sliding friction.",
+   "Coefficient of sliding friction has dimensions of length."
+  ],
+  "correctAnswer": 3,
+  "explanation": "Coefficient of friction is a ratio of forces, so it is dimensionless.",
+  "topic": "Laws of Motion",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-34",
+  "year": 2018,
+  "number": 34,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A toy car with charge q moves on a frictionless horizontal plane surface under the influence of a uniform electric field E⃗. Due to the force qE⃗, its velocity increases from 0 to 6 m/s in one second duration. At that instant the direction of the field is reversed. The car continues to move for two more seconds under the influence of this field. The average velocity and the average speed of the toy car between 0 to 3 seconds are respectively",
+  "options": [
+   "1 m/s, 3.5 m/s",
+   "1 m/s, 3 m/s",
+   "2 m/s, 4 m/s",
+   "1.5 m/s, 3 m/s"
+  ],
+  "correctAnswer": 1,
+  "explanation": "a = 6 m/s². 0–1 s: 3 m; 1–2 s: decelerates to rest, 3 m; 2–3 s: 3 m back. Displacement 3 m, distance 9 m ⇒ 1 m/s and 3 m/s.",
+  "topic": "Kinematics",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-35",
+  "year": 2018,
+  "number": 35,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A block of mass m is placed on a smooth inclined wedge ABC of inclination θ as shown in the figure. The wedge is given an acceleration 'a' towards the right. The relation between a and θ for the block to remain stationary on the wedge is",
+  "options": [
+   "a = g cos θ",
+   "a = g/sin θ",
+   "a = g/cosec θ",
+   "a = g tan θ"
+  ],
+  "correctAnswer": 3,
+  "explanation": "In the wedge frame: ma cos θ = mg sin θ ⇒ a = g tan θ.",
+  "topic": "Laws of Motion",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-36",
+  "year": 2018,
+  "number": 36,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The moment of the force, F⃗ = 4î + 5ĵ − 6k̂ at (2, 0, −3), about the point (2, −2, −2), is given by",
+  "options": [
+   "−7î − 8ĵ − 4k̂",
+   "−4î − ĵ − 8k̂",
+   "−8î − 4ĵ − 7k̂",
+   "−7î − 4ĵ − 8k̂"
+  ],
+  "correctAnswer": 3,
+  "explanation": "r = (0, 2, −1). r × F = (2·(−6) − (−1)·5) î − (0·(−6) − (−1)·4) ĵ + (0·5 − 2·4) k̂ = −7î − 4ĵ − 8k̂.",
+  "topic": "Rotational Motion",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-37",
+  "year": 2018,
+  "number": 37,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A student measured the diameter of a small steel ball using a screw gauge of least count 0.001 cm. The main scale reading is 5 mm and zero of circular scale division coincides with 25 divisions above the reference level. If screw gauge has a zero error of −0.004 cm, the correct diameter of the ball is",
+  "options": [
+   "0.053 cm",
+   "0.525 cm",
+   "0.521 cm",
+   "0.529 cm"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Reading = 0.5 + 25 × 0.001 = 0.525 cm; correct = 0.525 − (−0.004) = 0.529 cm.",
+  "topic": "Units and Measurements",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-38",
+  "year": 2018,
+  "number": 38,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A solid sphere is rotating freely about its symmetry axis in free space. The radius of the sphere is increased keeping its mass same. Which of the following physical quantities would remain constant for the sphere?",
+  "options": [
+   "Rotational kinetic energy",
+   "Moment of inertia",
+   "Angular velocity",
+   "Angular momentum"
+  ],
+  "correctAnswer": 3,
+  "explanation": "No external torque ⇒ angular momentum is conserved.",
+  "topic": "Rotational Motion",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-39",
+  "year": 2018,
+  "number": 39,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The kinetic energies of a planet in an elliptical orbit about the Sun, at positions A, B and C are K_A, K_B and K_C, respectively. AC is the major axis and SB is perpendicular to AC at the position of the Sun S as shown in the figure (S is near A). Then",
+  "options": [
+   "K_B < K_A < K_C",
+   "K_A > K_B > K_C",
+   "K_A < K_B < K_C",
+   "K_B > K_A > K_C"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Speed is greatest nearest the Sun (A, perihelion) and least farthest (C) ⇒ K_A > K_B > K_C.",
+  "topic": "Gravitation",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-40",
+  "year": 2018,
+  "number": 40,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "If the mass of the Sun were ten times smaller and the universal gravitational constant were ten times larger in magnitude, which of the following is not correct?",
+  "options": [
+   "Time period of a simple pendulum on the Earth would decrease.",
+   "Walking on the ground would become more difficult.",
+   "Raindrops will fall faster.",
+   "'g' on the Earth will not change."
+  ],
+  "correctAnswer": 3,
+  "explanation": "g = GM_E/R² depends on G (not the Sun's mass), so g becomes 10 times larger; statement (4) is wrong.",
+  "topic": "Gravitation",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-41",
+  "year": 2018,
+  "number": 41,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A solid sphere is in rolling motion. In rolling motion a body possesses translational kinetic energy (K_t) as well as rotational kinetic energy (K_r) simultaneously. The ratio K_t : (K_t + K_r) for the sphere is",
+  "options": [
+   "10 : 7",
+   "5 : 7",
+   "7 : 10",
+   "2 : 5"
+  ],
+  "correctAnswer": 1,
+  "explanation": "K_r = (2/5)K_t ⇒ K_t : (K_t + K_r) = 1 : 7/5 = 5 : 7.",
+  "topic": "Rotational Motion",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-42",
+  "year": 2018,
+  "number": 42,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A small sphere of radius 'r' falls from rest in a viscous liquid. As a result, heat is produced due to viscous force. The rate of production of heat when the sphere attains its terminal velocity, is proportional to",
+  "options": [
+   "r⁵",
+   "r²",
+   "r³",
+   "r⁴"
+  ],
+  "correctAnswer": 0,
+  "explanation": "P = F v_t = 6πηr v_t², v_t ∝ r² ⇒ P ∝ r⁵.",
+  "topic": "Mechanical Properties of Fluids",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-43",
+  "year": 2018,
+  "number": 43,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The power radiated by a black body is P and it radiates maximum energy at wavelength, λ₀. If the temperature of the black body is now changed so that it radiates maximum energy at wavelength (3/4)λ₀, the power radiated by it becomes nP. The value of n is",
+  "options": [
+   "256/81",
+   "4/3",
+   "3/4",
+   "81/256"
+  ],
+  "correctAnswer": 0,
+  "explanation": "λ_m T = const ⇒ T' = 4T/3; P ∝ T⁴ ⇒ n = (4/3)⁴ = 256/81.",
+  "topic": "Thermal Properties of Matter",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-44",
+  "year": 2018,
+  "number": 44,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "Two wires are made of the same material and have the same volume. The first wire has cross-sectional area A and the second wire has cross-sectional area 3A. If the length of the first wire is increased by Δl on applying a force F, how much force is needed to stretch the second wire by the same amount?",
+  "options": [
+   "4F",
+   "6F",
+   "9F",
+   "F"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Same volume ⇒ l₂ = l/3. F = YAΔl/l ⇒ F₂ = Y(3A)Δl/(l/3) = 9F.",
+  "topic": "Mechanical Properties of Solids",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-45",
+  "year": 2018,
+  "number": 45,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A sample of 0.1 g of water at 100°C and normal pressure (1.013 × 10⁵ N m⁻²) requires 54 cal of heat energy to convert to steam at 100°C. If the volume of the steam produced is 167.1 cc, the change in internal energy of the sample, is",
+  "options": [
+   "42.2 J",
+   "208.7 J",
+   "104.3 J",
+   "84.5 J"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Q = 54 × 4.18 ≈ 225.7 J; W = PΔV ≈ 1.013×10⁵ × 167×10⁻⁶ ≈ 16.9 J; ΔU = 208.7 J.",
+  "topic": "Thermodynamics",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-46",
+  "year": 2018,
+  "number": 46,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "The correct order of N-compounds in its decreasing order of oxidation states is",
+  "options": [
+   "HNO₃, NH₄Cl, NO, N₂",
+   "HNO₃, NO, NH₄Cl, N₂",
+   "HNO₃, NO, N₂, NH₄Cl",
+   "NH₄Cl, N₂, NO, HNO₃"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Oxidation states of N: HNO₃ +5, NO +2, N₂ 0, NH₄Cl −3.",
+  "topic": "p-Block Elements",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-47",
+  "year": 2018,
+  "number": 47,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Which one of the following elements is unable to form MF₆³⁻ ion?",
+  "options": [
+   "B",
+   "Al",
+   "Ga",
+   "In"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Boron has no d-orbitals, so its maximum covalency is 4 (BF₄⁻).",
+  "topic": "p-Block Elements",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-48",
+  "year": 2018,
+  "number": 48,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Considering Ellingham diagram, which of the following metals can be used to reduce alumina?",
+  "options": [
+   "Mg",
+   "Zn",
+   "Fe",
+   "Cu"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The MgO line lies below the Al₂O₃ line (above ~1623 K), so Mg can reduce alumina.",
+  "topic": "General Principles of Isolation of Elements",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-49",
+  "year": 2018,
+  "number": 49,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "The correct order of atomic radii in group 13 elements is",
+  "options": [
+   "B < Ga < Al < Tl < In",
+   "B < Al < Ga < In < Tl",
+   "B < Al < In < Ga < Tl",
+   "B < Ga < Al < In < Tl"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Ga is smaller than Al due to poor d-shielding: B < Ga < Al < In < Tl.",
+  "topic": "p-Block Elements",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-50",
+  "year": 2018,
+  "number": 50,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Which of the following statements is not true for halogens?",
+  "options": [
+   "All but fluorine show positive oxidation states.",
+   "All are oxidizing agents.",
+   "All form monobasic oxyacids.",
+   "Chlorine has the highest electron-gain enthalpy."
+  ],
+  "correctAnswer": 2,
+  "explanation": "Iodine also forms polybasic oxyacids such as H₅IO₆, so 'all form monobasic oxyacids' is not true.",
+  "topic": "p-Block Elements",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-51",
+  "year": 2018,
+  "number": 51,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "In the structure of ClF₃, the number of lone pairs of electrons on central atom 'Cl' is",
+  "options": [
+   "four",
+   "two",
+   "one",
+   "three"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Cl: 7 valence electrons, 3 used in bonds ⇒ 2 lone pairs (T-shaped, sp³d).",
+  "topic": "Chemical Bonding",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-52",
+  "year": 2018,
+  "number": 52,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Identify the major products P, Q and R in the following sequence of reactions: Benzene + CH₃CH₂CH₂Cl (anhydrous AlCl₃) → P; P (i) O₂ (ii) H₃O⁺/Δ → Q + R",
+  "options": [
+   "P = C₆H₅CH(CH₃)₂, Q = C₆H₅OH, R = CH₃CH(OH)CH₃",
+   "P = C₆H₅CH₂CH₂CH₃, Q = C₆H₅CHO, R = C₆H₅COOH",
+   "P = C₆H₅CH₂CH₂CH₃, Q = C₆H₅CHO, R = CH₃CH₂OH",
+   "P = C₆H₅CH(CH₃)₂, Q = C₆H₅OH, R = CH₃COCH₃"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The n-propyl carbocation rearranges to isopropyl ⇒ cumene; cumene hydroperoxide on acid hydrolysis gives phenol + acetone.",
+  "topic": "Alcohols, Phenols and Ethers",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-53",
+  "year": 2018,
+  "number": 53,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Which of the following compounds can form a zwitterion?",
+  "options": [
+   "Benzoic acid",
+   "Acetanilide",
+   "Aniline",
+   "Glycine"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Glycine has both –NH₂ and –COOH, giving H₃N⁺–CH₂–COO⁻.",
+  "topic": "Biomolecules",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-54",
+  "year": 2018,
+  "number": 54,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Regarding cross-linked or network polymers, which of the following statements is incorrect?",
+  "options": [
+   "Examples are bakelite and melamine.",
+   "They are formed from bi- and tri-functional monomers.",
+   "They contain covalent bonds between various linear polymer chains.",
+   "They contain strong covalent bonds in their polymer chains."
+  ],
+  "correctAnswer": 3,
+  "explanation": "Likely answer (4): network polymers are described by covalent cross-links between chains (options 1-3 follow the textbook description). Not checked against an official key.",
+  "topic": "Polymers",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-55",
+  "year": 2018,
+  "number": 55,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Nitration of aniline in strong acidic medium also gives m-nitroaniline because",
+  "options": [
+   "In absence of substituents nitro group always goes to m-position.",
+   "In electrophilic substitution reactions amino group is meta directive.",
+   "In spite of substituents nitro group always goes to only m-position.",
+   "In acidic (strong) medium aniline is present as anilinium ion."
+  ],
+  "correctAnswer": 3,
+  "explanation": "Anilinium ion (–NH₃⁺) is meta-directing.",
+  "topic": "Amines",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-56",
+  "year": 2018,
+  "number": 56,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "The difference between amylose and amylopectin is",
+  "options": [
+   "Amylopectin have 1 → 4 α-linkage and 1 → 6 β-linkage",
+   "Amylose have 1 → 4 α-linkage and 1 → 6 β-linkage",
+   "Amylopectin have 1 → 4 α-linkage and 1 → 6 α-linkage",
+   "Amylose is made up of glucose and galactose"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Amylopectin is branched: C1–C4 α-glycosidic chains with C1–C6 α-branches.",
+  "topic": "Biomolecules",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-57",
+  "year": 2018,
+  "number": 57,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "A mixture of 2.3 g formic acid and 4.5 g oxalic acid is treated with conc. H₂SO₄. The evolved gaseous mixture is passed through KOH pellets. Weight (in g) of the remaining product at STP will be",
+  "options": [
+   "2.8",
+   "3.0",
+   "1.4",
+   "4.4"
+  ],
+  "correctAnswer": 0,
+  "explanation": "HCOOH (0.05 mol) → CO; H₂C₂O₄ (0.05 mol) → CO + CO₂. KOH removes CO₂ and H₂O; 0.1 mol CO = 2.8 g remains.",
+  "topic": "Some Basic Concepts of Chemistry",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-58",
+  "year": 2018,
+  "number": 58,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Which of the following oxides is most acidic in nature?",
+  "options": [
+   "BaO",
+   "BeO",
+   "MgO",
+   "CaO"
+  ],
+  "correctAnswer": 1,
+  "explanation": "BeO is amphoteric; the others are basic, so BeO is the most acidic.",
+  "topic": "s-Block Elements",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-59",
+  "year": 2018,
+  "number": 59,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Which oxide of nitrogen is not a common pollutant introduced into the atmosphere both due to natural and human activity?",
+  "options": [
+   "N₂O",
+   "NO₂",
+   "N₂O₅",
+   "NO"
+  ],
+  "correctAnswer": 2,
+  "explanation": "N₂O₅ is not a common atmospheric pollutant; NO, NO₂ and N₂O are.",
+  "topic": "Environmental Chemistry",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-60",
+  "year": 2018,
+  "number": 60,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "The compound A on treatment with Na gives B, and with PCl₅ gives C. B and C react together to give diethyl ether. A, B and C are in the order",
+  "options": [
+   "C₂H₅Cl, C₂H₆, C₂H₅OH",
+   "C₂H₅OH, C₂H₅Cl, C₂H₅ONa",
+   "C₂H₅OH, C₂H₆, C₂H₅Cl",
+   "C₂H₅OH, C₂H₅ONa, C₂H₅Cl"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Ethanol + Na → sodium ethoxide; ethanol + PCl₅ → ethyl chloride; Williamson synthesis gives diethyl ether.",
+  "topic": "Alcohols, Phenols and Ethers",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-61",
+  "year": 2018,
+  "number": 61,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "The compound C₇H₈ undergoes the following reactions: C₇H₈ (3Cl₂/Δ) → A (Br₂/Fe) → B (Zn/HCl) → C. The product 'C' is",
+  "options": [
+   "3-bromo-2,4,6-trichlorotoluene",
+   "o-bromotoluene",
+   "m-bromotoluene",
+   "p-bromotoluene"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Toluene → C₆H₅CCl₃ (side-chain chlorination); –CCl₃ is meta-directing ⇒ m-bromo; Zn/HCl reduces –CCl₃ to –CH₃ ⇒ m-bromotoluene.",
+  "topic": "Haloalkanes and Haloarenes",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-62",
+  "year": 2018,
+  "number": 62,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Hydrocarbon (A) reacts with bromine by substitution to form an alkyl bromide which by Wurtz reaction is converted to gaseous hydrocarbon containing less than four carbon atoms. (A) is",
+  "options": [
+   "CH₃–CH₃",
+   "CH₂=CH₂",
+   "CH≡CH",
+   "CH₄"
+  ],
+  "correctAnswer": 3,
+  "explanation": "CH₄ → CH₃Br → (Wurtz) CH₃–CH₃, a gas with fewer than four carbons.",
+  "topic": "Hydrocarbons",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-63",
+  "year": 2018,
+  "number": 63,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Which of the following molecules represents the order of hybridisation sp², sp², sp, sp from left to right atoms?",
+  "options": [
+   "CH₂=CH–CH=CH₂",
+   "CH₂=CH–C≡CH",
+   "HC≡C–C≡CH",
+   "CH₃–CH=CH–CH₃"
+  ],
+  "correctAnswer": 1,
+  "explanation": "CH₂=CH– carbons are sp², –C≡CH carbons are sp.",
+  "topic": "Organic Chemistry – Basic Principles",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-64",
+  "year": 2018,
+  "number": 64,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Which of the following carbocations is expected to be most stable? (Arenium ions with Y and H on the sp³ carbon and an –NO₂ group on the ring.)",
+  "options": [
+   "–NO₂ at the position meta to the sp³ carbon, so it is never on a carbon carrying the positive charge",
+   "–NO₂ at the position para to the sp³ carbon, on the carbon bearing the positive charge",
+   "–NO₂ para to the sp³ carbon, with the positive charge drawn on the ring carbon next to the sp³ carbon",
+   "–NO₂ at the position ortho to the sp³ carbon, on the carbon bearing the positive charge"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The electron-withdrawing –NO₂ destabilises a cation most when on a positively charged carbon (ortho/para to the sp³ carbon). When it is meta, the charge is never on the C bearing NO₂, so that ion is most stable.",
+  "topic": "Organic Chemistry – Basic Principles",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-65",
+  "year": 2018,
+  "number": 65,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Which of the following is correct with respect to –I effect of the substituents? (R = alkyl)",
+  "options": [
+   "–NH₂ > –OR > –F",
+   "–NR₂ < –OR < –F",
+   "–NH₂ < –OR < –F",
+   "–NR₂ > –OR > –F"
+  ],
+  "correctAnswer": 1,
+  "explanation": "-I effect increases with electronegativity of the attached atom: N < O < F. Options 2 and 3 both fit this order; option 2 is marked, not checked against an official key.",
+  "topic": "Organic Chemistry – Basic Principles",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-66",
+  "year": 2018,
+  "number": 66,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "In the reaction Phenol + CHCl₃ + NaOH → sodium salicylaldehyde (o-CHO phenoxide), the electrophile involved is",
+  "options": [
+   "dichloromethyl anion (⁻CHCl₂)",
+   "formyl cation (⁺CHO)",
+   "dichloromethyl cation (⁺CHCl₂)",
+   "dichlorocarbene (:CCl₂)"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Reimer–Tiemann reaction: CHCl₃ + OH⁻ → :CCl₂, the electrophile.",
+  "topic": "Alcohols, Phenols and Ethers",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-67",
+  "year": 2018,
+  "number": 67,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Carboxylic acids have higher boiling points than aldehydes, ketones and even alcohols of comparable molecular mass. It is due to their",
+  "options": [
+   "more extensive association of carboxylic acid via van der Waals force of attraction",
+   "formation of carboxylate ion",
+   "formation of intramolecular H-bonding",
+   "formation of intermolecular H-bonding"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Carboxylic acids form strong intermolecular H-bonded dimers.",
+  "topic": "Aldehydes, Ketones and Carboxylic Acids",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-68",
+  "year": 2018,
+  "number": 68,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Compound A, C₈H₁₀O, is found to react with NaOI (produced by reacting Y with NaOH) and yields a yellow precipitate with characteristic smell. A and Y are respectively",
+  "options": [
+   "C₆H₅–CH(OH)–CH₃ and I₂",
+   "C₆H₅–CH₂–CH₂–OH and I₂",
+   "H₃C–C₆H₄–CH₂–OH (p-methylbenzyl alcohol) and I₂",
+   "2,4-dimethylphenol and I₂"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Iodoform test needs CH₃CH(OH)– group: 1-phenylethanol; NaOI from I₂ + NaOH; yellow CHI₃ forms.",
+  "topic": "Aldehydes, Ketones and Carboxylic Acids",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-69",
+  "year": 2018,
+  "number": 69,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Match the metal ions given in Column I with the spin magnetic moments of the ions given in Column II and assign the correct code:\nColumn I: a. Co³⁺  b. Cr³⁺  c. Fe³⁺  d. Ni²⁺\nColumn II: i. √8 B.M.  ii. √35 B.M.  iii. √3 B.M.  iv. √24 B.M.  v. √15 B.M.",
+  "options": [
+   "a-iv, b-i, c-ii, d-iii",
+   "a-i, b-ii, c-iii, d-iv",
+   "a-iv, b-v, c-ii, d-i",
+   "a-iii, b-v, c-i, d-ii"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Unpaired electrons: Co³⁺ 4 (√24), Cr³⁺ 3 (√15), Fe³⁺ 5 (√35), Ni²⁺ 2 (√8).",
+  "topic": "Coordination Compounds",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-70",
+  "year": 2018,
+  "number": 70,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Which one of the following ions exhibits d-d transition and paramagnetism as well?",
+  "options": [
+   "MnO₄⁻",
+   "Cr₂O₇²⁻",
+   "CrO₄²⁻",
+   "MnO₄²⁻"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Mn in MnO₄²⁻ is +6 (d¹): one unpaired electron. The others are d⁰.",
+  "topic": "d- and f-Block Elements",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-71",
+  "year": 2018,
+  "number": 71,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Iron carbonyl, Fe(CO)₅ is",
+  "options": [
+   "trinuclear",
+   "mononuclear",
+   "tetranuclear",
+   "dinuclear"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Fe(CO)₅ has a single Fe atom ⇒ mononuclear.",
+  "topic": "Coordination Compounds",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-72",
+  "year": 2018,
+  "number": 72,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "The type of isomerism shown by the complex [CoCl₂(en)₂] is",
+  "options": [
+   "Ionization isomerism",
+   "Coordination isomerism",
+   "Geometrical isomerism",
+   "Linkage isomerism"
+  ],
+  "correctAnswer": 2,
+  "explanation": "[MA₂(AA)₂] octahedral complexes show cis–trans (geometrical) isomerism.",
+  "topic": "Coordination Compounds",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-73",
+  "year": 2018,
+  "number": 73,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "The geometry and magnetic behaviour of the complex [Ni(CO)₄] are",
+  "options": [
+   "square planar geometry and paramagnetic",
+   "tetrahedral geometry and diamagnetic",
+   "square planar geometry and diamagnetic",
+   "tetrahedral geometry and paramagnetic"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Ni(0), 3d¹⁰ after pairing, sp³ ⇒ tetrahedral and diamagnetic.",
+  "topic": "Coordination Compounds",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-74",
+  "year": 2018,
+  "number": 74,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Following solutions were prepared by mixing different volumes of NaOH and HCl of different concentrations:\na. 60 mL M/10 HCl + 40 mL M/10 NaOH\nb. 55 mL M/10 HCl + 45 mL M/10 NaOH\nc. 75 mL M/5 HCl + 25 mL M/5 NaOH\nd. 100 mL M/10 HCl + 100 mL M/10 NaOH\npH of which one of them will be equal to 1?",
+  "options": [
+   "d",
+   "a",
+   "b",
+   "c"
+  ],
+  "correctAnswer": 3,
+  "explanation": "c: 15 − 5 = 10 mmol H⁺ in 100 mL ⇒ [H⁺] = 0.1 M ⇒ pH = 1.",
+  "topic": "Equilibrium",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-75",
+  "year": 2018,
+  "number": 75,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "On which of the following properties does the coagulating power of an ion depend?",
+  "options": [
+   "Both magnitude and sign of the charge on the ion",
+   "Size of the ion alone",
+   "The magnitude of the charge on the ion alone",
+   "The sign of charge on the ion alone"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Hardy–Schulze rule: coagulation is caused by ions of opposite sign, and power rises with charge magnitude.",
+  "topic": "Surface Chemistry",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-76",
+  "year": 2018,
+  "number": 76,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Given van der Waals constant for NH₃, H₂, O₂ and CO₂ are respectively 4.17, 0.244, 1.36 and 3.59, which one of the following gases is most easily liquefied?",
+  "options": [
+   "O₂",
+   "H₂",
+   "NH₃",
+   "CO₂"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Largest 'a' (strongest attractive forces) ⇒ NH₃ is most easily liquefied.",
+  "topic": "States of Matter",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-77",
+  "year": 2018,
+  "number": 77,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "The solubility of BaSO₄ in water is 2.42 × 10⁻³ g L⁻¹ at 298 K. The value of its solubility product (K_sp) will be (Given molar mass of BaSO₄ = 233 g mol⁻¹)",
+  "options": [
+   "1.08 × 10⁻¹⁴ mol² L⁻²",
+   "1.08 × 10⁻¹² mol² L⁻²",
+   "1.08 × 10⁻¹⁰ mol² L⁻²",
+   "1.08 × 10⁻⁸ mol² L⁻²"
+  ],
+  "correctAnswer": 2,
+  "explanation": "s = 2.42×10⁻³/233 = 1.04×10⁻⁵ M; K_sp = s² ≈ 1.08×10⁻¹⁰.",
+  "topic": "Equilibrium",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-78",
+  "year": 2018,
+  "number": 78,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "In which case is the number of molecules of water maximum?",
+  "options": [
+   "0.00224 L of water vapours at 1 atm and 273 K",
+   "0.18 g of water",
+   "18 mL of water",
+   "10⁻³ mol of water"
+  ],
+  "correctAnswer": 2,
+  "explanation": "18 mL water ≈ 18 g = 1 mol, far more than 10⁻⁴, 10⁻² or 10⁻³ mol in the other cases.",
+  "topic": "Some Basic Concepts of Chemistry",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-79",
+  "year": 2018,
+  "number": 79,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "The correct difference between first- and second-order reactions is that",
+  "options": [
+   "a first-order reaction can be catalyzed; a second-order reaction cannot be catalyzed",
+   "the half-life of a first-order reaction does not depend on [A]₀; the half-life of a second-order reaction does depend on [A]₀",
+   "the rate of a first-order reaction does not depend on reactant concentrations; the rate of a second-order reaction does depend on reactant concentrations",
+   "the rate of a first-order reaction does depend on reactant concentrations; the rate of a second-order reaction does not depend on reactant concentrations"
+  ],
+  "correctAnswer": 1,
+  "explanation": "t½ = 0.693/k (first order) vs 1/(k[A]₀) (second order).",
+  "topic": "Chemical Kinetics",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-80",
+  "year": 2018,
+  "number": 80,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Among CaH₂, BeH₂, BaH₂, the order of ionic character is",
+  "options": [
+   "BeH₂ < BaH₂ < CaH₂",
+   "CaH₂ < BeH₂ < BaH₂",
+   "BeH₂ < CaH₂ < BaH₂",
+   "BaH₂ < BeH₂ < CaH₂"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Ionic character rises with metal size/electropositivity down the group: Be < Ca < Ba.",
+  "topic": "Hydrogen",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-81",
+  "year": 2018,
+  "number": 81,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Consider the change in oxidation state of Bromine corresponding to different emf values as shown in the diagram below: BrO₄⁻ →(1.82 V) BrO₃⁻ →(1.5 V) HBrO →(1.595 V) Br₂ →(1.0652 V) Br⁻. Then the species undergoing disproportionation is",
+  "options": [
+   "Br₂",
+   "BrO₄⁻",
+   "BrO₃⁻",
+   "HBrO"
+  ],
+  "correctAnswer": 3,
+  "explanation": "For HBrO: E°(HBrO→Br₂) = 1.595 V > E°(BrO₃⁻→HBrO) = 1.5 V, so E°cell for 2HBrO → BrO₃⁻ + Br₂ is positive.",
+  "topic": "Redox Reactions",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-82",
+  "year": 2018,
+  "number": 82,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "For the redox reaction MnO₄⁻ + C₂O₄²⁻ + H⁺ → Mn²⁺ + CO₂ + H₂O, the correct coefficients of the reactants (MnO₄⁻, C₂O₄²⁻, H⁺) for the balanced equation are",
+  "options": [
+   "2, 16, 5",
+   "2, 5, 16",
+   "16, 5, 2",
+   "5, 16, 2"
+  ],
+  "correctAnswer": 1,
+  "explanation": "2MnO₄⁻ + 5C₂O₄²⁻ + 16H⁺ → 2Mn²⁺ + 10CO₂ + 8H₂O.",
+  "topic": "Redox Reactions",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-83",
+  "year": 2018,
+  "number": 83,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Which one of the following conditions will favour maximum formation of the product in the reaction, A₂(g) + B₂(g) ⇌ X₂(g), ΔrH = −X kJ?",
+  "options": [
+   "High temperature and high pressure",
+   "Low temperature and low pressure",
+   "Low temperature and high pressure",
+   "High temperature and low pressure"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Exothermic ⇒ low T; fewer gas moles on product side ⇒ high P.",
+  "topic": "Equilibrium",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-84",
+  "year": 2018,
+  "number": 84,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "When initial concentration of the reactant is doubled, the half-life period of a zero order reaction",
+  "options": [
+   "is tripled",
+   "is doubled",
+   "is halved",
+   "remains unchanged"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Zero order: t½ = [A]₀/2k ∝ [A]₀.",
+  "topic": "Chemical Kinetics",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-85",
+  "year": 2018,
+  "number": 85,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "The bond dissociation energies of X₂, Y₂ and XY are in the ratio of 1 : 0.5 : 1. ΔH for the formation of XY is −200 kJ mol⁻¹. The bond dissociation energy of X₂ will be",
+  "options": [
+   "800 kJ mol⁻¹",
+   "100 kJ mol⁻¹",
+   "200 kJ mol⁻¹",
+   "400 kJ mol⁻¹"
+  ],
+  "correctAnswer": 0,
+  "explanation": "½X₂ + ½Y₂ → XY: ΔH = a/2 + a/4 − a = −a/4 = −200 ⇒ a = 800 kJ mol⁻¹.",
+  "topic": "Thermodynamics",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-86",
+  "year": 2018,
+  "number": 86,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "The correction factor 'a' to the ideal gas equation corresponds to",
+  "options": [
+   "electric field present between the gas molecules",
+   "volume of the gas molecules",
+   "density of the gas molecules",
+   "forces of attraction between the gas molecules"
+  ],
+  "correctAnswer": 3,
+  "explanation": "'a' corrects pressure for intermolecular attraction; 'b' corrects volume.",
+  "topic": "States of Matter",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-87",
+  "year": 2018,
+  "number": 87,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Consider the following species: CN⁺, CN⁻, NO and CN. Which one of these will have the highest bond order?",
+  "options": [
+   "CN⁺",
+   "CN⁻",
+   "NO",
+   "CN"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Bond orders: CN⁻ 3, NO 2.5, CN 2.5, CN⁺ 2.",
+  "topic": "Chemical Bonding",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-88",
+  "year": 2018,
+  "number": 88,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Magnesium reacts with an element (X) to form an ionic compound. If the ground state electronic configuration of (X) is 1s² 2s² 2p³, the simplest formula for this compound is",
+  "options": [
+   "Mg₂X",
+   "MgX₂",
+   "Mg₂X₃",
+   "Mg₃X₂"
+  ],
+  "correctAnswer": 3,
+  "explanation": "X = N (N³⁻); Mg²⁺ ⇒ Mg₃N₂.",
+  "topic": "Classification of Elements",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-89",
+  "year": 2018,
+  "number": 89,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Iron exhibits bcc structure at room temperature. Above 900°C, it transforms to fcc structure. The ratio of density of iron at room temperature to that at 900°C (assuming molar mass and atomic radii of iron remains constant with temperature) is",
+  "options": [
+   "3√3/(4√2)",
+   "4√3/(3√2)",
+   "√3/√2",
+   "1/2"
+  ],
+  "correctAnswer": 0,
+  "explanation": "ρ ∝ Z/a³. bcc: Z = 2, a = 4r/√3; fcc: Z = 4, a = 2√2 r. Ratio = (2·3√3/64)/(4/(16√2)) = 3√3/(4√2).",
+  "topic": "Solid State",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-90",
+  "year": 2018,
+  "number": 90,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Which one is a wrong statement?",
+  "options": [
+   "The electronic configuration of N atom is 1s² 2s² 2p_x¹ 2p_y¹ 2p_z¹ with the 2p_z electron shown with opposite spin (↑ ↑ ↓)",
+   "An orbital is designated by three quantum numbers while an electron in an atom is designated by four quantum numbers.",
+   "Total orbital angular momentum of electron in 's' orbital is equal to zero.",
+   "The value of m for d_z² is zero."
+  ],
+  "correctAnswer": 0,
+  "explanation": "Hund's rule requires all three 2p electrons of N to have parallel spins, so the configuration shown is wrong.",
+  "topic": "Structure of Atom",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-91",
+  "year": 2018,
+  "number": 91,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Oxygen is not produced during photosynthesis by",
+  "options": [
+   "Cycas",
+   "Nostoc",
+   "Green sulphur bacteria",
+   "Chara"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Green sulphur bacteria use H₂S, not H₂O, as electron donor (anoxygenic photosynthesis).",
+  "topic": "Photosynthesis in Higher Plants",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-92",
+  "year": 2018,
+  "number": 92,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Double fertilization is",
+  "options": [
+   "Fusion of two male gametes with one egg",
+   "Fusion of one male gamete with two polar nuclei",
+   "Fusion of two male gametes of a pollen tube with two different eggs",
+   "Syngamy and triple fusion"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Double fertilization = syngamy (male gamete + egg) + triple fusion (male gamete + two polar nuclei).",
+  "topic": "Sexual Reproduction in Flowering Plants",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-93",
+  "year": 2018,
+  "number": 93,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which one of the following plants shows a very close relationship with a species of moth, where none of the two can complete its life cycle without the other?",
+  "options": [
+   "Banana",
+   "Yucca",
+   "Hydrilla",
+   "Viola"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Yucca and the moth Pronuba (Tegeticula) show obligate mutualism.",
+  "topic": "Sexual Reproduction in Flowering Plants",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-94",
+  "year": 2018,
+  "number": 94,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Pollen grains can be stored for several years in liquid nitrogen having a temperature of",
+  "options": [
+   "−196°C",
+   "−80°C",
+   "−120°C",
+   "−160°C"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Liquid nitrogen is at −196°C (cryopreservation).",
+  "topic": "Sexual Reproduction in Flowering Plants",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-95",
+  "year": 2018,
+  "number": 95,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which of the following elements is responsible for maintaining turgor in cells?",
+  "options": [
+   "Potassium",
+   "Sodium",
+   "Magnesium",
+   "Calcium"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Potassium regulates cell turgor and stomatal movement.",
+  "topic": "Mineral Nutrition",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-96",
+  "year": 2018,
+  "number": 96,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "What is the role of NAD⁺ in cellular respiration?",
+  "options": [
+   "It is a nucleotide source for ATP synthesis.",
+   "It functions as an electron carrier.",
+   "It functions as an enzyme.",
+   "It is the final electron acceptor for anaerobic respiration."
+  ],
+  "correctAnswer": 1,
+  "explanation": "NAD⁺ accepts electrons/H to become NADH, carrying them to the ETS.",
+  "topic": "Respiration in Plants",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-97",
+  "year": 2018,
+  "number": 97,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "In which of the following forms is iron absorbed by plants?",
+  "options": [
+   "Free element",
+   "Ferrous",
+   "Ferric",
+   "Both ferric and ferrous"
+  ],
+  "correctAnswer": 2,
+  "explanation": "As per NCERT, plants absorb iron in the form of ferric ions (Fe³⁺).",
+  "topic": "Mineral Nutrition",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-98",
+  "year": 2018,
+  "number": 98,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which of the following is commonly used as a vector for introducing a DNA fragment in human lymphocytes?",
+  "options": [
+   "λ phage",
+   "Ti plasmid",
+   "Retrovirus",
+   "pBR 322"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Disarmed retroviruses are used as vectors for gene transfer into human cells (e.g. lymphocytes in ADA gene therapy).",
+  "topic": "Biotechnology – Principles and Processes",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-99",
+  "year": 2018,
+  "number": 99,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Use of bioresources by multinational companies and organisations without authorisation from the concerned country and its people is called",
+  "options": [
+   "Biodegradation",
+   "Biopiracy",
+   "Bio-infringement",
+   "Bioexploitation"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Unauthorised use of bioresources/traditional knowledge without compensation is biopiracy.",
+  "topic": "Biotechnology and its Applications",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-100",
+  "year": 2018,
+  "number": 100,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "In India, the organisation responsible for assessing the safety of introducing genetically modified organisms for public use is",
+  "options": [
+   "Research Committee on Genetic Manipulation (RCGM)",
+   "Council for Scientific and Industrial Research (CSIR)",
+   "Indian Council of Medical Research (ICMR)",
+   "Genetic Engineering Appraisal Committee (GEAC)"
+  ],
+  "correctAnswer": 3,
+  "explanation": "GEAC decides on the validity of GM research and safety of introducing GM organisms for public services.",
+  "topic": "Biotechnology and its Applications",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-101",
+  "year": 2018,
+  "number": 101,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "The correct order of steps in Polymerase Chain Reaction (PCR) is",
+  "options": [
+   "Denaturation, Extension, Annealing",
+   "Annealing, Extension, Denaturation",
+   "Extension, Denaturation, Annealing",
+   "Denaturation, Annealing, Extension"
+  ],
+  "correctAnswer": 3,
+  "explanation": "PCR cycle: denaturation → primer annealing → extension.",
+  "topic": "Biotechnology – Principles and Processes",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-102",
+  "year": 2018,
+  "number": 102,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Select the correct match:",
+  "options": [
+   "T.H. Morgan – Transduction",
+   "F₂ × Recessive parent – Dihybrid cross",
+   "Ribozyme – Nucleic acid",
+   "G. Mendel – Transformation"
+  ],
+  "correctAnswer": 2,
+  "explanation": "A ribozyme is a catalytic RNA, i.e., a nucleic acid. (F₁ × recessive parent is a test cross; Morgan – linkage; Griffith – transformation.)",
+  "topic": "Principles of Inheritance and Variation",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-103",
+  "year": 2018,
+  "number": 103,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "A 'new' variety of rice was patented by a foreign company, though such varieties have been present in India for a long time. This is related to",
+  "options": [
+   "Lerma Rojo",
+   "Sharbati Sonora",
+   "Co-667",
+   "Basmati"
+  ],
+  "correctAnswer": 3,
+  "explanation": "An American company got a patent on Basmati rice in 1997 (biopiracy).",
+  "topic": "Biotechnology and its Applications",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-104",
+  "year": 2018,
+  "number": 104,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which of the following pairs is wrongly matched?",
+  "options": [
+   "XO type sex determination : Grasshopper",
+   "ABO blood grouping : Co-dominance",
+   "Starch synthesis in pea : Multiple alleles",
+   "T.H. Morgan : Linkage"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Starch synthesis in pea (gene B) is an example of pleiotropy/incomplete dominance, not multiple alleles.",
+  "topic": "Principles of Inheritance and Variation",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-105",
+  "year": 2018,
+  "number": 105,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Select the correct statement:",
+  "options": [
+   "Spliceosomes take part in translation.",
+   "Punnett square was developed by a British scientist.",
+   "Franklin Stahl coined the term \"linkage\".",
+   "Transduction was discovered by S. Altman."
+  ],
+  "correctAnswer": 1,
+  "explanation": "Reginald C. Punnett, a British geneticist, devised the Punnett square. (Morgan coined linkage; Zinder & Lederberg discovered transduction.)",
+  "topic": "Principles of Inheritance and Variation",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-106",
+  "year": 2018,
+  "number": 106,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "The experimental proof for semiconservative replication of DNA was first shown in a",
+  "options": [
+   "Plant",
+   "Bacterium",
+   "Fungus",
+   "Virus"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Meselson and Stahl (1958) used E. coli grown in ¹⁵N medium.",
+  "topic": "Molecular Basis of Inheritance",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-107",
+  "year": 2018,
+  "number": 107,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which of the following flowers only once in its life-time?",
+  "options": [
+   "Mango",
+   "Jackfruit",
+   "Bamboo species",
+   "Papaya"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Bamboo species are monocarpic: they flower once (after 50–100 years) and die.",
+  "topic": "Sexual Reproduction in Flowering Plants",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-108",
+  "year": 2018,
+  "number": 108,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Offsets are produced by",
+  "options": [
+   "Parthenocarpy",
+   "Mitotic divisions",
+   "Meiotic divisions",
+   "Parthenogenesis"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Offsets are vegetative propagules, formed by mitosis.",
+  "topic": "Reproduction in Organisms",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-109",
+  "year": 2018,
+  "number": 109,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Select the correct match:",
+  "options": [
+   "Matthew Meselson and F. Stahl – Pisum sativum",
+   "Alfred Hershey and Martha Chase – TMV",
+   "Alec Jeffreys – Streptococcus pneumoniae",
+   "Francois Jacob and Jacques Monod – Lac operon"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Jacob and Monod proposed the lac operon. (Meselson–Stahl: E. coli; Hershey–Chase: bacteriophage; Jeffreys: DNA fingerprinting.)",
+  "topic": "Molecular Basis of Inheritance",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-110",
+  "year": 2018,
+  "number": 110,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which of the following has proved helpful in preserving pollen as fossils?",
+  "options": [
+   "Oil content",
+   "Cellulosic intine",
+   "Pollenkitt",
+   "Sporopollenin"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The exine contains sporopollenin, highly resistant to degradation, so pollen is preserved as fossils.",
+  "topic": "Sexual Reproduction in Flowering Plants",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-111",
+  "year": 2018,
+  "number": 111,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Natality refers to",
+  "options": [
+   "Number of individuals leaving the habitat",
+   "Birth rate",
+   "Death rate",
+   "Number of individuals entering a habitat"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Natality = number of births in a population in a given period.",
+  "topic": "Organisms and Populations",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-112",
+  "year": 2018,
+  "number": 112,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "World Ozone Day is celebrated on",
+  "options": [
+   "16th September",
+   "21st April",
+   "5th June",
+   "22nd April"
+  ],
+  "correctAnswer": 0,
+  "explanation": "International Day for the Preservation of the Ozone Layer: 16 September.",
+  "topic": "Environmental Issues",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-113",
+  "year": 2018,
+  "number": 113,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which of the following is a secondary pollutant?",
+  "options": [
+   "SO₂",
+   "CO₂",
+   "CO",
+   "O₃"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Tropospheric O₃ forms from primary pollutants (NOx, hydrocarbons) in sunlight.",
+  "topic": "Environmental Issues",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-114",
+  "year": 2018,
+  "number": 114,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "In ecology, niche is",
+  "options": [
+   "the range of temperature that the organism needs to live",
+   "the physical space where an organism lives",
+   "all the biological factors in the organism's environment",
+   "the functional role played by the organism where it lives"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Ecological niche = the functional role of an organism in its ecosystem.",
+  "topic": "Organisms and Populations",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-115",
+  "year": 2018,
+  "number": 115,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "What type of ecological pyramid would be obtained with the following data?\nSecondary consumer : 120 g\nPrimary consumer : 60 g\nPrimary producer : 10 g",
+  "options": [
+   "Upright pyramid of numbers",
+   "Pyramid of energy",
+   "Inverted pyramid of biomass",
+   "Upright pyramid of biomass"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Biomass increases from producers to consumers ⇒ inverted pyramid of biomass.",
+  "topic": "Ecosystem",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-116",
+  "year": 2018,
+  "number": 116,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "In stratosphere, which of the following elements acts as a catalyst in degradation of ozone and release of molecular oxygen?",
+  "options": [
+   "Fe",
+   "Cl",
+   "Carbon",
+   "Oxygen"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Cl atoms from CFCs catalytically break down O₃.",
+  "topic": "Environmental Issues",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-117",
+  "year": 2018,
+  "number": 117,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "The two functional groups characteristic of sugars are",
+  "options": [
+   "carbonyl and phosphate",
+   "carbonyl and methyl",
+   "hydroxyl and methyl",
+   "carbonyl and hydroxyl"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Sugars are polyhydroxy aldehydes or ketones.",
+  "topic": "Biomolecules",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-118",
+  "year": 2018,
+  "number": 118,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which among the following is not a prokaryote?",
+  "options": [
+   "Nostoc",
+   "Mycobacterium",
+   "Saccharomyces",
+   "Oscillatoria"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Saccharomyces (yeast) is a eukaryotic fungus.",
+  "topic": "Biological Classification",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-119",
+  "year": 2018,
+  "number": 119,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "The Golgi complex participates in",
+  "options": [
+   "Respiration in bacteria",
+   "Formation of secretory vesicles",
+   "Fatty acid breakdown",
+   "Activation of amino acid"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The Golgi packages materials into secretory vesicles.",
+  "topic": "Cell: The Unit of Life",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-120",
+  "year": 2018,
+  "number": 120,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which of the following is not a product of light reaction of photosynthesis?",
+  "options": [
+   "NADPH",
+   "NADH",
+   "ATP",
+   "Oxygen"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Light reactions produce ATP, NADPH and O₂; NADH is not formed.",
+  "topic": "Photosynthesis in Higher Plants",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-121",
+  "year": 2018,
+  "number": 121,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which of the following is true for nucleolus?",
+  "options": [
+   "It takes part in spindle formation.",
+   "It is a membrane-bound structure.",
+   "Larger nucleoli are present in dividing cells.",
+   "It is a site for active ribosomal RNA synthesis."
+  ],
+  "correctAnswer": 3,
+  "explanation": "The nucleolus is a non-membranous site of active rRNA synthesis.",
+  "topic": "Cell: The Unit of Life",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-122",
+  "year": 2018,
+  "number": 122,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Stomatal movement is not affected by",
+  "options": [
+   "O₂ concentration",
+   "Light",
+   "Temperature",
+   "CO₂ concentration"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Stomatal opening responds to light, temperature and CO₂ but not to O₂ concentration.",
+  "topic": "Transport in Plants",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-123",
+  "year": 2018,
+  "number": 123,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "The stage during which separation of the paired homologous chromosomes begins is",
+  "options": [
+   "Diakinesis",
+   "Diplotene",
+   "Pachytene",
+   "Zygotene"
+  ],
+  "correctAnswer": 1,
+  "explanation": "In diplotene the synaptonemal complex dissolves and homologues begin to separate (except at chiasmata).",
+  "topic": "Cell Cycle and Cell Division",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-124",
+  "year": 2018,
+  "number": 124,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Stomata in grass leaf are",
+  "options": [
+   "Rectangular",
+   "Kidney shaped",
+   "Dumb-bell shaped",
+   "Barrel shaped"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Grass guard cells are dumb-bell shaped.",
+  "topic": "Anatomy of Flowering Plants",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-125",
+  "year": 2018,
+  "number": 125,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Secondary xylem and phloem in dicot stem are produced by",
+  "options": [
+   "Phellogen",
+   "Vascular cambium",
+   "Apical meristems",
+   "Axillary meristems"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The vascular cambium cuts off secondary xylem inwards and secondary phloem outwards.",
+  "topic": "Anatomy of Flowering Plants",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-126",
+  "year": 2018,
+  "number": 126,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Pneumatophores occur in",
+  "options": [
+   "Carnivorous plants",
+   "Free-floating hydrophytes",
+   "Halophytes",
+   "Submerged hydrophytes"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Mangrove halophytes (e.g. Rhizophora) have negatively geotropic breathing roots.",
+  "topic": "Morphology of Flowering Plants",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-127",
+  "year": 2018,
+  "number": 127,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Casparian strips occur in",
+  "options": [
+   "Cortex",
+   "Pericycle",
+   "Epidermis",
+   "Endodermis"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Suberin Casparian strips are on the radial and tangential walls of endodermal cells.",
+  "topic": "Anatomy of Flowering Plants",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-128",
+  "year": 2018,
+  "number": 128,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Plants having little or no secondary growth are",
+  "options": [
+   "Conifers",
+   "Deciduous angiosperms",
+   "Grasses",
+   "Cycads"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Grasses (monocots) lack vascular cambium, so little or no secondary growth.",
+  "topic": "Anatomy of Flowering Plants",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-129",
+  "year": 2018,
+  "number": 129,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Sweet potato is a modified",
+  "options": [
+   "Tap root",
+   "Adventitious root",
+   "Stem",
+   "Rhizome"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Sweet potato is a tuberous adventitious root storing food.",
+  "topic": "Morphology of Flowering Plants",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-130",
+  "year": 2018,
+  "number": 130,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which of the following statements is correct?",
+  "options": [
+   "Horsetails are gymnosperms.",
+   "Selaginella is heterosporous, while Salvinia is homosporous.",
+   "Ovules are not enclosed by ovary wall in gymnosperms.",
+   "Stems are usually unbranched in both Cycas and Cedrus."
+  ],
+  "correctAnswer": 2,
+  "explanation": "Gymnosperms have naked ovules. (Horsetails are pteridophytes; Salvinia is heterosporous; Cedrus is branched.)",
+  "topic": "Plant Kingdom",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-131",
+  "year": 2018,
+  "number": 131,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Select the wrong statement:",
+  "options": [
+   "Pseudopodia are locomotory and feeding structures in Sporozoans.",
+   "Mushrooms belong to Basidiomycetes.",
+   "Cell wall is present in members of Fungi and Plantae.",
+   "Mitochondria are the powerhouse of the cell in all kingdoms except Monera."
+  ],
+  "correctAnswer": 0,
+  "explanation": "Sporozoans have no locomotory structures; pseudopodia are found in amoeboid protozoans (Sarcodina).",
+  "topic": "Biological Classification",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-132",
+  "year": 2018,
+  "number": 132,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "After karyogamy followed by meiosis, spores are produced exogenously in",
+  "options": [
+   "Agaricus",
+   "Alternaria",
+   "Neurospora",
+   "Saccharomyces"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Basidiomycetes like Agaricus form basidiospores exogenously on the basidium.",
+  "topic": "Biological Classification",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-133",
+  "year": 2018,
+  "number": 133,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Match the items given in Column I with those in Column II and select the correct option given below:\nColumn I: a. Herbarium  b. Key  c. Museum  d. Catalogue\nColumn II: i. It is a place having a collection of preserved plants and animals.  ii. A list that enumerates methodically all the species found in an area with brief description aiding identification.  iii. Is a place where dried and pressed plant specimens mounted on sheets are kept.  iv. A booklet containing a list of characters and their alternates which are helpful in identification of various taxa.",
+  "options": [
+   "a-ii, b-iv, c-iii, d-i",
+   "a-iii, b-ii, c-i, d-iv",
+   "a-i, b-iv, c-iii, d-ii",
+   "a-iii, b-iv, c-i, d-ii"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Herbarium – pressed specimens (iii); key – characters & alternates (iv); museum – preserved plants & animals (i); catalogue – list of species (ii).",
+  "topic": "The Living World",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-134",
+  "year": 2018,
+  "number": 134,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Winged pollen grains are present in",
+  "options": [
+   "Mango",
+   "Cycas",
+   "Mustard",
+   "Pinus"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Pinus pollen grains have two air sacs (wings) aiding wind dispersal.",
+  "topic": "Plant Kingdom",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-135",
+  "year": 2018,
+  "number": 135,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which one is wrongly matched?",
+  "options": [
+   "Gemma cups – Marchantia",
+   "Biflagellate zoospores – Brown algae",
+   "Uniflagellate gametes – Polysiphonia",
+   "Unicellular organism – Chlorella"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Polysiphonia is a red alga; red algae have non-flagellated gametes.",
+  "topic": "Plant Kingdom",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-136",
+  "year": 2018,
+  "number": 136,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which of the following options correctly represents the lung conditions in asthma and emphysema, respectively?",
+  "options": [
+   "Increased respiratory surface; Inflammation of bronchioles",
+   "Increased number of bronchioles; Increased respiratory surface",
+   "Inflammation of bronchioles; Decreased respiratory surface",
+   "Decreased respiratory surface; Inflammation of bronchioles"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Asthma: inflammation of bronchi/bronchioles. Emphysema: damaged alveolar walls ⇒ reduced respiratory surface.",
+  "topic": "Breathing and Exchange of Gases",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-137",
+  "year": 2018,
+  "number": 137,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Match the items given in Column I with those in Column II and select the correct option given below:\nColumn I: a. Tricuspid valve  b. Bicuspid valve  c. Semilunar valve\nColumn II: i. Between left atrium and left ventricle  ii. Between right ventricle and pulmonary artery  iii. Between right atrium and right ventricle",
+  "options": [
+   "a-i, b-ii, c-iii",
+   "a-i, b-iii, c-ii",
+   "a-iii, b-i, c-ii",
+   "a-ii, b-i, c-iii"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Tricuspid: RA–RV; bicuspid (mitral): LA–LV; semilunar: RV–pulmonary artery.",
+  "topic": "Body Fluids and Circulation",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-138",
+  "year": 2018,
+  "number": 138,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Match the items given in Column I with those in Column II and select the correct option given below:\nColumn I: a. Tidal volume  b. Inspiratory Reserve volume  c. Expiratory Reserve volume  d. Residual volume\nColumn II: i. 2500 – 3000 mL  ii. 1100 – 1200 mL  iii. 500 – 550 mL  iv. 1000 – 1100 mL",
+  "options": [
+   "a-i, b-iv, c-ii, d-iii",
+   "a-iii, b-i, c-iv, d-ii",
+   "a-iii, b-ii, c-i, d-iv",
+   "a-iv, b-iii, c-ii, d-i"
+  ],
+  "correctAnswer": 1,
+  "explanation": "TV 500–550 mL; IRV 2500–3000 mL; ERV 1000–1100 mL; RV 1100–1200 mL.",
+  "topic": "Breathing and Exchange of Gases",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-139",
+  "year": 2018,
+  "number": 139,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "The transparent lens in the human eye is held in its place by",
+  "options": [
+   "smooth muscles attached to the iris",
+   "ligaments attached to the iris",
+   "ligaments attached to the ciliary body",
+   "smooth muscles attached to the ciliary body"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The lens is held by suspensory ligaments attached to the ciliary body.",
+  "topic": "Neural Control and Coordination",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-140",
+  "year": 2018,
+  "number": 140,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which of the following is an amino acid derived hormone?",
+  "options": [
+   "Estradiol",
+   "Ecdysone",
+   "Epinephrine",
+   "Estriol"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Epinephrine is derived from tyrosine; the others are steroids.",
+  "topic": "Chemical Coordination and Integration",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-141",
+  "year": 2018,
+  "number": 141,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which of the following hormones can play a significant role in osteoporosis?",
+  "options": [
+   "Estrogen and Parathyroid hormone",
+   "Progesterone and Aldosterone",
+   "Aldosterone and Prolactin",
+   "Parathyroid hormone and Prolactin"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Low estrogen and excess PTH both cause bone resorption, leading to osteoporosis.",
+  "topic": "Chemical Coordination and Integration",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-142",
+  "year": 2018,
+  "number": 142,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which of the following structures or regions is incorrectly paired with its function?",
+  "options": [
+   "Hypothalamus : production of releasing hormones and regulation of temperature, hunger and thirst.",
+   "Limbic system : consists of fibre tracts that interconnect different regions of brain; controls movement.",
+   "Medulla oblongata : controls respiration and cardiovascular reflexes.",
+   "Corpus callosum : band of fibers connecting left and right cerebral hemispheres."
+  ],
+  "correctAnswer": 1,
+  "explanation": "The limbic system regulates emotions, sexual behaviour and motivation, not movement.",
+  "topic": "Neural Control and Coordination",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-143",
+  "year": 2018,
+  "number": 143,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "The amnion of mammalian embryo is derived from",
+  "options": [
+   "mesoderm and trophoblast",
+   "endoderm and mesoderm",
+   "ectoderm and mesoderm",
+   "ectoderm and endoderm"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The amnion is formed from ectoderm on the inside and somatic mesoderm on the outside.",
+  "topic": "Human Reproduction",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-144",
+  "year": 2018,
+  "number": 144,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Hormones secreted by the placenta to maintain pregnancy are",
+  "options": [
+   "hCG, hPL, progestogens, estrogens",
+   "hCG, hPL, estrogens, relaxin, oxytocin",
+   "hCG, hPL, progestogens, prolactin",
+   "hCG, progestogens, estrogens, glucocorticoids"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The placenta secretes hCG, hPL, estrogens and progestogens to maintain pregnancy.",
+  "topic": "Human Reproduction",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-145",
+  "year": 2018,
+  "number": 145,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "The difference between spermiogenesis and spermiation is",
+  "options": [
+   "In spermiogenesis spermatozoa from sertoli cells are released into the cavity of seminiferous tubules, while in spermiation spermatozoa are formed.",
+   "In spermiogenesis spermatozoa are formed, while in spermiation spermatids are formed.",
+   "In spermiogenesis spermatids are formed, while in spermiation spermatozoa are formed.",
+   "In spermiogenesis spermatozoa are formed, while in spermiation spermatozoa are released from sertoli cells into the cavity of seminiferous tubules."
+  ],
+  "correctAnswer": 3,
+  "explanation": "Spermiogenesis: spermatids → spermatozoa. Spermiation: release of sperm from Sertoli cells into the lumen.",
+  "topic": "Human Reproduction",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-146",
+  "year": 2018,
+  "number": 146,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "The contraceptive 'SAHELI'",
+  "options": [
+   "is an IUD.",
+   "increases the concentration of estrogen and prevents ovulation in females.",
+   "blocks estrogen receptors in the uterus, preventing eggs from getting implanted.",
+   "is a post-coital contraceptive."
+  ],
+  "correctAnswer": 2,
+  "explanation": "Saheli (centchroman) is a non-steroidal once-a-week pill that blocks estrogen receptors in the uterus, preventing implantation.",
+  "topic": "Reproductive Health",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-147",
+  "year": 2018,
+  "number": 147,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Ciliates differ from all other protozoans in",
+  "options": [
+   "using pseudopodia for capturing prey",
+   "having a contractile vacuole for removing excess water",
+   "using flagella for locomotion",
+   "having two types of nuclei"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Ciliates have a macronucleus and a micronucleus.",
+  "topic": "Animal Kingdom",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-148",
+  "year": 2018,
+  "number": 148,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Identify the vertebrate group of animals characterized by crop and gizzard in its digestive system.",
+  "options": [
+   "Aves",
+   "Reptilia",
+   "Amphibia",
+   "Osteichthyes"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Birds have a crop and gizzard as accessory digestive chambers.",
+  "topic": "Animal Kingdom",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-149",
+  "year": 2018,
+  "number": 149,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which of the following features is used to identify a male cockroach from a female cockroach?",
+  "options": [
+   "Forewings with darker tegmina",
+   "Presence of caudal styles",
+   "Presence of a boat shaped sternum on the 9th abdominal segment",
+   "Presence of anal cerci"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Anal (caudal) styles are present only in males; cerci occur in both sexes.",
+  "topic": "Structural Organisation in Animals",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-150",
+  "year": 2018,
+  "number": 150,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which one of these animals is not a homeotherm?",
+  "options": [
+   "Camelus",
+   "Chelone",
+   "Macropus",
+   "Psittacula"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Chelone (turtle) is a reptile, i.e., poikilothermic.",
+  "topic": "Animal Kingdom",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-151",
+  "year": 2018,
+  "number": 151,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which of the following animals does not undergo metamorphosis?",
+  "options": [
+   "Moth",
+   "Tunicate",
+   "Earthworm",
+   "Starfish"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Earthworm shows direct development without a larval stage.",
+  "topic": "Animal Kingdom",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-152",
+  "year": 2018,
+  "number": 152,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which of the following organisms are known as chief producers in the oceans?",
+  "options": [
+   "Cyanobacteria",
+   "Diatoms",
+   "Dinoflagellates",
+   "Euglenoids"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Diatoms are the chief producers in the oceans.",
+  "topic": "Biological Classification",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-153",
+  "year": 2018,
+  "number": 153,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which one of the following population interactions is widely used in medical science for the production of antibiotics?",
+  "options": [
+   "Parasitism",
+   "Mutualism",
+   "Commensalism",
+   "Amensalism"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Antibiotic-producing microbes inhibit others without being affected (amensalism/antibiosis).",
+  "topic": "Organisms and Populations",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-154",
+  "year": 2018,
+  "number": 154,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "All of the following are included in 'Ex-situ conservation' except",
+  "options": [
+   "Botanical gardens",
+   "Sacred groves",
+   "Wildlife safari parks",
+   "Seed banks"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Sacred groves are in-situ conservation.",
+  "topic": "Biodiversity and Conservation",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-155",
+  "year": 2018,
+  "number": 155,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Match the items given in Column I with those in Column II and select the correct option given below:\nColumn I: a. Eutrophication  b. Sanitary landfill  c. Snow blindness  d. Jhum cultivation\nColumn II: i. UV-B radiation  ii. Deforestation  iii. Nutrient enrichment  iv. Waste disposal",
+  "options": [
+   "a-iii, b-iv, c-i, d-ii",
+   "a-i, b-iii, c-iv, d-ii",
+   "a-ii, b-i, c-iii, d-iv",
+   "a-i, b-ii, c-iv, d-iii"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Eutrophication – nutrient enrichment; landfill – waste disposal; snow blindness – UV-B; jhum – deforestation.",
+  "topic": "Environmental Issues",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-156",
+  "year": 2018,
+  "number": 156,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "In a growing population of a country,",
+  "options": [
+   "reproductive and pre-reproductive individuals are equal in number.",
+   "reproductive individuals are less than the post-reproductive individuals.",
+   "pre-reproductive individuals are more than the reproductive individuals.",
+   "pre-reproductive individuals are less than the reproductive individuals."
+  ],
+  "correctAnswer": 2,
+  "explanation": "An expanding population has a broad-based (triangular) age pyramid: more pre-reproductive individuals.",
+  "topic": "Organisms and Populations",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-157",
+  "year": 2018,
+  "number": 157,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which part of poppy plant is used to obtain the drug \"Smack\"?",
+  "options": [
+   "Roots",
+   "Latex",
+   "Flowers",
+   "Leaves"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Smack (heroin) is derived from morphine extracted from the latex of Papaver somniferum.",
+  "topic": "Human Health and Disease",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-158",
+  "year": 2018,
+  "number": 158,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "All of the following are part of an operon except",
+  "options": [
+   "an enhancer",
+   "structural genes",
+   "an operator",
+   "a promoter"
+  ],
+  "correctAnswer": 0,
+  "explanation": "An operon comprises promoter, operator and structural genes (with regulator); enhancers are not part of it.",
+  "topic": "Molecular Basis of Inheritance",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-159",
+  "year": 2018,
+  "number": 159,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "A woman has an X-linked condition on one of her X chromosomes. This chromosome can be inherited by",
+  "options": [
+   "Only grandchildren",
+   "Only sons",
+   "Only daughters",
+   "Both sons and daughters"
+  ],
+  "correctAnswer": 3,
+  "explanation": "A mother passes an X chromosome to both sons and daughters.",
+  "topic": "Principles of Inheritance and Variation",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-160",
+  "year": 2018,
+  "number": 160,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "According to Hugo de Vries, the mechanism of evolution is",
+  "options": [
+   "Phenotypic variations",
+   "Saltation",
+   "Multiple step mutations",
+   "Minor mutations"
+  ],
+  "correctAnswer": 1,
+  "explanation": "De Vries proposed that large single-step mutations (saltation) cause speciation.",
+  "topic": "Evolution",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-161",
+  "year": 2018,
+  "number": 161,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "AGGTATCGCAT is a sequence from the coding strand of a gene. What will be the corresponding sequence of the transcribed mRNA?",
+  "options": [
+   "ACCUAUGCGAU",
+   "UGGTUTCGCAT",
+   "AGGUAUCGCAU",
+   "UCCAUAGCGUA"
+  ],
+  "correctAnswer": 2,
+  "explanation": "mRNA has the same sequence as the coding strand with U replacing T: AGGUAUCGCAU.",
+  "topic": "Molecular Basis of Inheritance",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-162",
+  "year": 2018,
+  "number": 162,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Match the items given in Column I with those in Column II and select the correct option given below:\nColumn I: a. Proliferative Phase  b. Secretory Phase  c. Menstruation\nColumn II: i. Breakdown of endometrial lining  ii. Follicular Phase  iii. Luteal Phase",
+  "options": [
+   "a-ii, b-iii, c-i",
+   "a-i, b-iii, c-ii",
+   "a-iii, b-ii, c-i",
+   "a-iii, b-i, c-ii"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Proliferative = follicular phase; secretory = luteal phase; menstruation = breakdown of endometrium.",
+  "topic": "Human Reproduction",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-163",
+  "year": 2018,
+  "number": 163,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Match the items given in Column I with those in Column II and select the correct option given below:\nColumn I: a. Glycosuria  b. Gout  c. Renal calculi  d. Glomerular nephritis\nColumn II: i. Accumulation of uric acid in joints  ii. Mass of crystallised salts within the kidney  iii. Inflammation in glomeruli  iv. Presence of glucose in urine",
+  "options": [
+   "a-ii, b-iii, c-i, d-iv",
+   "a-i, b-ii, c-iii, d-iv",
+   "a-iii, b-ii, c-iv, d-i",
+   "a-iv, b-i, c-ii, d-iii"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Glycosuria – glucose in urine; gout – uric acid in joints; renal calculi – crystallised salts; glomerulonephritis – inflamed glomeruli.",
+  "topic": "Excretory Products and their Elimination",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-164",
+  "year": 2018,
+  "number": 164,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Match the items given in Column I with those in Column II and select the correct option given below:\nColumn I (Function): a. Ultrafiltration  b. Concentration of urine  c. Transport of urine  d. Storage of urine\nColumn II (Part of Excretory System): i. Henle's loop  ii. Ureter  iii. Urinary bladder  iv. Malpighian corpuscle  v. Proximal convoluted tubule",
+  "options": [
+   "a-v, b-iv, c-i, d-ii",
+   "a-iv, b-i, c-ii, d-iii",
+   "a-iv, b-v, c-ii, d-iii",
+   "a-v, b-iv, c-i, d-iii"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Ultrafiltration – Malpighian corpuscle; concentration – Henle's loop; transport – ureter; storage – urinary bladder.",
+  "topic": "Excretory Products and their Elimination",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-165",
+  "year": 2018,
+  "number": 165,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which of the following gastric cells indirectly help in erythropoiesis?",
+  "options": [
+   "Goblet cells",
+   "Mucous cells",
+   "Chief cells",
+   "Parietal cells"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Parietal (oxyntic) cells secrete Castle's intrinsic factor needed to absorb vitamin B₁₂, which is required for RBC formation.",
+  "topic": "Digestion and Absorption",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-166",
+  "year": 2018,
+  "number": 166,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Match the items given in Column I with those in Column II and select the correct option given below:\nColumn I: a. Fibrinogen  b. Globulin  c. Albumin\nColumn II: i. Osmotic balance  ii. Blood clotting  iii. Defence mechanism",
+  "options": [
+   "a-i, b-iii, c-ii",
+   "a-i, b-ii, c-iii",
+   "a-iii, b-ii, c-i",
+   "a-ii, b-iii, c-i"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Fibrinogen – clotting; globulins – defence; albumin – osmotic balance.",
+  "topic": "Body Fluids and Circulation",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-167",
+  "year": 2018,
+  "number": 167,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which of the following is an occupational respiratory disorder?",
+  "options": [
+   "Botulism",
+   "Silicosis",
+   "Anthracis",
+   "Emphysema"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Silicosis results from long-term exposure to silica dust in industries such as stone grinding.",
+  "topic": "Breathing and Exchange of Gases",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-168",
+  "year": 2018,
+  "number": 168,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Calcium is important in skeletal muscle contraction because it",
+  "options": [
+   "detaches the myosin head from the actin filament.",
+   "activates the myosin ATPase by binding to it.",
+   "binds to troponin to remove the masking of active sites on actin for myosin.",
+   "prevents the formation of bonds between the myosin cross bridges and the actin filament."
+  ],
+  "correctAnswer": 2,
+  "explanation": "Ca²⁺ binds troponin, shifting tropomyosin to expose myosin-binding sites on actin.",
+  "topic": "Locomotion and Movement",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-169",
+  "year": 2018,
+  "number": 169,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Nissl bodies are mainly composed of",
+  "options": [
+   "Nucleic acids and SER",
+   "DNA and RNA",
+   "Proteins and lipids",
+   "Free ribosomes and RER"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Nissl granules in neuron cell bodies are RER with free ribosomes.",
+  "topic": "Neural Control and Coordination",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-170",
+  "year": 2018,
+  "number": 170,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which of these statements is incorrect?",
+  "options": [
+   "Glycolysis operates as long as it is supplied with NAD that can pick up hydrogen atoms.",
+   "Glycolysis occurs in cytosol.",
+   "Enzymes of TCA cycle are present in mitochondrial matrix.",
+   "Oxidative phosphorylation takes place in outer mitochondrial membrane."
+  ],
+  "correctAnswer": 3,
+  "explanation": "Oxidative phosphorylation occurs on the inner mitochondrial membrane.",
+  "topic": "Respiration in Plants",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-171",
+  "year": 2018,
+  "number": 171,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Select the incorrect match:",
+  "options": [
+   "Submetacentric chromosomes – L-shaped chromosomes",
+   "Allosomes – Sex chromosomes",
+   "Lampbrush chromosomes – Diplotene bivalents",
+   "Polytene chromosomes – Oocytes of amphibians"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Polytene chromosomes occur in salivary glands of Drosophila; lampbrush chromosomes occur in amphibian oocytes.",
+  "topic": "Cell: The Unit of Life",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-172",
+  "year": 2018,
+  "number": 172,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which of the following terms describe human dentition?",
+  "options": [
+   "Pleurodont, Monophyodont, Homodont",
+   "Thecodont, Diphyodont, Heterodont",
+   "Thecodont, Diphyodont, Homodont",
+   "Pleurodont, Diphyodont, Heterodont"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Human teeth sit in sockets (thecodont), have two sets (diphyodont) and are of different types (heterodont).",
+  "topic": "Digestion and Absorption",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-173",
+  "year": 2018,
+  "number": 173,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which of the following events does not occur in rough endoplasmic reticulum?",
+  "options": [
+   "Cleavage of signal peptide",
+   "Protein glycosylation",
+   "Protein folding",
+   "Phospholipid synthesis"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Lipid (phospholipid) synthesis takes place in the smooth ER.",
+  "topic": "Cell: The Unit of Life",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-174",
+  "year": 2018,
+  "number": 174,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Many ribosomes may associate with a single mRNA to form multiple copies of a polypeptide simultaneously. Such strings of ribosomes are termed as",
+  "options": [
+   "Plastidome",
+   "Polyhedral bodies",
+   "Polysome",
+   "Nucleosome"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Several ribosomes on one mRNA form a polysome (polyribosome).",
+  "topic": "Molecular Basis of Inheritance",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-175",
+  "year": 2018,
+  "number": 175,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "In which disease does mosquito transmitted pathogen cause chronic inflammation of lymphatic vessels?",
+  "options": [
+   "Ringworm disease",
+   "Ascariasis",
+   "Elephantiasis",
+   "Amoebiasis"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Wuchereria (filarial worm), spread by Culex mosquitoes, causes elephantiasis.",
+  "topic": "Human Health and Disease",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-176",
+  "year": 2018,
+  "number": 176,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which of the following is not an autoimmune disease?",
+  "options": [
+   "Alzheimer's disease",
+   "Rheumatoid arthritis",
+   "Psoriasis",
+   "Vitiligo"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Alzheimer's disease is neurodegenerative, not autoimmune.",
+  "topic": "Human Health and Disease",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-177",
+  "year": 2018,
+  "number": 177,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Among the following sets of examples for divergent evolution, select the incorrect option:",
+  "options": [
+   "Brain of bat, man and cheetah",
+   "Heart of bat, man and cheetah",
+   "Forelimbs of man, bat and cheetah",
+   "Eye of octopus, bat and man"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Eyes of octopus and mammals are analogous (convergent evolution).",
+  "topic": "Evolution",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-178",
+  "year": 2018,
+  "number": 178,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Conversion of milk to curd improves its nutritional value by increasing the amount of",
+  "options": [
+   "Vitamin B₁₂",
+   "Vitamin A",
+   "Vitamin D",
+   "Vitamin E"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Lactic acid bacteria increase vitamin B₁₂ content in curd.",
+  "topic": "Microbes in Human Welfare",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-179",
+  "year": 2018,
+  "number": 179,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "The similarity of bone structure in the forelimbs of many vertebrates is an example of",
+  "options": [
+   "Convergent evolution",
+   "Analogy",
+   "Homology",
+   "Adaptive radiation"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Same structural plan with different functions ⇒ homologous organs.",
+  "topic": "Evolution",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ },
+ {
+  "id": "neet-2018-180",
+  "year": 2018,
+  "number": 180,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which of the following characteristics represent 'Inheritance of blood groups' in humans?\na. Dominance\nb. Co-dominance\nc. Multiple allele\nd. Incomplete dominance\ne. Polygenic inheritance",
+  "options": [
+   "b, d and e",
+   "a, b and c",
+   "b, c and e",
+   "a, c and e"
+  ],
+  "correctAnswer": 1,
+  "explanation": "ABO blood groups: Iᴬ and Iᴮ dominant over i, co-dominant with each other, and three multiple alleles.",
+  "topic": "Principles of Inheritance and Variation",
+  "source": "NEET 2018 (official paper)",
+  "verified": false,
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+ }
+]

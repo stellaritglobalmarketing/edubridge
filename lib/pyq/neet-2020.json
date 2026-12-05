@@ -1,0 +1,3602 @@
+[
+ {
+  "id": "neet-2020-1",
+  "year": 2020,
+  "number": 1,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which of the following is not an attribute of a population ?",
+  "options": [
+   "Sex ratio",
+   "Natality",
+   "Mortality",
+   "Species interaction"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Sex ratio, natality, mortality are population attributes; species interaction is a community-level feature.",
+  "topic": "Organisms and Populations",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-2",
+  "year": 2020,
+  "number": 2,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "The process of growth is maximum during :",
+  "options": [
+   "Log phase",
+   "Lag phase",
+   "Senescence",
+   "Dormancy"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Growth is maximum in the log (exponential) phase.",
+  "topic": "Plant Growth",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-3",
+  "year": 2020,
+  "number": 3,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "The roots that originate from the base of the stem are :",
+  "options": [
+   "Fibrous roots",
+   "Primary roots",
+   "Prop roots",
+   "Lateral roots"
+  ],
+  "correctAnswer": 0,
+  "explanation": "In monocots, fibrous roots originate from the base of the stem.",
+  "topic": "Morphology of Flowering Plants",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-4",
+  "year": 2020,
+  "number": 4,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Match the following diseases with the causative organism and select the correct option. Column - I Column - II (a) Typhoid (i) Wuchereria (b) Pneumonia (ii) Plasmodium (c) Filariasis (iii) Salmonella (d) Malaria (iv) Haemophilus (a) (b) (c) (d)",
+  "options": [
+   "(i) (iii) (ii) (iv)",
+   "(iii) (iv) (i) (ii)",
+   "(ii) (i) (iii) (iv)",
+   "(iv) (i) (ii) (iii)"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Typhoid–Salmonella, Pneumonia–Haemophilus, Filariasis–Wuchereria, Malaria–Plasmodium.",
+  "topic": "Human Health and Disease",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-5",
+  "year": 2020,
+  "number": 5,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "In which of the following techniques, the embryos are transferred to assist those females who cannot conceive ?",
+  "options": [
+   "ZIFT and IUT",
+   "GIFT and ZIFT",
+   "ICSI and ZIFT",
+   "GIFT and ICSI"
+  ],
+  "correctAnswer": 0,
+  "explanation": "ZIFT (up to 8 blastomeres) and IUT (more than 8 blastomeres) transfer embryos; GIFT transfers gametes, ICSI injects sperm.",
+  "topic": "Reproductive Health",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-6",
+  "year": 2020,
+  "number": 6,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Identify the wrong statement with reference to the gene ‘I’ that controls ABO blood groups.",
+  "options": [
+   "The gene (I) has three alleles.",
+   "A person will have only two of the three alleles.",
+   "When IA and IB are present together, they express same type of sugar.",
+   "Allele ‘i’ does not produce any sugar."
+  ],
+  "correctAnswer": 2,
+  "explanation": "IA and IB are co-dominant and produce different sugars (A and B), not the same sugar.",
+  "topic": "Principles of Inheritance",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-7",
+  "year": 2020,
+  "number": 7,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Choose the correct pair from the following :",
+  "options": [
+   "Ligases - Join the two DNA molecules",
+   "Polymerases - Break the DNA into fragments",
+   "Nucleases - Separate the two strands of DNA",
+   "Exonucleases - Make cuts at specific positions within DNA"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Ligases join DNA fragments; nucleases cut, polymerases synthesise.",
+  "topic": "Biotechnology Principles",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-8",
+  "year": 2020,
+  "number": 8,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Select the correct match.",
+  "options": [
+   "Haemophilia - Y linked",
+   "Phenylketonuria - Autosomal dominant trait",
+   "Sickle cell anaemia - Autosomal recessive trait, chromosome-11",
+   "Thalassemia - X linked"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Sickle cell anaemia is autosomal recessive, HBB gene on chromosome 11.",
+  "topic": "Genetic Disorders",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-9",
+  "year": 2020,
+  "number": 9,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Match the following columns and select the correct option. Column - I Column - II (a) Gregarious, polyphagous (i) Asterias pest (b) Adult with radial (ii) Scorpion symmetry and larva with bilateral symmetry (c) Book lungs (iii) Ctenoplana (d) Bioluminescence (iv) Locusta (a) (b) (c) (d)",
+  "options": [
+   "(i) (iii) (ii) (iv)",
+   "(iv) (i) (ii) (iii)",
+   "(iii) (ii) (i) (iv)",
+   "(ii) (i) (iii) (iv)"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Locusta–gregarious pest, Asterias–radial adult/bilateral larva, Scorpion–book lungs, Ctenoplana–bioluminescence.",
+  "topic": "Animal Kingdom",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-10",
+  "year": 2020,
+  "number": 10,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "The infectious stage of Plasmodium that enters the human body is :",
+  "options": [
+   "Trophozoites",
+   "Sporozoites",
+   "Female gametocytes",
+   "Male gametocytes"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Sporozoites enter human blood through the bite of female Anopheles.",
+  "topic": "Human Health and Disease",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-11",
+  "year": 2020,
+  "number": 11,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Identify the substances having glycosidic bond and peptide bond, respectively in their structure :",
+  "options": [
+   "Chitin, cholesterol",
+   "Glycerol, trypsin",
+   "Cellulose, lecithin",
+   "Inulin, insulin"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Inulin (polysaccharide) has glycosidic bonds; insulin (protein) has peptide bonds.",
+  "topic": "Biomolecules",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-12",
+  "year": 2020,
+  "number": 12,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "The plant parts which consist of two generations - one within the other : (a) Pollen grains inside the anther (b) Germinated pollen grain with two male gametes (c) Seed inside the fruit (d) Embryo sac inside the ovule",
+  "options": [
+   "(a) only",
+   "(a), (b) and (c)",
+   "(c) and (d)",
+   "(a) and (d)"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Pollen inside anther and embryo sac inside ovule show gametophyte within sporophyte.",
+  "topic": "Sexual Reproduction in Flowering Plants",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-13",
+  "year": 2020,
+  "number": 13,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "The product(s) of reaction catalyzed by nitrogenase in root nodules of leguminous plants is/are :",
+  "options": [
+   "Ammonia alone",
+   "Nitrate alone",
+   "Ammonia and oxygen",
+   "Ammonia and hydrogen"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Nitrogenase: N2 + 8e- + 8H+ + 16ATP → 2NH3 + H2.",
+  "topic": "Mineral Nutrition",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-14",
+  "year": 2020,
+  "number": 14,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Identify the correct statement with regard to G1 phase (Gap 1) of interphase.",
+  "options": [
+   "DNA synthesis or replication takes place.",
+   "Reorganisation of all cell components takes place.",
+   "Cell is metabolically active, grows but does not replicate its DNA.",
+   "Nuclear Division takes place."
+  ],
+  "correctAnswer": 2,
+  "explanation": "In G1 the cell is metabolically active and grows but does not replicate DNA.",
+  "topic": "Cell Cycle",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-15",
+  "year": 2020,
+  "number": 15,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Cuboidal epithelium with brush border of microvilli is found in :",
+  "options": [
+   "lining of intestine",
+   "ducts of salivary glands",
+   "proximal convoluted tubule of nephron",
+   "eustachian tube"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Cuboidal epithelium with brush border is found in PCT of nephron.",
+  "topic": "Structural Organisation in Animals",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-16",
+  "year": 2020,
+  "number": 16,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which of the following statements about inclusion bodies is incorrect ?",
+  "options": [
+   "They are not bound by any membrane.",
+   "These are involved in ingestion of food particles.",
+   "They lie free in the cytoplasm.",
+   "These represent reserve material in cytoplasm."
+  ],
+  "correctAnswer": 1,
+  "explanation": "Inclusion bodies are reserve materials, not involved in ingestion of food.",
+  "topic": "Cell: The Unit of Life",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-17",
+  "year": 2020,
+  "number": 17,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which is the important site of formation of glycoproteins and glycolipids in eukaryotic cells ?",
+  "options": [
+   "Endoplasmic reticulum",
+   "Peroxisomes",
+   "Golgi bodies",
+   "Polysomes"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Golgi bodies are the main site of formation of glycoproteins and glycolipids.",
+  "topic": "Cell: The Unit of Life",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-18",
+  "year": 2020,
+  "number": 18,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "In gel electrophoresis, separated DNA fragments can be visualized with the help of :",
+  "options": [
+   "Acetocarmine in bright blue light",
+   "Ethidium bromide in UV radiation",
+   "Acetocarmine in UV radiation",
+   "Ethidium bromide in infrared radiation"
+  ],
+  "correctAnswer": 1,
+  "explanation": "DNA stained with ethidium bromide shows orange bands under UV light.",
+  "topic": "Biotechnology Principles",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-19",
+  "year": 2020,
+  "number": 19,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Identify the wrong statement with reference to transport of oxygen.",
+  "options": [
+   "Binding of oxygen with haemoglobin is mainly related to partial pressure of O2.",
+   "Partial pressure of CO2 can interfere with O2 binding with haemoglobin.",
+   "Higher H+ conc. in alveoli favours the formation of oxyhaemoglobin.",
+   "Low pCO2 in alveoli favours the formation of oxyhaemoglobin."
+  ],
+  "correctAnswer": 2,
+  "explanation": "Lower (not higher) H+ concentration in alveoli favours oxyhaemoglobin formation.",
+  "topic": "Breathing and Exchange of Gases",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-20",
+  "year": 2020,
+  "number": 20,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Ray florets have :",
+  "options": [
+   "Inferior ovary",
+   "Superior ovary",
+   "Hypogynous ovary",
+   "Half inferior ovary"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Ray florets of sunflower (Asteraceae) have inferior ovary (epigynous).",
+  "topic": "Morphology of Flowering Plants",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-21",
+  "year": 2020,
+  "number": 21,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "The specific palindromic sequence which is recognized by EcoRI is :",
+  "options": [
+   "5' - GAATTC - 3' 3' - CTTAAG - 5'",
+   "5' - GGAACC - 3' 3' - CCTTGG - 5'",
+   "5' - CTTAAG - 3' 3' - GAATTC - 5'",
+   "5' - GGATCC - 3' 3' - CCTAGG - 5'"
+  ],
+  "correctAnswer": 0,
+  "explanation": "EcoRI recognises 5'-GAATTC-3' / 3'-CTTAAG-5'.",
+  "topic": "Biotechnology Principles",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-22",
+  "year": 2020,
+  "number": 22,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Identify the wrong statement with regard to Restriction Enzymes.",
+  "options": [
+   "Each restriction enzyme functions by inspecting the length of a DNA sequence.",
+   "They cut the strand of DNA at palindromic sites.",
+   "They are useful in genetic engineering.",
+   "Sticky ends can be joined by using DNA ligases."
+  ],
+  "correctAnswer": 3,
+  "explanation": "As per the NTA final answer key the correct option is (4).",
+  "topic": "Biotechnology Principles",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-23",
+  "year": 2020,
+  "number": 23,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which of the following is put into Anaerobic sludge digester for further sewage treatment ?",
+  "options": [
+   "Primary sludge",
+   "Floating debris",
+   "Effluents of primary treatment",
+   "Activated sludge"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Part of activated sludge is pumped into anaerobic sludge digesters.",
+  "topic": "Microbes in Human Welfare",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-24",
+  "year": 2020,
+  "number": 24,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Select the correct events that occur during inspiration. (a) Contraction of diaphragm (b) Contraction of external inter-costal muscles (c) Pulmonary volume decreases (d) Intra pulmonary pressure increases",
+  "options": [
+   "(a) and (b)",
+   "(c) and (d)",
+   "(a), (b) and (d)",
+   "only (d)"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Inspiration: diaphragm and external intercostals contract; pulmonary volume increases, pressure decreases.",
+  "topic": "Breathing and Exchange of Gases",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-25",
+  "year": 2020,
+  "number": 25,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "If the head of cockroach is removed, it may live for few days because :",
+  "options": [
+   "the supra-oesophageal ganglia of the cockroach are situated in ventral part of abdomen.",
+   "the cockroach does not have nervous system.",
+   "the head holds a small proportion of a nervous system while the rest is situated along the ventral part of its body.",
+   "the head holds a 1/3rd of a nervous system while the rest is situated along the dorsal part of its body."
+  ],
+  "correctAnswer": 2,
+  "explanation": "Cockroach head holds only a small part of the nervous system; the rest is along the ventral body.",
+  "topic": "Structural Organisation in Animals",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-26",
+  "year": 2020,
+  "number": 26,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which of the following statements are true for the phylum-Chordata ? (a) In Urochordata notochord extends from head to tail and it is present throughout their life. (b) In Vertebrata notochord is present during the embryonic period only. (c) Central nervous system is dorsal and hollow. (d) Chordata is divided into 3 subphyla : Hemichordata, Tunicata and Cephalochordata.",
+  "options": [
+   "(d) and (c)",
+   "(c) and (a)",
+   "(a) and (b)",
+   "(b) and (c)"
+  ],
+  "correctAnswer": 3,
+  "explanation": "In vertebrates notochord is embryonic only; CNS is dorsal and hollow.",
+  "topic": "Animal Kingdom",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-27",
+  "year": 2020,
+  "number": 27,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Match the organism with its use in biotechnology. (a) Bacillus (i) Cloning vector thuringiensis (b) Thermus (ii) Construction of aquaticus first rDNA molecule (c) Agrobacterium (iii) DNA polymerase tumefaciens (d) Salmonella (iv) Cry proteins typhimurium Select the correct option from the following : (a) (b) (c) (d)",
+  "options": [
+   "(ii) (iv) (iii) (i)",
+   "(iv) (iii) (i) (ii)",
+   "(iii) (ii) (iv) (i)",
+   "(iii) (iv) (i) (ii)"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Bt–Cry proteins, Thermus aquaticus–Taq polymerase, Agrobacterium–cloning vector, Salmonella–first rDNA.",
+  "topic": "Biotechnology Applications",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-28",
+  "year": 2020,
+  "number": 28,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Match the following concerning essential elements and their functions in plants : (a) Iron (i) Photolysis of water (b) Zinc (ii) Pollen germination (c) Boron (iii) Required for chlorophyll biosynthesis (d) Manganese (iv) IAA biosynthesis Select the correct option : (a) (b) (c) (d)",
+  "options": [
+   "(ii) (i) (iv) (iii)",
+   "(iv) (iii) (ii) (i)",
+   "(iii) (iv) (ii) (i)",
+   "(iv) (i) (ii) (iii)"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Fe–chlorophyll synthesis, Zn–IAA synthesis, B–pollen germination, Mn–photolysis of water.",
+  "topic": "Mineral Nutrition",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-29",
+  "year": 2020,
+  "number": 29,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Identify the incorrect statement.",
+  "options": [
+   "Heart wood does not conduct water but gives mechanical support.",
+   "Sapwood is involved in conduction of water and minerals from root to leaf.",
+   "Sapwood is the innermost secondary xylem and is lighter in colour.",
+   "Due to deposition of tannins, resins, oils etc., heart wood is dark in colour."
+  ],
+  "correctAnswer": 2,
+  "explanation": "Sapwood is the outer (peripheral) secondary xylem, not innermost.",
+  "topic": "Anatomy of Flowering Plants",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-30",
+  "year": 2020,
+  "number": 30,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Match the following : (a) Inhibitor of catalytic (i) Ricin activity (b) Possess peptide bonds (ii) Malonate (c) Cell wall material in (iii) Chitin fungi (d) Secondary metabolite (iv) Collagen Choose the correct option from the following : (a) (b) (c) (d)",
+  "options": [
+   "(ii) (iv) (iii) (i)",
+   "(iii) (i) (iv) (ii)",
+   "(iii) (iv) (i) (ii)",
+   "(ii) (iii) (i) (iv)"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Malonate inhibits succinic dehydrogenase, collagen has peptide bonds, chitin in fungal wall, ricin is a secondary metabolite.",
+  "topic": "Biomolecules",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-31",
+  "year": 2020,
+  "number": 31,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Meiotic division of the secondary oocyte is completed :",
+  "options": [
+   "Prior to ovulation",
+   "At the time of copulation",
+   "After zygote formation",
+   "At the time of fusion of a sperm with an ovum"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Meiosis II of secondary oocyte completes when sperm fuses with the ovum.",
+  "topic": "Human Reproduction",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-32",
+  "year": 2020,
+  "number": 32,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "According to Robert May, the global species diversity is about :",
+  "options": [
+   "1.5 million",
+   "20 million",
+   "50 million",
+   "7 million"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Robert May estimated global species diversity at about 7 million.",
+  "topic": "Biodiversity and Conservation",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-33",
+  "year": 2020,
+  "number": 33,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "The first phase of translation is :",
+  "options": [
+   "Binding of mRNA to ribosome",
+   "Recognition of DNA molecule",
+   "Aminoacylation of tRNA",
+   "Recognition of an anti-codon"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Charging of tRNA (aminoacylation) is the first step of translation.",
+  "topic": "Molecular Basis of Inheritance",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-34",
+  "year": 2020,
+  "number": 34,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which of the following regions of the globe exhibits highest species diversity ?",
+  "options": [
+   "Western Ghats of India",
+   "Madagascar",
+   "Himalayas",
+   "Amazon forests"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Amazon rainforest has the highest species diversity.",
+  "topic": "Biodiversity and Conservation",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-35",
+  "year": 2020,
+  "number": 35,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which of the following statements is not correct ?",
+  "options": [
+   "In man insulin is synthesised as a proinsulin.",
+   "The proinsulin has an extra peptide called C-peptide.",
+   "The functional insulin has A and B chains linked together by hydrogen bonds.",
+   "Genetically engineered insulin is produced in E-Coli."
+  ],
+  "correctAnswer": 2,
+  "explanation": "A and B chains of insulin are linked by disulphide bonds, not hydrogen bonds.",
+  "topic": "Biotechnology Applications",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-36",
+  "year": 2020,
+  "number": 36,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "The transverse section of a plant shows following anatomical features : (a) Large number of scattered vascular bundles surrounded by bundle sheath. (b) Large conspicuous parenchymatous ground tissue. (c) Vascular bundles conjoint and closed. (d) Phloem parenchyma absent. Identify the category of plant and its part :",
+  "options": [
+   "Monocotyledonous stem",
+   "Monocotyledonous root",
+   "Dicotyledonous stem",
+   "Dicotyledonous root"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Scattered closed bundles with sheath and no phloem parenchyma = monocot stem.",
+  "topic": "Anatomy of Flowering Plants",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-37",
+  "year": 2020,
+  "number": 37,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Match the following columns and select the correct option. Column - I Column - II (a) 6 - 15 pairs of (i) Trygon gill slits (b) Heterocercal (ii) Cyclostomes caudal fin (c) Air Bladder (iii) Chondrichthyes (d) Poison sting (iv) Osteichthyes (a) (b) (c) (d)",
+  "options": [
+   "(ii) (iii) (iv) (i)",
+   "(iii) (iv) (i) (ii)",
+   "(iv) (ii) (iii) (i)",
+   "(i) (iv) (iii) (ii)"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Cyclostomes 6-15 gill slits, Chondrichthyes heterocercal fin, Osteichthyes air bladder, Trygon poison sting.",
+  "topic": "Animal Kingdom",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-38",
+  "year": 2020,
+  "number": 38,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "From his experiments, S.L. Miller produced amino acids by mixing the following in a closed flask :",
+  "options": [
+   "CH4, H2, NH3 and water vapor at 800°C",
+   "CH3, H2, NH4 and water vapor at 800°C",
+   "CH4, H2, NH3 and water vapor at 600°C",
+   "CH3, H2, NH3 and water vapor at 600°C"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Miller used CH4, H2, NH3 and water vapour at 800°C.",
+  "topic": "Evolution",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-39",
+  "year": 2020,
+  "number": 39,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Embryological support for evolution was disapproved by :",
+  "options": [
+   "Karl Ernst von Baer",
+   "Alfred Wallace",
+   "Charles Darwin",
+   "Oparin"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Karl Ernst von Baer disapproved embryological support (recapitulation) for evolution.",
+  "topic": "Evolution",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-40",
+  "year": 2020,
+  "number": 40,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "The process responsible for facilitating loss of water in liquid form from the tip of grass blades at night and in early morning is :",
+  "options": [
+   "Transpiration",
+   "Root pressure",
+   "Imbibition",
+   "Plasmolysis"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Guttation at night/early morning is due to root pressure.",
+  "topic": "Transport in Plants",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-41",
+  "year": 2020,
+  "number": 41,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Secondary metabolites such as nicotine, strychnine and caffeine are produced by plants for their :",
+  "options": [
+   "Nutritive value",
+   "Growth response",
+   "Defence action",
+   "Effect on reproduction"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Secondary metabolites like nicotine, caffeine and strychnine serve in defence.",
+  "topic": "Biomolecules",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-42",
+  "year": 2020,
+  "number": 42,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "The oxygenation activity of RuBisCo enzyme in photorespiration leads to the formation of :",
+  "options": [
+   "2 molecules of 3-C compound",
+   "1 molecule of 3-C compound",
+   "1 molecule of 6-C compound",
+   "1 molecule of 4-C compound and 1 molecule of 2-C compound"
+  ],
+  "correctAnswer": 1,
+  "explanation": "RuBP + O2 → one PGA (3C) + one phosphoglycolate (2C); so one molecule of 3-C compound.",
+  "topic": "Photosynthesis in Higher Plants",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-43",
+  "year": 2020,
+  "number": 43,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Bt cotton variety that was developed by the introduction of toxin gene of Bacillus thuringiensis (Bt) is resistant to :",
+  "options": [
+   "Insect pests",
+   "Fungal diseases",
+   "Plant nematodes",
+   "Insect predators"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Bt cotton is resistant to insect pests (bollworms).",
+  "topic": "Biotechnology Applications",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-44",
+  "year": 2020,
+  "number": 44,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which of the following refer to correct example(s) of organisms which have evolved due to changes in environment brought about by anthropogenic action ? (a) Darwin’s Finches of Galapagos islands. (b) Herbicide resistant weeds. (c) Drug resistant eukaryotes. (d) Man-created breeds of domesticated animals like dogs.",
+  "options": [
+   "only (a)",
+   "(a) and (c)",
+   "(b), (c) and (d)",
+   "only (d)"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Herbicide-resistant weeds, drug-resistant eukaryotes and dog breeds are anthropogenic evolution.",
+  "topic": "Evolution",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-45",
+  "year": 2020,
+  "number": 45,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Identify the wrong statement with reference to immunity.",
+  "options": [
+   "When exposed to antigen (living or dead) antibodies are produced in the host’s body. It is called “Active immunity”.",
+   "When ready-made antibodies are directly given, it is called “Passive immunity”.",
+   "Active immunity is quick and gives full response.",
+   "Foetus receives some antibodies from mother, it is an example for passive immunity."
+  ],
+  "correctAnswer": 2,
+  "explanation": "Active immunity is slow and takes time to give full response.",
+  "topic": "Human Health and Disease",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-46",
+  "year": 2020,
+  "number": 46,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "By which method was a new breed ‘Hisardale’ of sheep formed by using Bikaneri ewes and Marino rams ?",
+  "options": [
+   "Out crossing",
+   "Mutational breeding",
+   "Cross breeding",
+   "Inbreeding"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Hisardale was produced by cross breeding Bikaneri ewes and Marino rams.",
+  "topic": "Strategies for Enhancement in Food Production",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-47",
+  "year": 2020,
+  "number": 47,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Identify the correct statement with reference to human digestive system.",
+  "options": [
+   "Ileum opens into small intestine.",
+   "Serosa is the innermost layer of the alimentary canal.",
+   "Ileum is a highly coiled part.",
+   "Vermiform appendix arises from duodenum."
+  ],
+  "correctAnswer": 2,
+  "explanation": "Ileum is the highly coiled part of the small intestine.",
+  "topic": "Digestion and Absorption",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-48",
+  "year": 2020,
+  "number": 48,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Match the following columns and select the correct option. Column - I Column - II (a) Clostridium (i) Cyclosporin-A butylicum (b) Trichoderma (ii) Butyric Acid polysporum (c) Monascus (iii) Citric Acid purpureus (d) Aspergillus niger (iv) Blood cholesterol lowering agent (a) (b) (c) (d)",
+  "options": [
+   "(iii) (iv) (ii) (i)",
+   "(ii) (i) (iv) (iii)",
+   "(i) (ii) (iv) (iii)",
+   "(iv) (iii) (ii) (i)"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Clostridium–butyric acid, Trichoderma–cyclosporin A, Monascus–statins, Aspergillus–citric acid.",
+  "topic": "Microbes in Human Welfare",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-49",
+  "year": 2020,
+  "number": 49,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Presence of which of the following conditions in urine are indicative of Diabetes Mellitus ?",
+  "options": [
+   "Uremia and Ketonuria",
+   "Uremia and Renal Calculi",
+   "Ketonuria and Glycosuria",
+   "Renal calculi and Hyperglycaemia"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Ketonuria and glycosuria indicate diabetes mellitus.",
+  "topic": "Excretory Products",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-50",
+  "year": 2020,
+  "number": 50,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Floridean starch has structure similar to :",
+  "options": [
+   "Starch and cellulose",
+   "Amylopectin and glycogen",
+   "Mannitol and algin",
+   "Laminarin and cellulose"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Floridean starch (red algae) resembles amylopectin and glycogen.",
+  "topic": "Plant Kingdom",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-51",
+  "year": 2020,
+  "number": 51,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Select the option including all sexually transmitted diseases.",
+  "options": [
+   "Gonorrhoea, Syphilis, Genital herpes",
+   "Gonorrhoea, Malaria, Genital herpes",
+   "AIDS, Malaria, Filaria",
+   "Cancer, AIDS, Syphilis"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Gonorrhoea, syphilis and genital herpes are STDs.",
+  "topic": "Reproductive Health",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-52",
+  "year": 2020,
+  "number": 52,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Match the following with respect to meiosis : (a) Zygotene (i) Terminalization (b) Pachytene (ii) Chiasmata (c) Diplotene (iii) Crossing over (d) Diakinesis (iv) Synapsis Select the correct option from the following : (a) (b) (c) (d)",
+  "options": [
+   "(iii) (iv) (i) (ii)",
+   "(iv) (iii) (ii) (i)",
+   "(i) (ii) (iv) (iii)",
+   "(ii) (iv) (iii) (i)"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Zygotene–synapsis, Pachytene–crossing over, Diplotene–chiasmata, Diakinesis–terminalisation.",
+  "topic": "Cell Cycle",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-53",
+  "year": 2020,
+  "number": 53,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which of the following pairs is of unicellular algae ?",
+  "options": [
+   "Laminaria and Sargassum",
+   "Gelidium and Gracilaria",
+   "Anabaena and Volvox",
+   "Chlorella and Spirulina"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Chlorella and Spirulina are unicellular algae.",
+  "topic": "Plant Kingdom",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-54",
+  "year": 2020,
+  "number": 54,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which of the following hormone levels will cause release of ovum (ovulation) from the graffian follicle ?",
+  "options": [
+   "High concentration of Estrogen",
+   "High concentration of Progesterone",
+   "Low concentration of LH",
+   "Low concentration of FSH"
+  ],
+  "correctAnswer": 0,
+  "explanation": "High estrogen triggers LH surge which causes ovulation.",
+  "topic": "Human Reproduction",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-55",
+  "year": 2020,
+  "number": 55,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Match the following columns and select the correct option. Column - I Column - II (a) Bt cotton (i) Gene therapy (b) Adenosine (ii) Cellular defence deaminase deficiency (c) RNAi (iii) Detection of HIV infection (d) PCR (iv) Bacillus thuringiensis (a) (b) (c) (d)",
+  "options": [
+   "(iv) (i) (ii) (iii)",
+   "(iii) (ii) (i) (iv)",
+   "(ii) (iii) (iv) (i)",
+   "(i) (ii) (iii) (iv)"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Bt cotton–B. thuringiensis, ADA deficiency–gene therapy, RNAi–cellular defence, PCR–HIV detection.",
+  "topic": "Biotechnology Applications",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-56",
+  "year": 2020,
+  "number": 56,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Montreal protocol was signed in 1987 for control of :",
+  "options": [
+   "Transport of Genetically modified organisms from one country to another",
+   "Emission of ozone depleting substances",
+   "Release of Green House gases",
+   "Disposal of e-wastes"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Montreal Protocol (1987) controls ozone-depleting substances.",
+  "topic": "Environmental Issues",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-57",
+  "year": 2020,
+  "number": 57,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which of the following is correct about viroids ?",
+  "options": [
+   "They have RNA with protein coat.",
+   "They have free RNA without protein coat.",
+   "They have DNA with protein coat.",
+   "They have free DNA without protein coat."
+  ],
+  "correctAnswer": 1,
+  "explanation": "Viroids are free RNA without protein coat.",
+  "topic": "Biological Classification",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-58",
+  "year": 2020,
+  "number": 58,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "The ovary is half inferior in :",
+  "options": [
+   "Brinjal",
+   "Mustard",
+   "Sunflower",
+   "Plum"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Plum, rose, peach have half-inferior (perigynous) ovary.",
+  "topic": "Morphology of Flowering Plants",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-59",
+  "year": 2020,
+  "number": 59,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "The enzyme enterokinase helps in conversion of :",
+  "options": [
+   "protein into polypeptides",
+   "trypsinogen into trypsin",
+   "caseinogen into casein",
+   "pepsinogen into pepsin"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Enterokinase converts trypsinogen to trypsin.",
+  "topic": "Digestion and Absorption",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-60",
+  "year": 2020,
+  "number": 60,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Match the trophic levels with their correct species examples in grassland ecosystem. (a) Fourth trophic level (i) Crow (b) Second trophic level (ii) Vulture (c) First trophic level (iii) Rabbit (d) Third trophic level (iv) Grass Select the correct option : (a) (b) (c) (d)",
+  "options": [
+   "(ii) (iii) (iv) (i)",
+   "(iii) (ii) (i) (iv)",
+   "(iv) (iii) (ii) (i)",
+   "(i) (ii) (iii) (iv)"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Grass (1st), Rabbit (2nd), Crow (3rd), Vulture (4th).",
+  "topic": "Ecosystem",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-61",
+  "year": 2020,
+  "number": 61,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "How many true breeding pea plant varieties did Mendel select as pairs, which were similar except in one character with contrasting traits ?",
+  "options": [
+   "4",
+   "2",
+   "14",
+   "8"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Mendel selected 14 true-breeding varieties as 7 pairs of contrasting traits.",
+  "topic": "Principles of Inheritance",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-62",
+  "year": 2020,
+  "number": 62,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Match the following columns and select the correct option. Column - I Column - II (a) Organ of Corti (i) Connects middle ear and pharynx (b) Cochlea (ii) Coiled part of the labyrinth (c) Eustachian tube (iii) Attached to the oval window (d) Stapes (iv) Located on the basilar membrane (a) (b) (c) (d)",
+  "options": [
+   "(ii) (iii) (i) (iv)",
+   "(iii) (i) (iv) (ii)",
+   "(iv) (ii) (i) (iii)",
+   "(i) (ii) (iv) (iii)"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Organ of Corti on basilar membrane, cochlea is coiled labyrinth, Eustachian tube connects middle ear to pharynx, stapes attached to oval window.",
+  "topic": "Neural Control and Coordination",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-63",
+  "year": 2020,
+  "number": 63,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "In water hyacinth and water lily, pollination takes place by :",
+  "options": [
+   "insects or wind",
+   "water currents only",
+   "wind and water",
+   "insects and water"
+  ],
+  "correctAnswer": 0,
+  "explanation": "In water hyacinth and water lily flowers emerge above water and are pollinated by insects or wind.",
+  "topic": "Sexual Reproduction in Flowering Plants",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-64",
+  "year": 2020,
+  "number": 64,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Name the plant growth regulator which upon spraying on sugarcane crop, increases the length of stem, thus increasing the yield of sugarcane crop.",
+  "options": [
+   "Cytokinin",
+   "Gibberellin",
+   "Ethylene",
+   "Abscisic acid"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Gibberellin spray on sugarcane increases stem length and yield.",
+  "topic": "Plant Growth",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-65",
+  "year": 2020,
+  "number": 65,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "In light reaction, plastoquinone facilitates the transfer of electrons from :",
+  "options": [
+   "PS-II to Cytb6f complex",
+   "Cytb6f complex to PS-I",
+   "PS-I to NADP+",
+   "PS-I to ATP synthase"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Plastoquinone carries electrons from PS-II to cytochrome b6f complex.",
+  "topic": "Photosynthesis in Higher Plants",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-66",
+  "year": 2020,
+  "number": 66,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which of the following is not an inhibitory substance governing seed dormancy ?",
+  "options": [
+   "Gibberellic acid",
+   "Abscisic acid",
+   "Phenolic acid",
+   "Para-ascorbic acid"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Gibberellic acid breaks dormancy; ABA, phenolic acid, para-ascorbic acid are inhibitors.",
+  "topic": "Plant Growth",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-67",
+  "year": 2020,
+  "number": 67,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Name the enzyme that facilitates opening of DNA helix during transcription.",
+  "options": [
+   "DNA ligase",
+   "DNA helicase",
+   "DNA polymerase",
+   "RNA polymerase"
+  ],
+  "correctAnswer": 3,
+  "explanation": "RNA polymerase itself opens the DNA helix during transcription.",
+  "topic": "Molecular Basis of Inheritance",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-68",
+  "year": 2020,
+  "number": 68,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which of the following would help in prevention of diuresis ?",
+  "options": [
+   "More water reabsorption due to undersecretion of ADH",
+   "Reabsorption of Na+ and water from renal tubules due to aldosterone",
+   "Atrial natriuretic factor causes vasoconstriction",
+   "Decrease in secretion of renin by JG cells"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Aldosterone causes reabsorption of Na+ and water, preventing diuresis.",
+  "topic": "Excretory Products",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-69",
+  "year": 2020,
+  "number": 69,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "In relation to Gross primary productivity and Net primary productivity of an ecosystem, which one of the following statements is correct ?",
+  "options": [
+   "Gross primary productivity is always less than net primary productivity.",
+   "Gross primary productivity is always more than net primary productivity.",
+   "Gross primary productivity and Net primary productivity are one and same.",
+   "There is no relationship between Gross primary productivity and Net primary productivity."
+  ],
+  "correctAnswer": 1,
+  "explanation": "NPP = GPP − respiration, so GPP is always more than NPP.",
+  "topic": "Ecosystem",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-70",
+  "year": 2020,
+  "number": 70,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Match the following columns and select the correct option. Column - I Column - II (a) Placenta (i) Androgens (b) Zona pellucida (ii) Human Chorionic Gonadotropin (hCG) (c) Bulbo-urethral (iii) Layer of the ovum glands (d) Leydig cells (iv) Lubrication of the Penis (a) (b) (c) (d)",
+  "options": [
+   "(iv) (iii) (i) (ii)",
+   "(i) (iv) (ii) (iii)",
+   "(iii) (ii) (iv) (i)",
+   "(ii) (iii) (iv) (i)"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Placenta–hCG, zona pellucida–layer of ovum, bulbo-urethral glands–lubrication, Leydig cells–androgens.",
+  "topic": "Human Reproduction",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-71",
+  "year": 2020,
+  "number": 71,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Strobili or cones are found in :",
+  "options": [
+   "Salvinia",
+   "Pteris",
+   "Marchantia",
+   "Equisetum"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Equisetum bears strobili (cones).",
+  "topic": "Plant Kingdom",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-72",
+  "year": 2020,
+  "number": 72,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Some dividing cells exit the cell cycle and enter vegetative inactive stage. This is called quiescent stage (G0). This process occurs at the end of :",
+  "options": [
+   "M phase",
+   "G1 phase",
+   "S phase",
+   "G2 phase"
+  ],
+  "correctAnswer": 1,
+  "explanation": "As per the NTA final answer key the correct option is (2).",
+  "topic": "Cell Cycle",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-73",
+  "year": 2020,
+  "number": 73,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Flippers of Penguins and Dolphins are examples of :",
+  "options": [
+   "Adaptive radiation",
+   "Convergent evolution",
+   "Industrial melanism",
+   "Natural selection"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Flippers of penguins and dolphins are analogous organs showing convergent evolution.",
+  "topic": "Evolution",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-74",
+  "year": 2020,
+  "number": 74,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "If the distance between two consecutive base pairs is 0.34 nm and the total number of base pairs of a DNA double helix in a typical mammalian cell is 6.6×10^9 bp, then the length of the DNA is approximately :",
+  "options": [
+   "2.0 meters",
+   "2.5 meters",
+   "2.2 meters",
+   "2.7 meters"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Length = 6.6×10^9 × 0.34×10^-9 m ≈ 2.2 m.",
+  "topic": "Molecular Basis of Inheritance",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-75",
+  "year": 2020,
+  "number": 75,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "The QRS complex in a standard ECG represents :",
+  "options": [
+   "Repolarisation of auricles",
+   "Depolarisation of auricles",
+   "Depolarisation of ventricles",
+   "Repolarisation of ventricles"
+  ],
+  "correctAnswer": 2,
+  "explanation": "QRS complex represents depolarisation of ventricles.",
+  "topic": "Body Fluids and Circulation",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-76",
+  "year": 2020,
+  "number": 76,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Match the following columns and select the correct option. Column - I Column - II (a) Eosinophils (i) Immune response (b) Basophils (ii) Phagocytosis (c) Neutrophils (iii) Release histaminase, destructive enzymes (d) Lymphocytes (iv) Release granules containing histamine (a) (b) (c) (d)",
+  "options": [
+   "(iii) (iv) (ii) (i)",
+   "(iv) (i) (ii) (iii)",
+   "(i) (ii) (iv) (iii)",
+   "(ii) (i) (iii) (iv)"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Eosinophils–histaminase, basophils–histamine, neutrophils–phagocytosis, lymphocytes–immune response.",
+  "topic": "Body Fluids and Circulation",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-77",
+  "year": 2020,
+  "number": 77,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which of the following statements is correct ?",
+  "options": [
+   "Adenine pairs with thymine through two H-bonds.",
+   "Adenine pairs with thymine through one H-bond.",
+   "Adenine pairs with thymine through three H-bonds.",
+   "Adenine does not pair with thymine."
+  ],
+  "correctAnswer": 0,
+  "explanation": "A pairs with T through two hydrogen bonds.",
+  "topic": "Molecular Basis of Inheritance",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-78",
+  "year": 2020,
+  "number": 78,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "The sequence that controls the copy number of the linked DNA in the vector, is termed :",
+  "options": [
+   "Selectable marker",
+   "Ori site",
+   "Palindromic sequence",
+   "Recognition site"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Ori controls the copy number of linked DNA in a vector.",
+  "topic": "Biotechnology Principles",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-79",
+  "year": 2020,
+  "number": 79,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Identify the basic amino acid from the following.",
+  "options": [
+   "Tyrosine",
+   "Glutamic Acid",
+   "Lysine",
+   "Valine"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Lysine is a basic amino acid.",
+  "topic": "Biomolecules",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-80",
+  "year": 2020,
+  "number": 80,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Match the following columns and select the correct option. Column - I Column - II (a) Pituitary gland (i) Grave’s disease (b) Thyroid gland (ii) Diabetes mellitus (c) Adrenal gland (iii) Diabetes insipidus (d) Pancreas (iv) Addison’s disease (a) (b) (c) (d)",
+  "options": [
+   "(iv) (iii) (i) (ii)",
+   "(iii) (ii) (i) (iv)",
+   "(iii) (i) (iv) (ii)",
+   "(ii) (i) (iv) (iii)"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Pituitary–diabetes insipidus, thyroid–Graves disease, adrenal–Addison disease, pancreas–diabetes mellitus.",
+  "topic": "Chemical Coordination",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-81",
+  "year": 2020,
+  "number": 81,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Select the correct statement.",
+  "options": [
+   "Glucocorticoids stimulate gluconeogenesis.",
+   "Glucagon is associated with hypoglycemia.",
+   "Insulin acts on pancreatic cells and adipocytes.",
+   "Insulin is associated with hyperglycemia."
+  ],
+  "correctAnswer": 0,
+  "explanation": "Glucocorticoids stimulate gluconeogenesis.",
+  "topic": "Chemical Coordination",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-82",
+  "year": 2020,
+  "number": 82,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which one of the following is the most abundant protein in the animals ?",
+  "options": [
+   "Haemoglobin",
+   "Collagen",
+   "Lectin",
+   "Insulin"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Collagen is the most abundant protein in the animal world.",
+  "topic": "Biomolecules",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-83",
+  "year": 2020,
+  "number": 83,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Experimental verification of the chromosomal theory of inheritance was done by :",
+  "options": [
+   "Mendel",
+   "Sutton",
+   "Boveri",
+   "Morgan"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Morgan experimentally verified the chromosomal theory using Drosophila.",
+  "topic": "Principles of Inheritance",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-84",
+  "year": 2020,
+  "number": 84,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Match the following columns and select the correct option. Column - I Column - II (a) Floating Ribs (i) Located between second and seventh ribs (b) Acromion (ii) Head of the Humerus (c) Scapula (iii) Clavicle (d) Glenoid cavity (iv) Do not connect with the sternum (a) (b) (c) (d)",
+  "options": [
+   "(ii) (iv) (i) (iii)",
+   "(i) (iii) (ii) (iv)",
+   "(iii) (ii) (iv) (i)",
+   "(iv) (iii) (i) (ii)"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Floating ribs don't join sternum, acromion articulates with clavicle, scapula lies between 2nd–7th ribs, glenoid cavity holds humerus head.",
+  "topic": "Locomotion and Movement",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-85",
+  "year": 2020,
+  "number": 85,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "The number of substrate level phosphorylations in one turn of citric acid cycle is :",
+  "options": [
+   "Zero",
+   "One",
+   "Two",
+   "Three"
+  ],
+  "correctAnswer": 1,
+  "explanation": "One substrate-level phosphorylation (succinyl-CoA → succinate) per turn.",
+  "topic": "Respiration in Plants",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-86",
+  "year": 2020,
+  "number": 86,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Dissolution of the synaptonemal complex occurs during :",
+  "options": [
+   "Pachytene",
+   "Zygotene",
+   "Diplotene",
+   "Leptotene"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Synaptonemal complex dissolves in diplotene.",
+  "topic": "Cell Cycle",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-87",
+  "year": 2020,
+  "number": 87,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Bilaterally symmetrical and acoelomate animals are exemplified by :",
+  "options": [
+   "Ctenophora",
+   "Platyhelminthes",
+   "Aschelminthes",
+   "Annelida"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Platyhelminthes are bilateral and acoelomate.",
+  "topic": "Animal Kingdom",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-88",
+  "year": 2020,
+  "number": 88,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "The body of the ovule is fused within the funicle at :",
+  "options": [
+   "Hilum",
+   "Micropyle",
+   "Nucellus",
+   "Chalaza"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The body of the ovule fuses with the funicle at the hilum.",
+  "topic": "Sexual Reproduction in Flowering Plants",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-89",
+  "year": 2020,
+  "number": 89,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Goblet cells of alimentary canal are modified from :",
+  "options": [
+   "Squamous epithelial cells",
+   "Columnar epithelial cells",
+   "Chondrocytes",
+   "Compound epithelial cells"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Goblet cells are modified columnar epithelial cells.",
+  "topic": "Structural Organisation in Animals",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-90",
+  "year": 2020,
+  "number": 90,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Snow-blindness in Antarctic region is due to :",
+  "options": [
+   "Freezing of fluids in the eye by low temperature",
+   "Inflammation of cornea due to high dose of UV-B radiation",
+   "High reflection of light from snow",
+   "Damage to retina caused by infra-red rays"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Snow-blindness is inflammation of cornea due to high UV-B.",
+  "topic": "Environmental Issues",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-91",
+  "year": 2020,
+  "number": 91,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Identify a molecule which does not exist.",
+  "options": [
+   "He2",
+   "Li2",
+   "C2",
+   "O2"
+  ],
+  "correctAnswer": 0,
+  "explanation": "He2 has bond order 0 and does not exist.",
+  "topic": "Chemical Bonding",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-92",
+  "year": 2020,
+  "number": 92,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Find out the solubility of Ni(OH)2 in 0.1 M NaOH. Given that the ionic product of Ni(OH)2 is 2×10^−15.",
+  "options": [
+   "2×10^−13 M",
+   "2×10^−8 M",
+   "1×10^−13 M",
+   "1×10^8 M"
+  ],
+  "correctAnswer": 0,
+  "explanation": "[OH-]=0.1 M; s = Ksp/(0.1)^2 = 2×10^-15/10^-2 = 2×10^-13 M.",
+  "topic": "Equilibrium",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-93",
+  "year": 2020,
+  "number": 93,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Identify the correct statements from the following : (a) CO2(g) is used as refrigerant for ice-cream and frozen food. (b) The structure of C60 contains twelve six carbon rings and twenty five carbon rings. (c) ZSM-5, a type of zeolite, is used to convert alcohols into gasoline. (d) CO is colorless and odourless gas.",
+  "options": [
+   "(a), (b) and (c) only",
+   "(a) and (c) only",
+   "(b) and (c) only",
+   "(c) and (d) only"
+  ],
+  "correctAnswer": 3,
+  "explanation": "ZSM-5 converts alcohols to gasoline and CO is colourless and odourless; solid (not gaseous) CO2 is the refrigerant and C60 has 20 six- and 12 five-membered rings.",
+  "topic": "p-Block Elements",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-94",
+  "year": 2020,
+  "number": 94,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Hydrolysis of sucrose is given by the following reaction.\nSucrose + H2O ⇌ Glucose + Fructose\nIf the equilibrium constant (Kc) is 2×10^13 at 300 K, the value of ΔrG° at the same temperature will be :",
+  "options": [
+   "−8.314 J mol⁻¹K⁻¹ × 300 K × ln(2×10^13)",
+   "8.314 J mol⁻¹K⁻¹ × 300 K × ln(2×10^13)",
+   "8.314 J mol⁻¹K⁻¹ × 300 K × ln(3×10^13)",
+   "−8.314 J mol⁻¹K⁻¹ × 300 K × ln(4×10^13)"
+  ],
+  "correctAnswer": 0,
+  "explanation": "ΔG° = −RT ln K = −8.314×300×ln(2×10^13).",
+  "topic": "Thermodynamics",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-95",
+  "year": 2020,
+  "number": 95,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Identify compound X in the following sequence of reactions :\nToluene (C6H5CH3) —(Cl2/hν)→ X —(H2O, 373 K)→ Benzaldehyde (C6H5CHO)",
+  "options": [
+   "Chlorobenzene (C6H5Cl)",
+   "Benzyl chloride (C6H5CH2Cl)",
+   "Benzal chloride (C6H5CHCl2)",
+   "Benzotrichloride (C6H5CCl3)"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Side-chain chlorination of toluene gives benzal chloride (C6H5CHCl2), hydrolysed to benzaldehyde.",
+  "topic": "Haloalkanes and Haloarenes",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-96",
+  "year": 2020,
+  "number": 96,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Identify the incorrect match. Name IUPAC Official Name (a) Unnilunium (i) Mendelevium (b) Unniltrium (ii) Lawrencium (c) Unnilhexium (iii) Seaborgium (d) Unununnium (iv) Darmstadtium",
+  "options": [
+   "(a), (i)",
+   "(b), (ii)",
+   "(c), (iii)",
+   "(d), (iv)"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Unununnium (Z=111) is Roentgenium, not Darmstadtium (110).",
+  "topic": "Classification of Elements",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-97",
+  "year": 2020,
+  "number": 97,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "An element has a body centered cubic (bcc) structure with a cell edge of 288 pm. The atomic radius is :",
+  "options": [
+   "(√3/4) × 288 pm",
+   "(√2/4) × 288 pm",
+   "(4/√3) × 288 pm",
+   "(4/√2) × 288 pm"
+  ],
+  "correctAnswer": 0,
+  "explanation": "For bcc, 4r = √3 a, so r = (√3/4)×288 pm.",
+  "topic": "Solid State",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-98",
+  "year": 2020,
+  "number": 98,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Which of the following set of molecules will have zero dipole moment ?",
+  "options": [
+   "Ammonia, beryllium difluoride, water, 1,4-dichlorobenzene",
+   "Boron trifluoride, hydrogen fluoride, carbon dioxide, 1,3-dichlorobenzene",
+   "Nitrogen trifluoride, beryllium difluoride, water, 1,3-dichlorobenzene",
+   "Boron trifluoride, beryllium difluoride, carbon dioxide, 1,4-dichlorobenzene"
+  ],
+  "correctAnswer": 3,
+  "explanation": "BF3, BeF2, CO2 and 1,4-dichlorobenzene are symmetrical with zero dipole moment.",
+  "topic": "Chemical Bonding",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-99",
+  "year": 2020,
+  "number": 99,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "On electrolysis of dil.sulphuric acid using Platinum (Pt) electrode, the product obtained at anode will be :",
+  "options": [
+   "Hydrogen gas",
+   "Oxygen gas",
+   "H2S gas",
+   "SO2 gas"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Oxidation of water at anode gives O2 gas.",
+  "topic": "Electrochemistry",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-100",
+  "year": 2020,
+  "number": 100,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Reaction between acetone and methylmagnesium chloride followed by hydrolysis will give :",
+  "options": [
+   "Isopropyl alcohol",
+   "Sec. butyl alcohol",
+   "Tert. butyl alcohol",
+   "Isobutyl alcohol"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Acetone + CH3MgCl then hydrolysis gives tert-butyl alcohol.",
+  "topic": "Alcohols, Phenols and Ethers",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-101",
+  "year": 2020,
+  "number": 101,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Which of the following oxoacid of sulphur has −O−O− linkage ?",
+  "options": [
+   "H2SO3, sulphurous acid",
+   "H2SO4, sulphuric acid",
+   "H2S2O8, peroxodisulphuric acid",
+   "H2S2O7, pyrosulphuric acid"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Peroxodisulphuric acid H2S2O8 contains −O−O− linkage.",
+  "topic": "p-Block Elements",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-102",
+  "year": 2020,
+  "number": 102,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Which of the following amine will give the carbylamine test ?",
+  "options": [
+   "Aniline (C6H5NH2)",
+   "N-Methylaniline (C6H5NHCH3)",
+   "N,N-Dimethylaniline (C6H5N(CH3)2)",
+   "N-Ethylaniline (C6H5NHC2H5)"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Only primary amines (aniline) give the carbylamine test.",
+  "topic": "Amines",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-103",
+  "year": 2020,
+  "number": 103,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "The calculated spin only magnetic moment of Cr2+ ion is :",
+  "options": [
+   "3.87 BM",
+   "4.90 BM",
+   "5.92 BM",
+   "2.84 BM"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Cr2+ is d4 with 4 unpaired electrons: μ = √(4×6) = 4.90 BM.",
+  "topic": "d- and f-Block Elements",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-104",
+  "year": 2020,
+  "number": 104,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "The correct option for free expansion of an ideal gas under adiabatic condition is :",
+  "options": [
+   "q=0, ∆T=0 and w=0",
+   "q=0, ∆T < 0 and w > 0",
+   "q < 0, ∆T=0 and w=0",
+   "q > 0, ∆T > 0 and w > 0"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Free expansion under adiabatic conditions: q = 0, w = 0, ΔT = 0.",
+  "topic": "Thermodynamics",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-105",
+  "year": 2020,
+  "number": 105,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "The freezing point depression constant (Kf) of benzene is 5.12 K kg mol−1. The freezing point depression for the solution of molality 0.078 m containing a non-electrolyte solute in benzene is (rounded off upto two decimal places) :",
+  "options": [
+   "0.20 K",
+   "0.80 K",
+   "0.40 K",
+   "0.60 K"
+  ],
+  "correctAnswer": 2,
+  "explanation": "ΔTf = Kf·m = 5.12 × 0.078 = 0.40 K.",
+  "topic": "Solutions",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-106",
+  "year": 2020,
+  "number": 106,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "The number of Faradays(F) required to produce 20 g of calcium from molten CaCl2 (Atomic mass of Ca=40 g mol−1) is :",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Ca2+ + 2e- → Ca; 20 g = 0.5 mol needs 1 F.",
+  "topic": "Electrochemistry",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-107",
+  "year": 2020,
+  "number": 107,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Reaction between benzaldehyde and acetophenone in presence of dilute NaOH is known as :",
+  "options": [
+   "Aldol condensation",
+   "Cannizzaro’s reaction",
+   "Cross Cannizzaro’s reaction",
+   "Cross Aldol condensation"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Benzaldehyde + acetophenone in dilute NaOH is cross aldol (Claisen–Schmidt) condensation.",
+  "topic": "Aldehydes, Ketones and Carboxylic Acids",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-108",
+  "year": 2020,
+  "number": 108,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Paper chromatography is an example of :",
+  "options": [
+   "Adsorption chromatography",
+   "Partition chromatography",
+   "Thin layer chromatography",
+   "Column chromatography"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Paper chromatography is partition chromatography.",
+  "topic": "Organic Chemistry Basics",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-109",
+  "year": 2020,
+  "number": 109,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "An increase in the concentration of the reactants of a reaction leads to change in :",
+  "options": [
+   "activation energy",
+   "heat of reaction",
+   "threshold energy",
+   "collision frequency"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Higher concentration increases collision frequency.",
+  "topic": "Chemical Kinetics",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-110",
+  "year": 2020,
+  "number": 110,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "A mixture of N2 and Ar gases in a cylinder contains 7 g of N2 and 8 g of Ar. If the total pressure of the mixture of the gases in the cylinder is 27 bar, the partial pressure of N2 is : [Use atomic masses (in g mol−1) : N=14, Ar=40]",
+  "options": [
+   "9 bar",
+   "12 bar",
+   "15 bar",
+   "18 bar"
+  ],
+  "correctAnswer": 2,
+  "explanation": "n(N2)=0.25, n(Ar)=0.2; x(N2)=5/9; p(N2)=5/9×27=15 bar.",
+  "topic": "States of Matter",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-111",
+  "year": 2020,
+  "number": 111,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Identify the correct statement from the following :",
+  "options": [
+   "Wrought iron is impure iron with 4% carbon.",
+   "Blister copper has blistered appearance due to evolution of CO2.",
+   "Vapour phase refining is carried out for Nickel by Van Arkel method.",
+   "Pig iron can be moulded into a variety of shapes."
+  ],
+  "correctAnswer": 3,
+  "explanation": "Pig iron can be moulded into a variety of shapes.",
+  "topic": "Metallurgy",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-112",
+  "year": 2020,
+  "number": 112,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "A tertiary butyl carbocation is more stable than a secondary butyl carbocation because of which of the following ?",
+  "options": [
+   "−I effect of −CH3 groups",
+   "+R effect of −CH3 groups",
+   "−R effect of −CH3 groups",
+   "Hyperconjugation"
+  ],
+  "correctAnswer": 3,
+  "explanation": "t-Butyl carbocation is more stable due to hyperconjugation (more α-H).",
+  "topic": "Organic Chemistry Basics",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-113",
+  "year": 2020,
+  "number": 113,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Which of the following is a cationic detergent ?",
+  "options": [
+   "Sodium lauryl sulphate",
+   "Sodium stearate",
+   "Cetyltrimethyl ammonium bromide",
+   "Sodium dodecylbenzene sulphonate"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Cetyltrimethylammonium bromide is a cationic detergent.",
+  "topic": "Chemistry in Everyday Life",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-114",
+  "year": 2020,
+  "number": 114,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Elimination reaction of 2-Bromo-pentane to form pent-2-ene is : (a) β-Elimination reaction (b) Follows Zaitsev rule (c) Dehydrohalogenation reaction (d) Dehydration reaction",
+  "options": [
+   "(a), (b), (c)",
+   "(a), (c), (d)",
+   "(b), (c), (d)",
+   "(a), (b), (d)"
+  ],
+  "correctAnswer": 0,
+  "explanation": "It is β-elimination (dehydrohalogenation) following Zaitsev rule.",
+  "topic": "Haloalkanes and Haloarenes",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-115",
+  "year": 2020,
+  "number": 115,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "The mixture which shows positive deviation from Raoult’s law is :",
+  "options": [
+   "Ethanol+Acetone",
+   "Benzene+Toluene",
+   "Acetone+Chloroform",
+   "Chloroethane+Bromoethane"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Ethanol + acetone shows positive deviation.",
+  "topic": "Solutions",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-116",
+  "year": 2020,
+  "number": 116,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Which of the following is the correct order of increasing field strength of ligands to form coordination compounds ?",
+  "options": [
+   "− − − − SCN < F < C O < CN",
+   "− − − − SCN < F < CN < C O",
+   "− − − − F < SCN < C O < CN",
+   "− − − − CN < C O < SCN < F"
+  ],
+  "correctAnswer": 0,
+  "explanation": "As per the NTA final answer key the correct option is (1).",
+  "topic": "Coordination Compounds",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-117",
+  "year": 2020,
+  "number": 117,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Which of the following is a basic amino acid ?",
+  "options": [
+   "Serine",
+   "Alanine",
+   "Tyrosine",
+   "Lysine"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Lysine is a basic amino acid.",
+  "topic": "Biomolecules",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-118",
+  "year": 2020,
+  "number": 118,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "HCl was passed through a solution of CaCl2, MgCl2 and NaCl. Which of the following compound(s) crystallise(s) ?",
+  "options": [
+   "Both MgCl2 and CaCl2",
+   "Only NaCl",
+   "Only MgCl2",
+   "NaCl, MgCl2 and CaCl2"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Due to common ion effect only NaCl crystallises.",
+  "topic": "s-Block Elements",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-119",
+  "year": 2020,
+  "number": 119,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Which of the following is a natural polymer ?",
+  "options": [
+   "cis-1,4-polyisoprene",
+   "poly (Butadiene-styrene)",
+   "polybutadiene",
+   "poly (Butadiene-acrylonitrile)"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Natural rubber is cis-1,4-polyisoprene.",
+  "topic": "Polymers",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-120",
+  "year": 2020,
+  "number": 120,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Which of the following is not correct about carbon monoxide ?",
+  "options": [
+   "It forms carboxyhaemoglobin.",
+   "It reduces oxygen carrying ability of blood.",
+   "The carboxyhaemoglobin (haemoglobin bound to CO) is less stable than oxyhaemoglobin.",
+   "It is produced due to incomplete combustion."
+  ],
+  "correctAnswer": 2,
+  "explanation": "Carboxyhaemoglobin is about 300 times more stable than oxyhaemoglobin.",
+  "topic": "Environmental Chemistry",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-121",
+  "year": 2020,
+  "number": 121,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Sucrose on hydrolysis gives :",
+  "options": [
+   "β-D-Glucose+α-D-Fructose",
+   "α-D-Glucose+β-D-Glucose",
+   "α-D-Glucose+β-D-Fructose",
+   "α-D-Fructose+β-D-Fructose"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Sucrose hydrolyses to α-D-glucose and β-D-fructose.",
+  "topic": "Biomolecules",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-122",
+  "year": 2020,
+  "number": 122,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "The following metal ion activates many enzymes, participates in the oxidation of glucose to produce ATP and with Na, is responsible for the transmission of nerve signals.",
+  "options": [
+   "Iron",
+   "Copper",
+   "Calcium",
+   "Potassium"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Potassium activates enzymes, helps glucose oxidation and with Na transmits nerve signals.",
+  "topic": "s-Block Elements",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-123",
+  "year": 2020,
+  "number": 123,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Which one of the followings has maximum number of atoms ?",
+  "options": [
+   "1 g of Ag(s) [Atomic mass of Ag=108]",
+   "1 g of Mg(s) [Atomic mass of Mg=24]",
+   "1 g of O2(g) [Atomic mass of O=16]",
+   "1 g of Li(s) [Atomic mass of Li=7]"
+  ],
+  "correctAnswer": 3,
+  "explanation": "1 g Li = 1/7 mol, the largest number of atoms.",
+  "topic": "Some Basic Concepts",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-124",
+  "year": 2020,
+  "number": 124,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "The number of protons, neutrons and electrons in 175 71Lu , respectively, are :",
+  "options": [
+   "71, 104 and 71",
+   "104, 71 and 71",
+   "71, 71 and 104",
+   "175, 104 and 71"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Lu-175: protons 71, neutrons 104, electrons 71.",
+  "topic": "Structure of Atom",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-125",
+  "year": 2020,
+  "number": 125,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "What is the change in oxidation number of carbon in the following reaction ? CH4(g)+4Cl2(g) → CCl4(l)+4HCl(g)",
+  "options": [
+   "+4 to +4",
+   "0 to +4",
+   "−4 to +4",
+   "0 to −4"
+  ],
+  "correctAnswer": 2,
+  "explanation": "C goes from −4 in CH4 to +4 in CCl4.",
+  "topic": "Redox Reactions",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-126",
+  "year": 2020,
+  "number": 126,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Identify the incorrect statement.",
+  "options": [
+   "Cr2+(d4) is a stronger reducing agent than Fe2+(d6) in water.",
+   "The transition metals and their compounds are known for their catalytic activity due to their ability to adopt multiple oxidation states and to form complexes.",
+   "Interstitial compounds are those that are formed when small atoms like H, C or N are trapped inside the crystal lattices of metals.",
+   "The oxidation states of chromium in − CrO and − Cr O are not the same."
+  ],
+  "correctAnswer": 3,
+  "explanation": "Cr is +6 in both CrO4^2- and Cr2O7^2-, so the statement is incorrect.",
+  "topic": "d- and f-Block Elements",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-127",
+  "year": 2020,
+  "number": 127,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "For the reaction, 2Cl(g) → Cl2(g), the correct option is :",
+  "options": [
+   "∆rH > 0 and ∆rS > 0",
+   "∆rH > 0 and ∆rS < 0",
+   "∆rH < 0 and ∆rS > 0",
+   "∆rH < 0 and ∆rS < 0"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Bond formation releases energy (ΔH<0) and gas moles decrease (ΔS<0).",
+  "topic": "Thermodynamics",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-128",
+  "year": 2020,
+  "number": 128,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Measuring Zeta potential is useful in determining which property of colloidal solution ?",
+  "options": [
+   "Viscosity",
+   "Solubility",
+   "Stability of the colloidal particles",
+   "Size of the colloidal particles"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Zeta potential measures stability of colloidal particles.",
+  "topic": "Surface Chemistry",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-129",
+  "year": 2020,
+  "number": 129,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Urea reacts with water to form A which will decompose to form B. B when passed through Cu2+ (aq), deep blue colour solution C is formed. What is the formula of C from the following ?",
+  "options": [
+   "CuSO4",
+   "[Cu(NH3)4]2+",
+   "Cu(OH)2",
+   "CuCO3⋅Cu(OH)2"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Urea → ammonium carbamate → NH3; NH3 with Cu2+ gives [Cu(NH3)4]2+.",
+  "topic": "p-Block Elements",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-130",
+  "year": 2020,
+  "number": 130,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Match the following and identify the correct option. (a) CO(g)+H2(g) (i) Mg(HCO3)2+ Ca(HCO3)2 (b) Temporary (ii) An electron hardness of deficient hydride water (c) B2H6 (iii) Synthesis gas (d) H2O2 (iv) Non-planar structure (a) (b) (c) (d)",
+  "options": [
+   "(iii) (i) (ii) (iv)",
+   "(iii) (ii) (i) (iv)",
+   "(iii) (iv) (ii) (i)",
+   "(i) (iii) (ii) (iv)"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Syngas, temporary hardness = Mg/Ca bicarbonates, B2H6 electron deficient, H2O2 non-planar.",
+  "topic": "Hydrogen",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-131",
+  "year": 2020,
+  "number": 131,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Match the following : Oxide Nature (a) CO (i) Basic (b) BaO (ii) Neutral (c) Al2O3 (iii) Acidic (d) Cl2O7 (iv) Amphoteric Which of the following is correct option ? (a) (b) (c) (d)",
+  "options": [
+   "(i) (ii) (iii) (iv)",
+   "(ii) (i) (iv) (iii)",
+   "(iii) (iv) (i) (ii)",
+   "(iv) (iii) (ii) (i)"
+  ],
+  "correctAnswer": 1,
+  "explanation": "CO neutral, BaO basic, Al2O3 amphoteric, Cl2O7 acidic.",
+  "topic": "p-Block Elements",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-132",
+  "year": 2020,
+  "number": 132,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "The rate constant for a first order reaction is 4.606×10^−3 s−1. The time required to reduce 2.0 g of the reactant to 0.2 g is :",
+  "options": [
+   "100 s",
+   "200 s",
+   "500 s",
+   "1000 s"
+  ],
+  "correctAnswer": 2,
+  "explanation": "t = (2.303/k) log(2/0.2) = 2.303/4.606×10^-3 = 500 s.",
+  "topic": "Chemical Kinetics",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-133",
+  "year": 2020,
+  "number": 133,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "An alkene on ozonolysis gives methanal as one of the product. Its structure is :",
+  "options": [
+   "Cyclohexyl–CH=CH–CH3",
+   "Cyclohexene ring with –CH2–CH2–CH3 substituent",
+   "Cyclohexyl–CH2–CH=CH2",
+   "Cyclohexene ring (double bond away from substituent) with –CH2CH2CH3"
+  ],
+  "correctAnswer": 2,
+  "explanation": "A terminal alkene (=CH2) gives methanal on ozonolysis.",
+  "topic": "Hydrocarbons",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-134",
+  "year": 2020,
+  "number": 134,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Which of the following alkane cannot be made in good yield by Wurtz reaction ?",
+  "options": [
+   "n-Hexane",
+   "2,3-Dimethylbutane",
+   "n-Heptane",
+   "n-Butane"
+  ],
+  "correctAnswer": 2,
+  "explanation": "n-Heptane needs two different alkyl halides (unsymmetrical Wurtz), giving a mixture and poor yield.",
+  "topic": "Hydrocarbons",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-135",
+  "year": 2020,
+  "number": 135,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Anisole on cleavage with HI gives :",
+  "options": [
+   "Phenol (C6H5OH) + CH3I",
+   "Iodobenzene (C6H5I) + CH3OH",
+   "Phenol (C6H5OH) + C2H5I",
+   "Iodobenzene (C6H5I) + C2H5OH"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Anisole + HI gives phenol + CH3I.",
+  "topic": "Alcohols, Phenols and Ethers",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-136",
+  "year": 2020,
+  "number": 136,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "For which one of the following, Bohr model is not valid ?",
+  "options": [
+   "Hydrogen atom",
+   "Singly ionised helium atom (He+)",
+   "Deuteron atom",
+   "Singly ionised neon atom (Ne+)"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Bohr model applies only to single-electron species; Ne+ has many electrons.",
+  "topic": "Atoms",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-137",
+  "year": 2020,
+  "number": 137,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The ratio of contributions made by the electric field and magnetic field components to the intensity of an electromagnetic wave is : (c=speed of electromagnetic waves)",
+  "options": [
+   "c : 1",
+   "1 : 1",
+   "1 : c",
+   "1 : c2"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Electric and magnetic fields contribute equally (1:1) to intensity.",
+  "topic": "Electromagnetic Waves",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-138",
+  "year": 2020,
+  "number": 138,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The Brewster's angle ib for an interface should be :",
+  "options": [
+   "0° < ib < 30°",
+   "30° < ib < 45°",
+   "45° < ib < 90°",
+   "ib = 90°"
+  ],
+  "correctAnswer": 2,
+  "explanation": "tan ib = μ > 1, so 45° < ib < 90°.",
+  "topic": "Wave Optics",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-139",
+  "year": 2020,
+  "number": 139,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A cylinder contains hydrogen gas at pressure of 249 kPa and temperature 27°C. Its density is : (R = 8.3 J mol⁻¹ K⁻¹)",
+  "options": [
+   "0.5 kg/m3",
+   "0.2 kg/m3",
+   "0.1 kg/m3",
+   "0.02 kg/m3"
+  ],
+  "correctAnswer": 1,
+  "explanation": "ρ = PM/RT = 249000×0.002/(8.3×300) = 0.2 kg/m³.",
+  "topic": "Kinetic Theory",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-140",
+  "year": 2020,
+  "number": 140,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A ray is incident at an angle of incidence i on one surface of a small angle prism (with angle of prism A) and emerges normally from the opposite surface. If the refractive index of the material of the prism is μ, then the angle of incidence is nearly equal to :",
+  "options": [
+   "A/(2μ)",
+   "2A/μ",
+   "μA",
+   "μA/2"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Emergent ray normal ⇒ r2=0, r1=A; for small angles i = μA.",
+  "topic": "Ray Optics",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-141",
+  "year": 2020,
+  "number": 141,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "Two cylinders A and B of equal capacity are connected to each other via a stop cock. A contains an ideal gas at standard temperature and pressure. B is completely evacuated. The entire system is thermally insulated. The stop cock is suddenly opened. The process is :",
+  "options": [
+   "isothermal",
+   "adiabatic",
+   "isochoric",
+   "isobaric"
+  ],
+  "correctAnswer": 1,
+  "explanation": "System is thermally insulated, so the process is adiabatic.",
+  "topic": "Thermodynamics",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-142",
+  "year": 2020,
+  "number": 142,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The energy equivalent of 0.5 g of a substance is :",
+  "options": [
+   "4.5×10^16 J",
+   "4.5×10^13 J",
+   "1.5×10^13 J",
+   "0.5×10^13 J"
+  ],
+  "correctAnswer": 1,
+  "explanation": "E = mc² = 0.5×10^-3 × 9×10^16 = 4.5×10^13 J.",
+  "topic": "Nuclei",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-143",
+  "year": 2020,
+  "number": 143,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A body weighs 72 N on the surface of the earth. What is the gravitational force on it, at a height equal to half the radius of the earth ?",
+  "options": [
+   "48 N",
+   "32 N",
+   "30 N",
+   "24 N"
+  ],
+  "correctAnswer": 1,
+  "explanation": "g' = g/(1+1/2)² = 4g/9; 72×4/9 = 32 N.",
+  "topic": "Gravitation",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-144",
+  "year": 2020,
+  "number": 144,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The solids which have the negative temperature coefficient of resistance are :",
+  "options": [
+   "metals",
+   "insulators only",
+   "semiconductors only",
+   "insulators and semiconductors"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Insulators and semiconductors have negative temperature coefficient of resistance.",
+  "topic": "Semiconductors",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-145",
+  "year": 2020,
+  "number": 145,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The phase difference between displacement and acceleration of a particle in a simple harmonic motion is :",
+  "options": [
+   "π rad",
+   "3π/2 rad",
+   "π/2 rad",
+   "zero"
+  ],
+  "correctAnswer": 0,
+  "explanation": "a = −ω²x, so phase difference is π.",
+  "topic": "Oscillations",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-146",
+  "year": 2020,
+  "number": 146,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A screw gauge has least count of 0.01 mm and there are 50 divisions in its circular scale. The pitch of the screw gauge is :",
+  "options": [
+   "0.01 mm",
+   "0.25 mm",
+   "0.5 mm",
+   "1.0 mm"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Pitch = LC × divisions = 0.01 × 50 = 0.5 mm.",
+  "topic": "Units and Measurements",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-147",
+  "year": 2020,
+  "number": 147,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "In a guitar, two strings A and B made of same material are slightly out of tune and produce beats of frequency 6 Hz. When tension in B is slightly decreased, the beat frequency increases to 7 Hz. If the frequency of A is 530 Hz, the original frequency of B will be :",
+  "options": [
+   "523 Hz",
+   "524 Hz",
+   "536 Hz",
+   "537 Hz"
+  ],
+  "correctAnswer": 1,
+  "explanation": "fB = 524 or 536; lowering tension lowers fB and beats increase, so fB = 524 Hz.",
+  "topic": "Waves",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-148",
+  "year": 2020,
+  "number": 148,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "Two particles of mass 5 kg and 10 kg respectively are attached to the two ends of a rigid rod of length 1 m with negligible mass. The centre of mass of the system from the 5 kg particle is nearly at a distance of :",
+  "options": [
+   "33 cm",
+   "50 cm",
+   "67 cm",
+   "80 cm"
+  ],
+  "correctAnswer": 2,
+  "explanation": "x = (10×1)/15 = 0.67 m = 67 cm from the 5 kg mass.",
+  "topic": "System of Particles",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-149",
+  "year": 2020,
+  "number": 149,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "Find the torque about the origin when a force of 3ĵ N acts on a particle whose position vector is 2k̂ m.",
+  "options": [
+   "6î N m",
+   "6ĵ N m",
+   "−6î N m",
+   "6k̂ N m"
+  ],
+  "correctAnswer": 2,
+  "explanation": "τ = r × F = 2k̂ × 3ĵ = −6î N m.",
+  "topic": "Rotational Motion",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-150",
+  "year": 2020,
+  "number": 150,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "Light with an average flux of 20 W/cm2 falls on a non-reflecting surface at normal incidence having surface area 20 cm2. The energy received by the surface during time span of 1 minute is :",
+  "options": [
+   "10×10^3 J",
+   "12×10^3 J",
+   "24×10^3 J",
+   "48×10^3 J"
+  ],
+  "correctAnswer": 2,
+  "explanation": "E = 20 × 20 × 60 = 24×10³ J.",
+  "topic": "Electromagnetic Waves",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-151",
+  "year": 2020,
+  "number": 151,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A spherical conductor of radius 10 cm has a charge of 3.2×10⁻⁷ C distributed uniformly. What is the magnitude of electric field at a point 15 cm from the centre of the sphere? (1/4πε0 = 9×10^9 N m²/C²)",
+  "options": [
+   "1.28×10^4 N/C",
+   "1.28×10^5 N/C",
+   "1.28×10^6 N/C",
+   "1.28×10^7 N/C"
+  ],
+  "correctAnswer": 1,
+  "explanation": "E = kq/r² = 9×10^9×3.2×10^-7/(0.15)² = 1.28×10^5 N/C.",
+  "topic": "Electric Charges and Fields",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-152",
+  "year": 2020,
+  "number": 152,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "In a certain region of space with volume 0.2 m3, the electric potential is found to be 5 V throughout. The magnitude of electric field in this region is :",
+  "options": [
+   "zero",
+   "0.5 N/C",
+   "1 N/C",
+   "5 N/C"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Constant potential ⇒ E = −dV/dr = 0.",
+  "topic": "Electrostatic Potential",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-153",
+  "year": 2020,
+  "number": 153,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The increase in the width of the depletion region in a p-n junction diode is due to :",
+  "options": [
+   "forward bias only",
+   "reverse bias only",
+   "both forward bias and reverse bias",
+   "increase in forward current"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Depletion width increases in reverse bias.",
+  "topic": "Semiconductors",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-154",
+  "year": 2020,
+  "number": 154,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A 40 µF capacitor is connected to a 200 V, 50 Hz ac supply. The rms value of the current in the circuit is, nearly :",
+  "options": [
+   "1.7 A",
+   "2.05 A",
+   "2.5 A",
+   "25.1 A"
+  ],
+  "correctAnswer": 2,
+  "explanation": "I = V·ωC = 200 × 2π×50 × 40×10^-6 ≈ 2.5 A.",
+  "topic": "Alternating Current",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-155",
+  "year": 2020,
+  "number": 155,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The mean free path for a gas, with molecular diameter d and number density n can be expressed as :",
+  "options": [
+   "1/(√2 nπd)",
+   "1/(√2 nπd²)",
+   "1/(√2 n²πd²)",
+   "1/(√2 n²π²d²)"
+  ],
+  "correctAnswer": 1,
+  "explanation": "λ = 1/(√2 nπd²).",
+  "topic": "Kinetic Theory",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-156",
+  "year": 2020,
+  "number": 156,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "For transistor action, which of the following statements is correct ?",
+  "options": [
+   "Base, emitter and collector regions should have same doping concentrations.",
+   "Base, emitter and collector regions should have same size.",
+   "Both emitter junction as well as the collector junction are forward biased.",
+   "The base region must be very thin and lightly doped."
+  ],
+  "correctAnswer": 3,
+  "explanation": "Base must be very thin and lightly doped.",
+  "topic": "Semiconductors",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-157",
+  "year": 2020,
+  "number": 157,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "Light of frequency 1.5 times the threshold frequency is incident on a photosensitive material. What will be the photoelectric current if the frequency is halved and intensity is doubled ?",
+  "options": [
+   "doubled",
+   "four times",
+   "one-fourth",
+   "zero"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Halved frequency (0.75 ν0) is below threshold, so current is zero.",
+  "topic": "Dual Nature",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-158",
+  "year": 2020,
+  "number": 158,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "When a uranium isotope ²³⁵₉₂U is bombarded with a neutron, it generates ⁸⁹₃₆Kr, three neutrons and :",
+  "options": [
+   "¹⁴⁴₅₆Ba",
+   "⁹¹₄₀Zr",
+   "¹⁰¹₃₆Kr",
+   "¹⁰³₃₆Kr"
+  ],
+  "correctAnswer": 0,
+  "explanation": "235+1 = 89+144+3 and 92 = 36+56, so Ba-144.",
+  "topic": "Nuclei",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-159",
+  "year": 2020,
+  "number": 159,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The energy required to break one bond in DNA is 10^−20 J. This value in eV is nearly :",
+  "options": [
+   "6",
+   "0.6",
+   "0.06",
+   "0.006"
+  ],
+  "correctAnswer": 2,
+  "explanation": "10^-20/1.6×10^-19 ≈ 0.06 eV.",
+  "topic": "Dual Nature",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-160",
+  "year": 2020,
+  "number": 160,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "Two bodies of mass 4 kg and 6 kg are tied to the ends of a massless string. The string passes over a pulley which is frictionless (Atwood machine). The acceleration of the system in terms of acceleration due to gravity (g) is :",
+  "options": [
+   "g",
+   "g/2",
+   "g/5",
+   "g/10"
+  ],
+  "correctAnswer": 2,
+  "explanation": "a = (6−4)g/(6+4) = g/5.",
+  "topic": "Laws of Motion",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-161",
+  "year": 2020,
+  "number": 161,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A wire of length L, area of cross section A is hanging from a fixed support. The length of the wire changes to L1 when mass M is suspended from its free end. The expression for Young’s modulus is :",
+  "options": [
+   "MgL1/(AL)",
+   "Mg(L1 − L)/(AL)",
+   "MgL/(AL1)",
+   "MgL/[A(L1 − L)]"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Y = MgL/[A(L1 − L)].",
+  "topic": "Mechanical Properties of Solids",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-162",
+  "year": 2020,
+  "number": 162,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The average thermal energy for a mono-atomic gas is : (kB is Boltzmann constant and T, absolute temperature)",
+  "options": [
+   "(1/2) kBT",
+   "(3/2) kBT",
+   "(5/2) kBT",
+   "(7/2) kBT"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Average thermal energy of a monoatomic gas = (3/2)kBT.",
+  "topic": "Kinetic Theory",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-163",
+  "year": 2020,
+  "number": 163,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "Which of the following graph represents the variation of resistivity (ρ) with temperature (T) for copper ?",
+  "options": [
+   "ρ increases linearly with T (straight line with positive intercept)",
+   "ρ decreases with T (concave decreasing curve)",
+   "ρ increases non-linearly with T (curve rising more steeply at higher T)",
+   "ρ decreases with T, falling faster at higher T"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Resistivity of copper increases non-linearly with temperature (graph 3).",
+  "topic": "Current Electricity",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-164",
+  "year": 2020,
+  "number": 164,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The color code of a resistance is: Yellow, Violet, Brown, Gold. The values of resistance and tolerance, respectively, are :",
+  "options": [
+   "470 kΩ, 5%",
+   "47 kΩ, 10%",
+   "4.7 kΩ, 5%",
+   "470 Ω, 5%"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Yellow 4, Violet 7, Brown ×10 = 470 Ω; gold = 5%.",
+  "topic": "Current Electricity",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-165",
+  "year": 2020,
+  "number": 165,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "In Young’s double slit experiment, if the separation between coherent sources is halved and the distance of the screen from the coherent sources is doubled, then the fringe width becomes :",
+  "options": [
+   "double",
+   "half",
+   "four times",
+   "one-fourth"
+  ],
+  "correctAnswer": 2,
+  "explanation": "β = λD/d; D doubled and d halved ⇒ 4 times.",
+  "topic": "Wave Optics",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-166",
+  "year": 2020,
+  "number": 166,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The capacitance of a parallel plate capacitor with air as medium is 6 µF. With the introduction of a dielectric medium, the capacitance becomes 30 µF. The permittivity of the medium is : (e0=8.85×10^−12 C2 N−1 m−2)",
+  "options": [
+   "0.44×10^−13 C2 N−1 m−2",
+   "1.77×10^−12 C2 N−1 m−2",
+   "0.44×10^−10 C2 N−1 m−2",
+   "5.00 C2 N−1 m−2"
+  ],
+  "correctAnswer": 2,
+  "explanation": "K = 30/6 = 5; ε = 5 × 8.85×10^-12 ≈ 0.44×10^-10.",
+  "topic": "Capacitors",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-167",
+  "year": 2020,
+  "number": 167,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "Dimensions of stress are :",
+  "options": [
+   "[ M L T−2 ]",
+   "[ M L2 T−2 ]",
+   "[ M L0T−2 ]",
+   "[ M L−1 T−2 ]"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Stress = force/area = [ML^-1T^-2].",
+  "topic": "Units and Measurements",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-168",
+  "year": 2020,
+  "number": 168,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "Assume that light of wavelength 600 nm is coming from a star. The limit of resolution of telescope whose objective has a diameter of 2 m is :",
+  "options": [
+   "3.66×10^−7 rad",
+   "1.83×10^−7 rad",
+   "7.32×10^−7 rad",
+   "6.00×10^−7 rad"
+  ],
+  "correctAnswer": 0,
+  "explanation": "θ = 1.22λ/D = 1.22×600×10^-9/2 = 3.66×10^-7 rad.",
+  "topic": "Wave Optics",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-169",
+  "year": 2020,
+  "number": 169,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A series LCR circuit is connected to an ac voltage source. When L is removed from the circuit, the phase difference between current and voltage is π/3. If instead C is removed from the circuit, the phase difference is again π/3 between current and voltage. The power factor of the circuit is :",
+  "options": [
+   "zero",
+   "0.5",
+   "1.0",
+   "−1.0"
+  ],
+  "correctAnswer": 2,
+  "explanation": "XL = XC, circuit is at resonance ⇒ power factor 1.",
+  "topic": "Alternating Current",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-170",
+  "year": 2020,
+  "number": 170,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A short electric dipole has a dipole moment of 16×10⁻⁹ C m. The electric potential due to the dipole at a point at a distance of 0.6 m from the centre of the dipole, situated on a line making an angle of 60° with the dipole axis is : (1/4πε0 = 9×10^9 N m²/C²)",
+  "options": [
+   "50 V",
+   "200 V",
+   "400 V",
+   "zero"
+  ],
+  "correctAnswer": 1,
+  "explanation": "V = kp cosθ/r² = 9×10^9 ×16×10^-9 ×0.5/0.36 = 200 V.",
+  "topic": "Electrostatic Potential",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-171",
+  "year": 2020,
+  "number": 171,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "An iron rod of susceptibility 599 is subjected to a magnetising field of 1200 A m−1. The permeability of the material of the rod is : (µ0=4π×10^−7 T m A−1)",
+  "options": [
+   "2.4π×10^−4 T m A−1",
+   "8.0×10^−5 T m A−1",
+   "2.4π×10^−5 T m A−1",
+   "2.4π×10^−7 T m A−1"
+  ],
+  "correctAnswer": 0,
+  "explanation": "μ = μ0(1+χ) = 4π×10^-7 × 600 = 2.4π×10^-4.",
+  "topic": "Magnetism and Matter",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-172",
+  "year": 2020,
+  "number": 172,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A long solenoid of 50 cm length having 100 turns carries a current of 2.5 A. The magnetic field at the centre of the solenoid is : (µ0=4π×10^−7 T m A−1)",
+  "options": [
+   "6.28×10^−4 T",
+   "3.14×10^−4 T",
+   "6.28×10^−5 T",
+   "3.14×10^−5 T"
+  ],
+  "correctAnswer": 0,
+  "explanation": "B = μ0nI = 4π×10^-7 × 200 × 2.5 = 6.28×10^-4 T.",
+  "topic": "Moving Charges and Magnetism",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-173",
+  "year": 2020,
+  "number": 173,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A charged particle having drift velocity of 7.5×10^−4 m s−1 in an electric field of 3×10^−10 Vm−1, has a mobility in m2 V−1 s−1 of :",
+  "options": [
+   "2.25×10^15",
+   "2.5×10^6",
+   "2.5×10^−6",
+   "2.25×10^−15"
+  ],
+  "correctAnswer": 1,
+  "explanation": "μ = vd/E = 7.5×10^-4/3×10^-10 = 2.5×10^6.",
+  "topic": "Current Electricity",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-174",
+  "year": 2020,
+  "number": 174,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The quantities of heat required to raise the temperature of two solid copper spheres of radii r1 and r2 (r1=1.5 r2) through 1 K are in the ratio :",
+  "options": [
+   "27/8",
+   "9/4",
+   "3/2",
+   "5/3"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Heat ∝ mass ∝ r³; (1.5)³ = 27/8.",
+  "topic": "Thermal Properties of Matter",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-175",
+  "year": 2020,
+  "number": 175,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "An electron is accelerated from rest through a potential difference of V volt. If the de Broglie wavelength of the electron is 1.227×10^−2 nm, the potential difference is :",
+  "options": [
+   "10 V",
+   "10^2 V",
+   "10^3 V",
+   "10^4 V"
+  ],
+  "correctAnswer": 3,
+  "explanation": "λ = 1.227/√V nm ⇒ √V = 100 ⇒ V = 10^4 V.",
+  "topic": "Dual Nature",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-176",
+  "year": 2020,
+  "number": 176,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "Taking into account of the significant figures, what is the value of 9.99 m−0.0099 m ?",
+  "options": [
+   "9.9801 m",
+   "9.98 m",
+   "9.980 m",
+   "9.9 m"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Result to 2 decimal places: 9.98 m.",
+  "topic": "Units and Measurements",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-177",
+  "year": 2020,
+  "number": 177,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A ball is thrown vertically downward with a velocity of 20 m/s from the top of a tower. It hits the ground after some time with a velocity of 80 m/s. The height of the tower is : (g=10 m/s2)",
+  "options": [
+   "360 m",
+   "340 m",
+   "320 m",
+   "300 m"
+  ],
+  "correctAnswer": 3,
+  "explanation": "h = (80² − 20²)/(2×10) = 300 m.",
+  "topic": "Motion in a Straight Line",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-178",
+  "year": 2020,
+  "number": 178,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A capillary tube of radius r is immersed in water and water rises in it to a height h. The mass of the water in the capillary is 5 g. Another capillary tube of radius 2r is immersed in water. The mass of water that will rise in this tube is :",
+  "options": [
+   "2.5 g",
+   "5.0 g",
+   "10.0 g",
+   "20.0 g"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Mass of risen water ∝ r, so 10 g.",
+  "topic": "Mechanical Properties of Fluids",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-179",
+  "year": 2020,
+  "number": 179,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A resistance wire connected in the left gap of a metre bridge balances a 10 Ω resistance in the right gap at a point which divides the bridge wire in the ratio 3 : 2. If the length of the resistance wire is 1.5 m, then the length of 1 Ω of the resistance wire is :",
+  "options": [
+   "1.0×10^−2 m",
+   "1.0×10^−1 m",
+   "1.5×10^−1 m",
+   "1.5×10^−2 m"
+  ],
+  "correctAnswer": 1,
+  "explanation": "R/10 = 3/2 ⇒ R = 15 Ω in 1.5 m ⇒ 0.1 m per Ω.",
+  "topic": "Current Electricity",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ },
+ {
+  "id": "neet-2020-180",
+  "year": 2020,
+  "number": 180,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "For the logic circuit shown (A and B each pass through a NOT gate, then both into a NOR gate giving Y), the truth table is :",
+  "options": [
+   "Y for (A,B) = 00,01,10,11 : 0, 0, 0, 1",
+   "Y for (A,B) = 00,01,10,11 : 0, 1, 1, 1",
+   "Y for (A,B) = 00,01,10,11 : 1, 1, 1, 0",
+   "Y for (A,B) = 00,01,10,11 : 1, 0, 0, 0"
+  ],
+  "correctAnswer": 0,
+  "explanation": "NOT gates feeding a NOR gate give Y = A·B (AND).",
+  "topic": "Semiconductors",
+  "source": "NEET 2020 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Book E1"
+ }
+]

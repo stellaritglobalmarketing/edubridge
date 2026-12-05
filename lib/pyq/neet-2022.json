@@ -1,0 +1,4008 @@
+[
+ {
+  "id": "neet-2022-1",
+  "year": 2022,
+  "number": 1,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "Two resistors of resistance, 100 Ω and 200 Ω are connected in parallel in an electrical circuit. The ratio of the thermal energy developed in 100 Ω to that in 200 Ω in a given time is :",
+  "options": [
+   "4 : 1",
+   "1 : 2",
+   "2 : 1",
+   "1 : 4"
+  ],
+  "correctAnswer": 2,
+  "explanation": "In parallel V is same, H = V²t/R ∝ 1/R, so 200 : 100 = 2 : 1.",
+  "topic": "Current Electricity",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-2",
+  "year": 2022,
+  "number": 2,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "Two hollow conducting spheres of radii R1 and R2 (R1 >> R2) have equal charges. The potential would be :",
+  "options": [
+   "dependent on the material property of the sphere",
+   "more on bigger sphere",
+   "more on smaller sphere",
+   "equal on both the spheres"
+  ],
+  "correctAnswer": 1,
+  "explanation": "As per the NTA final answer key the correct option is (2).",
+  "topic": "Electrostatic Potential",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-3",
+  "year": 2022,
+  "number": 3,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "When two monochromatic lights of frequency ν and ν/2 are incident on a photoelectric metal, their stopping potential becomes Vs/2 and Vs respectively. The threshold frequency for this metal is :",
+  "options": [
+   "(3/2)ν",
+   "2ν",
+   "3ν",
+   "(2/3)ν"
+  ],
+  "correctAnswer": 0,
+  "explanation": "hν = hν0 + eVs/2 and hν/2 = hν0 + eVs. Doubling the first and subtracting gives ν0 = 3ν/2.",
+  "topic": "Dual Nature",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-4",
+  "year": 2022,
+  "number": 4,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "As the temperature increases, the electrical resistance :",
+  "options": [
+   "decreases for conductors but increases for semiconductors",
+   "increases for both conductors and semiconductors",
+   "decreases for both conductors and semiconductors",
+   "increases for conductors but decreases for semiconductors"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Conductors have positive and semiconductors negative temperature coefficient of resistance.",
+  "topic": "Semiconductors",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-5",
+  "year": 2022,
+  "number": 5,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "If the initial tension on a stretched string is doubled, then the ratio of the initial and final speeds of a transverse wave along the string is :",
+  "options": [
+   "1 : 2",
+   "1 : 1",
+   "√2 : 1",
+   "1 : √2"
+  ],
+  "correctAnswer": 3,
+  "explanation": "v = √(T/μ) ∝ √T, so v1 : v2 = 1 : √2.",
+  "topic": "Waves",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-6",
+  "year": 2022,
+  "number": 6,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "Match List-I (Electromagnetic waves) with List-II (Wavelength) :\nList-I: (a) AM radio waves (b) Microwaves (c) Infrared radiations (d) X-rays\nList-II: (i) 10^−10 m (ii) 10^2 m (iii) 10^−2 m (iv) 10^−4 m",
+  "options": [
+   "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)",
+   "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+   "(a)-(iii), (b)-(ii), (c)-(i), (d)-(iv)",
+   "(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)"
+  ],
+  "correctAnswer": 0,
+  "explanation": "AM radio ~10^2 m, microwaves ~10^−2 m, IR ~10^−4 m, X-rays ~10^−10 m.",
+  "topic": "Electromagnetic Waves",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-7",
+  "year": 2022,
+  "number": 7,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The ratio of the radius of gyration of a thin uniform disc about an axis passing through its centre and normal to its plane to the radius of gyration of the disc about its diameter is :",
+  "options": [
+   "1 : √2",
+   "2 : 1",
+   "√2 : 1",
+   "4 : 1"
+  ],
+  "correctAnswer": 2,
+  "explanation": "k1 = R/√2 (I = MR²/2), k2 = R/2 (I = MR²/4); ratio = √2 : 1.",
+  "topic": "Rotational Motion",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-8",
+  "year": 2022,
+  "number": 8,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A biconvex lens has radii of curvature, 20 cm each. If the refractive index of the material of the lens is 1.5, the power of the lens is :",
+  "options": [
+   "infinity",
+   "+2 D",
+   "+20 D",
+   "+5 D"
+  ],
+  "correctAnswer": 3,
+  "explanation": "1/f = (1.5−1)(1/20 + 1/20) = 1/20 cm⁻¹, f = 0.2 m, P = +5 D.",
+  "topic": "Ray Optics",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-9",
+  "year": 2022,
+  "number": 9,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The graph which shows the variation of the de Broglie wavelength (λ) of a particle and its associated momentum (p) is :",
+  "options": [
+   "Rectangular hyperbola (λ decreases as p increases)",
+   "Straight line through origin (λ ∝ p)",
+   "Straight line with negative slope",
+   "Curve rising steeply with p"
+  ],
+  "correctAnswer": 0,
+  "explanation": "λ = h/p, so λ vs p is a rectangular hyperbola.",
+  "topic": "Dual Nature",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-10",
+  "year": 2022,
+  "number": 10,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "When light propagates through a material medium of relative permittivity εr and relative permeability μr, the velocity of light, v is given by : (c - velocity of light in vacuum)",
+  "options": [
+   "v = c/√(εr μr)",
+   "v = c",
+   "v = √(μr/εr)",
+   "v = √(εr/μr)"
+  ],
+  "correctAnswer": 0,
+  "explanation": "v = 1/√(με) = c/√(εr μr).",
+  "topic": "Electromagnetic Waves",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-11",
+  "year": 2022,
+  "number": 11,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "In the given nuclear reaction, the element X is : ²²₁₁Na → X + e⁺ + ν",
+  "options": [
+   "²²₁₂Mg",
+   "²³₁₁Na",
+   "²³₁₀Ne",
+   "²²₁₀Ne"
+  ],
+  "correctAnswer": 3,
+  "explanation": "β+ decay keeps A = 22 and lowers Z by 1: ²²₁₀Ne.",
+  "topic": "Nuclei",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-12",
+  "year": 2022,
+  "number": 12,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "An ideal gas undergoes four different processes from the same initial state as shown in the P–V figure (1: vertical line, 2 and 3: falling curves with 2 steeper, 4: horizontal line). Those processes are adiabatic, isothermal, isobaric and isochoric. The curve which represents the adiabatic process among 1, 2, 3 and 4 is :",
+  "options": [
+   "4",
+   "1",
+   "2",
+   "3"
+  ],
+  "correctAnswer": 2,
+  "explanation": "1 is isochoric, 4 is isobaric; adiabatic is steeper than isothermal, so curve 2.",
+  "topic": "Thermodynamics",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-13",
+  "year": 2022,
+  "number": 13,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The ratio of the distances travelled by a freely falling body in the 1st, 2nd, 3rd and 4th second :",
+  "options": [
+   "1 : 1 : 1 : 1",
+   "1 : 2 : 3 : 4",
+   "1 : 4 : 9 : 16",
+   "1 : 3 : 5 : 7"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Sn = (g/2)(2n−1), giving 1 : 3 : 5 : 7.",
+  "topic": "Motion in a Straight Line",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-14",
+  "year": 2022,
+  "number": 14,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "Two objects of mass 10 kg and 20 kg respectively are connected to the two ends of a rigid rod of length 10 m with negligible mass. The distance of the center of mass of the system from the 10 kg mass is :",
+  "options": [
+   "5 m",
+   "10/3 m",
+   "20/3 m",
+   "10 m"
+  ],
+  "correctAnswer": 2,
+  "explanation": "x = 20×10/30 = 20/3 m.",
+  "topic": "System of Particles",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-15",
+  "year": 2022,
+  "number": 15,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The energy that will be ideally radiated by a 100 kW transmitter in 1 hour is :",
+  "options": [
+   "1×10^5 J",
+   "36×10^7 J",
+   "36×10^4 J",
+   "36×10^5 J"
+  ],
+  "correctAnswer": 1,
+  "explanation": "E = Pt = 10^5 × 3600 = 3.6×10^8 = 36×10^7 J.",
+  "topic": "Work, Energy and Power",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-16",
+  "year": 2022,
+  "number": 16,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "An electric lift with a maximum load of 2000 kg (lift + passengers) is moving up with a constant speed of 1.5 m s⁻¹. The frictional force opposing the motion is 3000 N. The minimum power delivered by the motor to the lift in watts is : (g = 10 m s⁻²)",
+  "options": [
+   "23500",
+   "23000",
+   "20000",
+   "34500"
+  ],
+  "correctAnswer": 3,
+  "explanation": "P = (mg + f)v = (20000 + 3000) × 1.5 = 34500 W.",
+  "topic": "Work, Energy and Power",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-17",
+  "year": 2022,
+  "number": 17,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A copper wire of length 10 m and radius (10^−2/√π) m has electrical resistance of 10 Ω. The current density in the wire for an electric field strength of 10 (V/m) is :",
+  "options": [
+   "10^5 A/m²",
+   "10^4 A/m²",
+   "10^6 A/m²",
+   "10^−5 A/m²"
+  ],
+  "correctAnswer": 0,
+  "explanation": "A = πr² = 10^−4 m², ρ = RA/L = 10^−4 Ω m, J = E/ρ = 10^5 A/m².",
+  "topic": "Current Electricity",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-18",
+  "year": 2022,
+  "number": 18,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "If a soap bubble expands, the pressure inside the bubble :",
+  "options": [
+   "is equal to the atmospheric pressure",
+   "decreases",
+   "increases",
+   "remains the same"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Excess pressure 4T/r decreases as r increases.",
+  "topic": "Mechanical Properties of Fluids",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-19",
+  "year": 2022,
+  "number": 19,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "Given below are two statements :\nStatement I : Biot-Savart's law gives us the expression for the magnetic field strength of an infinitesimal current element (Idl) of a current carrying conductor only.\nStatement II : Biot-Savart's law is analogous to Coulomb's inverse square law of charge q, with the former being related to the field produced by a scalar source, Idl while the latter being produced by a vector source, q.\nIn light of above statements choose the most appropriate answer from the options given below :",
+  "options": [
+   "Statement I is incorrect and Statement II is correct",
+   "Both Statement I and Statement II are correct",
+   "Both Statement I and Statement II are incorrect",
+   "Statement I is correct and Statement II is incorrect"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Idl is a vector source and q is a scalar source, so Statement II is incorrect.",
+  "topic": "Moving Charges and Magnetism",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-20",
+  "year": 2022,
+  "number": 20,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A shell of mass m is at rest initially. It explodes into three fragments having mass in the ratio 2 : 2 : 1. If the fragments having equal mass fly off along mutually perpendicular directions with speed v, the speed of the third (lighter) fragment is :",
+  "options": [
+   "3√2 v",
+   "v",
+   "√2 v",
+   "2√2 v"
+  ],
+  "correctAnswer": 3,
+  "explanation": "(m/5)v3 = √2 (2m/5)v ⇒ v3 = 2√2 v.",
+  "topic": "Laws of Motion",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-21",
+  "year": 2022,
+  "number": 21,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A spherical ball is dropped in a long column of a highly viscous liquid. Which curve (A: straight line from origin, B: rises from origin and levels off, C: falling curve from top, D: curve rising then falling) represents the speed of the ball (v) as a function of time (t) ?",
+  "options": [
+   "D",
+   "A",
+   "B",
+   "C"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Speed rises and approaches terminal velocity asymptotically (curve B).",
+  "topic": "Mechanical Properties of Fluids",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-22",
+  "year": 2022,
+  "number": 22,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The angular speed of a fly wheel moving with uniform angular acceleration changes from 1200 rpm to 3120 rpm in 16 seconds. The angular acceleration in rad/s² is :",
+  "options": [
+   "104π",
+   "2π",
+   "4π",
+   "12π"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Δω = 1920 × 2π/60 = 64π rad/s; α = 64π/16 = 4π rad/s².",
+  "topic": "Rotational Motion",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-23",
+  "year": 2022,
+  "number": 23,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The peak voltage of the ac source is equal to :",
+  "options": [
+   "1/√2 times the rms value of the ac source",
+   "the value of voltage supplied to the circuit",
+   "the rms value of the ac source",
+   "√2 times the rms value of the ac source"
+  ],
+  "correctAnswer": 3,
+  "explanation": "V0 = √2 Vrms.",
+  "topic": "Alternating Current",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-24",
+  "year": 2022,
+  "number": 24,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The dimensions [MLT⁻²A⁻²] belong to the :",
+  "options": [
+   "electric permittivity",
+   "magnetic flux",
+   "self inductance",
+   "magnetic permeability"
+  ],
+  "correctAnswer": 3,
+  "explanation": "μ0 = F/(I²) per unit length ratio ⇒ [MLT⁻²A⁻²].",
+  "topic": "Units and Measurements",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-25",
+  "year": 2022,
+  "number": 25,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The displacement-time graphs of two moving particles make angles of 30° and 45° with the x-axis. The ratio of their respective velocity is :",
+  "options": [
+   "1 : √3",
+   "√3 : 1",
+   "1 : 1",
+   "1 : 2"
+  ],
+  "correctAnswer": 0,
+  "explanation": "v = slope = tan θ: tan30° : tan45° = 1 : √3.",
+  "topic": "Motion in a Straight Line",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-26",
+  "year": 2022,
+  "number": 26,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "Three circuits each have a battery and two p-n junctions in series: (a) PN and PN (same orientation), (b) PN and NP (opposite orientation), (c) NP and NP (same orientation). In which circuits is the potential drop across the two p-n junctions equal ?",
+  "options": [
+   "Both circuits (a) and (c)",
+   "Circuit (a) only",
+   "Circuit (b) only",
+   "Circuit (c) only"
+  ],
+  "correctAnswer": 0,
+  "explanation": "When both junctions have the same orientation they carry the same current and drop equal voltage; in (b) one is reverse biased.",
+  "topic": "Semiconductors",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-27",
+  "year": 2022,
+  "number": 27,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The angle between the electric lines of force and the equipotential surface is :",
+  "options": [
+   "180°",
+   "0°",
+   "45°",
+   "90°"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Field lines are always perpendicular to equipotential surfaces.",
+  "topic": "Electrostatic Potential",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-28",
+  "year": 2022,
+  "number": 28,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "Plane angle and solid angle have :",
+  "options": [
+   "Both units and dimensions",
+   "Units but no dimensions",
+   "Dimensions but no units",
+   "No units and no dimensions"
+  ],
+  "correctAnswer": 1,
+  "explanation": "They have units (rad, sr) but are dimensionless.",
+  "topic": "Units and Measurements",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-29",
+  "year": 2022,
+  "number": 29,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "In a Young's double slit experiment, a student observes 8 fringes in a certain segment of screen when a monochromatic light of 600 nm wavelength is used. If the wavelength of light is changed to 400 nm, then the number of fringes he would observe in the same region of the screen is :",
+  "options": [
+   "12",
+   "6",
+   "8",
+   "9"
+  ],
+  "correctAnswer": 0,
+  "explanation": "n ∝ 1/λ: 8 × 600/400 = 12.",
+  "topic": "Wave Optics",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-30",
+  "year": 2022,
+  "number": 30,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A light ray falls on a glass surface of refractive index √3, at an angle 60°. The angle between the refracted and reflected rays would be :",
+  "options": [
+   "120°",
+   "30°",
+   "60°",
+   "90°"
+  ],
+  "correctAnswer": 3,
+  "explanation": "tan 60° = √3 = μ, so 60° is the Brewster angle and the reflected and refracted rays are perpendicular.",
+  "topic": "Ray Optics",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-31",
+  "year": 2022,
+  "number": 31,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "In half wave rectification, if the input frequency is 60 Hz, then the output frequency would be :",
+  "options": [
+   "120 Hz",
+   "zero",
+   "30 Hz",
+   "60 Hz"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Half-wave rectifier output frequency equals input frequency.",
+  "topic": "Semiconductors",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-32",
+  "year": 2022,
+  "number": 32,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A body of mass 60 g experiences a gravitational force of 3.0 N, when placed at a particular point. The magnitude of the gravitational field intensity at that point is :",
+  "options": [
+   "180 N/kg",
+   "0.05 N/kg",
+   "50 N/kg",
+   "20 N/kg"
+  ],
+  "correctAnswer": 2,
+  "explanation": "I = F/m = 3/0.06 = 50 N/kg.",
+  "topic": "Gravitation",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-33",
+  "year": 2022,
+  "number": 33,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A square loop of side 1 m and resistance 1 Ω is placed in a magnetic field of 0.5 T. If the plane of loop is perpendicular to the direction of magnetic field, the magnetic flux through the loop is :",
+  "options": [
+   "zero weber",
+   "2 weber",
+   "0.5 weber",
+   "1 weber"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Φ = BA = 0.5 × 1 = 0.5 Wb.",
+  "topic": "Electromagnetic Induction",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-34",
+  "year": 2022,
+  "number": 34,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "Let T1 and T2 be the energy of an electron in the first and second excited states of hydrogen atom, respectively. According to the Bohr's model of an atom, the ratio T1 : T2 is :",
+  "options": [
+   "9 : 4",
+   "1 : 4",
+   "4 : 1",
+   "4 : 9"
+  ],
+  "correctAnswer": 0,
+  "explanation": "E ∝ 1/n²; n = 2 and 3: (1/4) : (1/9) = 9 : 4.",
+  "topic": "Atoms",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-35",
+  "year": 2022,
+  "number": 35,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A long solenoid of radius 1 mm has 100 turns per mm. If 1 A current flows in the solenoid, the magnetic field strength at the centre of the solenoid is :",
+  "options": [
+   "6.28×10^−4 T",
+   "6.28×10^−2 T",
+   "12.56×10^−2 T",
+   "12.56×10^−4 T"
+  ],
+  "correctAnswer": 2,
+  "explanation": "B = μ0nI = 4π×10^−7 × 10^5 × 1 = 12.56×10^−2 T.",
+  "topic": "Moving Charges and Magnetism",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-36",
+  "year": 2022,
+  "number": 36,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "Two pendulums of length 121 cm and 100 cm start vibrating in phase. At some instant, the two are at their mean position in the same phase. The minimum number of vibrations of the shorter pendulum after which the two are again in phase at the mean position is :",
+  "options": [
+   "8",
+   "11",
+   "9",
+   "10"
+  ],
+  "correctAnswer": 1,
+  "explanation": "T ∝ √L: T1 : T2 = 11 : 10, so after 11 vibrations of the shorter (10 of longer) they are in phase again.",
+  "topic": "Oscillations",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-37",
+  "year": 2022,
+  "number": 37,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The volume occupied by the molecules contained in 4.5 kg water at STP, if the intermolecular forces vanish away is :",
+  "options": [
+   "5.6 m³",
+   "5.6×10^6 m³",
+   "5.6×10^3 m³",
+   "5.6×10^−3 m³"
+  ],
+  "correctAnswer": 0,
+  "explanation": "n = 4500/18 = 250 mol; V = 250 × 22.4 L = 5600 L = 5.6 m³.",
+  "topic": "Kinetic Theory",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-38",
+  "year": 2022,
+  "number": 38,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "Two transparent media A and B are separated by a plane boundary. The speed of light in those media are 1.5×10^8 m/s and 2.0×10^8 m/s, respectively. The critical angle for a ray of light for these two media is :",
+  "options": [
+   "tan⁻¹(0.750)",
+   "sin⁻¹(0.500)",
+   "sin⁻¹(0.750)",
+   "tan⁻¹(0.500)"
+  ],
+  "correctAnswer": 2,
+  "explanation": "sin C = vA/vB = 1.5/2.0 = 0.75.",
+  "topic": "Ray Optics",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-39",
+  "year": 2022,
+  "number": 39,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "Match List-I with List-II :\nList-I: (a) Gravitational constant (G) (b) Gravitational potential energy (c) Gravitational potential (d) Gravitational intensity\nList-II: (i) [L²T⁻²] (ii) [M⁻¹L³T⁻²] (iii) [LT⁻²] (iv) [ML²T⁻²]",
+  "options": [
+   "(a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)",
+   "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+   "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+   "(a)-(ii), (b)-(iv), (c)-(iii), (d)-(i)"
+  ],
+  "correctAnswer": 2,
+  "explanation": "G [M⁻¹L³T⁻²], U [ML²T⁻²], V [L²T⁻²], I [LT⁻²].",
+  "topic": "Gravitation",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-40",
+  "year": 2022,
+  "number": 40,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A series LCR circuit with inductance 10 H, capacitance 10 μF, resistance 50 Ω is connected to an ac source of voltage, V = 200 sin(100 t) volt. If the resonant frequency of the LCR circuit is ν0 and the frequency of the ac source is ν, then :",
+  "options": [
+   "ν = 100 Hz; ν0 = 100/π Hz",
+   "ν0 = ν = 50 Hz",
+   "ν0 = ν = 50/π Hz",
+   "ν0 = 50/π Hz, ν = 50 Hz"
+  ],
+  "correctAnswer": 2,
+  "explanation": "ω = 100 rad/s and ω0 = 1/√(10×10^−5) = 100 rad/s, so ν = ν0 = 50/π Hz.",
+  "topic": "Alternating Current",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-41",
+  "year": 2022,
+  "number": 41,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A ball is projected with a velocity, 10 m s⁻¹, at an angle of 60° with the vertical direction. Its speed at the highest point of its trajectory will be :",
+  "options": [
+   "10 m s⁻¹",
+   "Zero",
+   "5√3 m s⁻¹",
+   "5 m s⁻¹"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Horizontal component = 10 sin 60° = 5√3 m/s.",
+  "topic": "Motion in a Plane",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-42",
+  "year": 2022,
+  "number": 42,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "From Ampere's circuital law for a long straight wire of circular cross-section carrying a steady current, the variation of magnetic field in the inside and outside region of the wire is :",
+  "options": [
+   "a linearly decreasing function of distance upto the boundary of the wire and then a linearly increasing one for the outside region.",
+   "uniform and remains constant for both the regions.",
+   "a linearly increasing function of distance upto the boundary of the wire and then linearly decreasing for the outside region.",
+   "a linearly increasing function of distance r upto the boundary of the wire and then decreasing one with 1/r dependence for the outside region."
+  ],
+  "correctAnswer": 3,
+  "explanation": "B ∝ r inside and B ∝ 1/r outside.",
+  "topic": "Moving Charges and Magnetism",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-43",
+  "year": 2022,
+  "number": 43,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "Assertion (A) : The stretching of a spring is determined by the shear modulus of the material of the spring.\nReason (R) : A coil spring of copper has more tensile strength than a steel spring of same dimensions.\nIn the light of the above statements, choose the most appropriate answer :",
+  "options": [
+   "(A) is false but (R) is true",
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true and (R) is not the correct explanation of (A)",
+   "(A) is true but (R) is false"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Spring stretching involves shear; steel has greater tensile strength than copper, so R is false.",
+  "topic": "Mechanical Properties of Solids",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-44",
+  "year": 2022,
+  "number": 44,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "In the logic circuit, A and B feed a NAND gate; NOT A and B feed a second NAND gate; the two NAND outputs feed an AND gate giving C. The truth table (C for AB = 00, 01, 10, 11) is :",
+  "options": [
+   "0, 1, 0, 1",
+   "0, 1, 1, 0",
+   "1, 0, 0, 1",
+   "1, 0, 1, 0"
+  ],
+  "correctAnswer": 3,
+  "explanation": "C = (AB)'·(A'B)' = (A'+B')(A+B') = B', so C = 1, 0, 1, 0.",
+  "topic": "Semiconductors",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-45",
+  "year": 2022,
+  "number": 45,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A nucleus of mass number 189 splits into two nuclei having mass number 125 and 64. The ratio of radius of two daughter nuclei respectively is :",
+  "options": [
+   "25 : 16",
+   "1 : 1",
+   "4 : 5",
+   "5 : 4"
+  ],
+  "correctAnswer": 3,
+  "explanation": "R ∝ A^(1/3): 125^(1/3) : 64^(1/3) = 5 : 4.",
+  "topic": "Nuclei",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-46",
+  "year": 2022,
+  "number": 46,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A wheatstone bridge is used to determine the value of unknown resistance X by adjusting the variable resistance Y. For the most precise measurement of X, the resistances P and Q :",
+  "options": [
+   "do not play any significant role",
+   "should be approximately equal to 2X",
+   "should be approximately equal and are small",
+   "should be very large and unequal"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The bridge is most sensitive when P and Q are about equal and small.",
+  "topic": "Current Electricity",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-47",
+  "year": 2022,
+  "number": 47,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "The area of a rectangular field (in m²) of length 55.3 m and breadth 25 m after rounding off the value for correct significant digits is :",
+  "options": [
+   "14×10^2",
+   "138×10^1",
+   "1382",
+   "1382.5"
+  ],
+  "correctAnswer": 0,
+  "explanation": "55.3 × 25 = 1382.5; result must have 2 significant figures (from 25): 14×10².",
+  "topic": "Units and Measurements",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-48",
+  "year": 2022,
+  "number": 48,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A big circular coil of 1000 turns and average radius 10 m is rotating about its horizontal diameter at 2 rad s⁻¹. If the vertical component of earth's magnetic field at that place is 2×10^−5 T and electrical resistance of the coil is 12.56 Ω, then the maximum induced current in the coil will be :",
+  "options": [
+   "2 A",
+   "0.25 A",
+   "1.5 A",
+   "1 A"
+  ],
+  "correctAnswer": 3,
+  "explanation": "εmax = NBAω = 1000 × 2×10^−5 × π(10)² × 2 = 12.56 V; I = 12.56/12.56 = 1 A.",
+  "topic": "Electromagnetic Induction",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-49",
+  "year": 2022,
+  "number": 49,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "Two point charges −q and +q are placed at a distance of L. The magnitude of electric field intensity at a distance R (R >> L) varies as :",
+  "options": [
+   "1/R^6",
+   "1/R^2",
+   "1/R^3",
+   "1/R^4"
+  ],
+  "correctAnswer": 2,
+  "explanation": "It is a dipole; field far away ∝ 1/R³.",
+  "topic": "Electric Charges and Fields",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-50",
+  "year": 2022,
+  "number": 50,
+  "section": "physics",
+  "subject": "Physics",
+  "question": "A capacitor of capacitance C = 900 pF is charged fully by 100 V battery B. Then it is disconnected from the battery and connected to another uncharged capacitor of capacitance C = 900 pF. The electrostatic energy stored by the system is :",
+  "options": [
+   "1.5×10^−6 J",
+   "4.5×10^−6 J",
+   "3.25×10^−6 J",
+   "2.25×10^−6 J"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Common potential 50 V; U = ½(1800 pF)(50)² = 2.25×10^−6 J.",
+  "topic": "Capacitors",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-51",
+  "year": 2022,
+  "number": 51,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Which statement regarding polymers is not correct ?",
+  "options": [
+   "Thermosetting polymers are reusable.",
+   "Elastomers have polymer chains held together by weak intermolecular forces.",
+   "Fibers possess high tensile strength.",
+   "Thermoplastic polymers are capable of repeatedly softening and hardening on heating and cooling respectively."
+  ],
+  "correctAnswer": 0,
+  "explanation": "Thermosetting polymers become infusible on heating and cannot be reused.",
+  "topic": "Polymers",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-52",
+  "year": 2022,
+  "number": 52,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "At 298 K, the standard electrode potentials of Cu²⁺/Cu, Zn²⁺/Zn, Fe²⁺/Fe and Ag⁺/Ag are 0.34 V, −0.76 V, −0.44 V and 0.80 V, respectively. On the basis of standard electrode potential, predict which of the following reaction can not occur ?",
+  "options": [
+   "2CuSO4(aq) + 2Ag(s) → 2Cu(s) + Ag2SO4(aq)",
+   "CuSO4(aq) + Zn(s) → ZnSO4(aq) + Cu(s)",
+   "CuSO4(aq) + Fe(s) → FeSO4(aq) + Cu(s)",
+   "FeSO4(aq) + Zn(s) → ZnSO4(aq) + Fe(s)"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Ag (E° = 0.80 V) cannot reduce Cu²⁺ (E° = 0.34 V).",
+  "topic": "Electrochemistry",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-53",
+  "year": 2022,
+  "number": 53,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "The IUPAC name of an element with atomic number 119 is",
+  "options": [
+   "ununoctium",
+   "ununennium",
+   "unnilennium",
+   "unununnium"
+  ],
+  "correctAnswer": 1,
+  "explanation": "1-1-9 = un-un-enn + ium = ununennium.",
+  "topic": "Classification of Elements",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-54",
+  "year": 2022,
+  "number": 54,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Statement I : In the coagulation of a negative sol, the flocculating power of the three given ions is in the order Al³⁺ > Ba²⁺ > Na⁺.\nStatement II : In the coagulation of a positive sol, the flocculating power of the three given salts is in the order NaCl > Na2SO4 > Na3PO4.\nChoose the most appropriate answer :",
+  "options": [
+   "Statement I is incorrect but Statement II is correct",
+   "Both Statement I and Statement II are correct",
+   "Both Statement I and Statement II are incorrect",
+   "Statement I is correct but Statement II is incorrect"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Hardy–Schulze rule: for positive sol PO4³⁻ > SO4²⁻ > Cl⁻, so Statement II is wrong.",
+  "topic": "Surface Chemistry",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-55",
+  "year": 2022,
+  "number": 55,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Which of the following statement is not correct about diborane ?",
+  "options": [
+   "Both the Boron atoms are sp² hybridised.",
+   "There are two 3-centre-2-electron bonds.",
+   "The four terminal B-H bonds are two centre two electron bonds.",
+   "The four terminal Hydrogen atoms and the two Boron atoms lie in one plane."
+  ],
+  "correctAnswer": 0,
+  "explanation": "Boron atoms in B2H6 are sp³ hybridised.",
+  "topic": "p-Block Elements",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-56",
+  "year": 2022,
+  "number": 56,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "RMgX + CO2 —(dry ether)→ Y —(H3O⁺)→ RCOOH. What is Y in the above reaction ?",
+  "options": [
+   "(RCOO)2Mg",
+   "RCOO⁻Mg⁺X",
+   "R3CO⁻Mg⁺X",
+   "RCOO⁻X⁺"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Grignard adds to CO2 giving RCOO⁻ Mg⁺X, hydrolysed to the acid.",
+  "topic": "Aldehydes, Ketones and Carboxylic Acids",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-57",
+  "year": 2022,
+  "number": 57,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "What mass of 95% pure CaCO3 will be required to neutralise 50 mL of 0.5 M HCl solution according to the following reaction ? CaCO3(s) + 2HCl(aq) → CaCl2(aq) + CO2(g) + 2H2O(l) [Calculate upto second place of decimal point]",
+  "options": [
+   "9.50 g",
+   "1.25 g",
+   "1.32 g",
+   "3.65 g"
+  ],
+  "correctAnswer": 2,
+  "explanation": "HCl = 0.025 mol ⇒ CaCO3 = 0.0125 mol = 1.25 g pure; 1.25/0.95 = 1.32 g.",
+  "topic": "Some Basic Concepts",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-58",
+  "year": 2022,
+  "number": 58,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Which amongst the following is incorrect statement ?",
+  "options": [
+   "O2⁺ ion is diamagnetic.",
+   "The bond orders of O2⁺, O2, O2⁻ and O2²⁻ are 2.5, 2, 1.5 and 1, respectively.",
+   "C2 molecule has four electrons in its two degenerate π molecular orbitals.",
+   "H2⁺ ion has one electron."
+  ],
+  "correctAnswer": 0,
+  "explanation": "O2⁺ has one unpaired electron and is paramagnetic.",
+  "topic": "Chemical Bonding",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-59",
+  "year": 2022,
+  "number": 59,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Amongst the following which one will have maximum 'lone pair - lone pair' electron repulsions ?",
+  "options": [
+   "XeF2",
+   "ClF3",
+   "IF5",
+   "SF4"
+  ],
+  "correctAnswer": 0,
+  "explanation": "XeF2 has 3 lone pairs on Xe, the most lp–lp repulsions.",
+  "topic": "Chemical Bonding",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-60",
+  "year": 2022,
+  "number": 60,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Choose the correct statement :",
+  "options": [
+   "Both diamond and graphite are used as dry lubricants.",
+   "Diamond and graphite have two dimensional network.",
+   "Diamond is covalent and graphite is ionic.",
+   "Diamond is sp³ hybridised and graphite is sp² hybridized."
+  ],
+  "correctAnswer": 3,
+  "explanation": "Diamond carbons are sp³ (3D network), graphite carbons are sp² (layers).",
+  "topic": "p-Block Elements",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-61",
+  "year": 2022,
+  "number": 61,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Assertion (A) : In a particular point defect, an ionic solid is electrically neutral, even if few of its cations are missing from its unit cells.\nReason (R) : In an ionic solid, Frenkel defect arises due to dislocation of cation from its lattice site to interstitial site, maintaining overall electrical neutrality.\nChoose the most appropriate answer :",
+  "options": [
+   "(A) is not correct but (R) is correct",
+   "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+   "(A) is correct but (R) is not correct"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Both are true (A refers to Schottky/impurity type defects), but Frenkel defect does not explain missing cations.",
+  "topic": "Solid State",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-62",
+  "year": 2022,
+  "number": 62,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Match List-I with List-II :\nList-I: (a) Li (b) Na (c) KOH (d) Cs\nList-II: (i) absorbent for carbon dioxide (ii) electrochemical cells (iii) coolant in fast breeder reactors (iv) photoelectric cell",
+  "options": [
+   "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+   "(a)-(iv), (b)-(i), (c)-(iii), (d)-(ii)",
+   "(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)",
+   "(a)-(i), (b)-(iii), (c)-(iv), (d)-(ii)"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Li in cells, liquid Na as coolant, KOH absorbs CO2, Cs in photoelectric cells.",
+  "topic": "s-Block Elements",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-63",
+  "year": 2022,
+  "number": 63,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Given half cell reactions : MnO4⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H2O, E°(Mn²⁺/MnO4⁻) = −1.510 V; ½O2 + 2H⁺ + 2e⁻ → H2O, E°(O2/H2O) = +1.223 V. Will the permanganate ion, MnO4⁻ liberate O2 from water in the presence of an acid ?",
+  "options": [
+   "No, because E°cell = −2.733 V",
+   "Yes, because E°cell = +0.287 V",
+   "No, because E°cell = −0.287 V",
+   "Yes, because E°cell = +2.733 V"
+  ],
+  "correctAnswer": 1,
+  "explanation": "E°(MnO4⁻/Mn²⁺) = +1.51 V; E°cell = 1.51 − 1.223 = +0.287 V > 0.",
+  "topic": "Electrochemistry",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-64",
+  "year": 2022,
+  "number": 64,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Match List-I (Hydrides) with List-II (Nature) :\nList-I: (a) MgH2 (b) GeH4 (c) B2H6 (d) HF\nList-II: (i) Electron precise (ii) Electron deficient (iii) Electron rich (iv) Ionic",
+  "options": [
+   "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)",
+   "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",
+   "(a)-(iii), (b)-(i), (c)-(ii), (d)-(iv)",
+   "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)"
+  ],
+  "correctAnswer": 1,
+  "explanation": "MgH2 ionic, GeH4 electron precise, B2H6 electron deficient, HF electron rich.",
+  "topic": "Hydrogen",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-65",
+  "year": 2022,
+  "number": 65,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Statement I : The acidic strength of monosubstituted nitrophenol is higher than phenol because of electron withdrawing nitro group.\nStatement II : o-nitrophenol, m-nitrophenol and p-nitrophenol will have same acidic strength as they have one nitro group attached to the phenolic ring.\nChoose the most appropriate answer :",
+  "options": [
+   "Statement I is incorrect but Statement II is correct",
+   "Both Statement I and Statement II are correct",
+   "Both Statement I and Statement II are incorrect",
+   "Statement I is correct but Statement II is incorrect"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Acidity depends on the position of –NO2 (o, p > m), so Statement II is wrong.",
+  "topic": "Alcohols, Phenols and Ethers",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-66",
+  "year": 2022,
+  "number": 66,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Match List-I (Drug class) with List-II (Drug molecule) :\nList-I: (a) Antacids (b) Antihistamines (c) Analgesics (d) Antimicrobials\nList-II: (i) Salvarsan (ii) Morphine (iii) Cimetidine (iv) Seldane",
+  "options": [
+   "(a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)",
+   "(a)-(iii), (b)-(ii), (c)-(iv), (d)-(i)",
+   "(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)",
+   "(a)-(i), (b)-(iv), (c)-(ii), (d)-(iii)"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Cimetidine antacid, Seldane antihistamine, morphine analgesic, salvarsan antimicrobial.",
+  "topic": "Chemistry in Everyday Life",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-67",
+  "year": 2022,
+  "number": 67,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "The incorrect statement regarding enzymes is :",
+  "options": [
+   "Enzymes are very specific for a particular reaction and substrate.",
+   "Enzymes are biocatalysts.",
+   "Like chemical catalysts enzymes reduce the activation energy of bio processes.",
+   "Enzymes are polysaccharides."
+  ],
+  "correctAnswer": 3,
+  "explanation": "Enzymes are proteins, not polysaccharides.",
+  "topic": "Biomolecules",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-68",
+  "year": 2022,
+  "number": 68,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Identify the incorrect statement from the following.",
+  "options": [
+   "The shapes of dxy, dyz and dzx orbitals are similar to each other; and dx²−y² and dz² are similar to each other.",
+   "All the five 5d orbitals are different in size when compared to the respective 4d orbitals.",
+   "All the five 4d orbitals have shapes similar to the respective 3d orbitals.",
+   "In an atom, all the five 3d orbitals are equal in energy in free state."
+  ],
+  "correctAnswer": 0,
+  "explanation": "dz² has a different shape (dumb-bell with a ring) from dx²−y².",
+  "topic": "Structure of Atom",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-69",
+  "year": 2022,
+  "number": 69,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "The incorrect statement regarding chirality is :",
+  "options": [
+   "A racemic mixture shows zero optical rotation.",
+   "SN1 reaction yields 1 : 1 mixture of both enantiomers.",
+   "The product obtained by SN2 reaction of haloalkane having chirality at the reactive site shows inversion of configuration.",
+   "Enantiomers are superimposable mirror images on each other."
+  ],
+  "correctAnswer": 3,
+  "explanation": "Enantiomers are non-superimposable mirror images.",
+  "topic": "Haloalkanes and Haloarenes",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-70",
+  "year": 2022,
+  "number": 70,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Which compound amongst the following is not an aromatic compound ?",
+  "options": [
+   "Cycloheptatriene (C7H8, with sp³ CH2)",
+   "Cyclopentadienyl anion",
+   "Tropylium (cycloheptatrienyl) cation",
+   "Cyclopropenyl cation"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Cycloheptatriene has an sp³ carbon and is not fully conjugated, so it is non-aromatic.",
+  "topic": "Organic Chemistry Basics",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-71",
+  "year": 2022,
+  "number": 71,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "The given graph (y constant with respect to x, at constant temperature) is a representation of kinetics of a reaction. The y and x axes for zero and first order reactions, respectively are",
+  "options": [
+   "zero order (y = rate and x = concentration), first order (y = rate and x = t½)",
+   "zero order (y = concentration and x = time), first order (y = t½ and x = concentration)",
+   "zero order (y = concentration and x = time), first order (y = rate constant and x = concentration)",
+   "zero order (y = rate and x = concentration), first order (y = t½ and x = concentration)"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Zero-order rate is independent of concentration; first-order t½ is independent of concentration.",
+  "topic": "Chemical Kinetics",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-72",
+  "year": 2022,
+  "number": 72,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Which one is not correct mathematical equation for Dalton's Law of partial pressure ? Here p = total pressure of gaseous mixture",
+  "options": [
+   "pi = χi pi°, where χi = mole fraction of ith gas in gaseous mixture, pi° = pressure of ith gas in pure state",
+   "p = p1 + p2 + p3",
+   "p = n1(RT/V) + n2(RT/V) + n3(RT/V)",
+   "pi = χi p, where pi = partial pressure of ith gas, χi = mole fraction of ith gas in gaseous mixture"
+  ],
+  "correctAnswer": 0,
+  "explanation": "pi = χi pi° is Raoult's law, not Dalton's law.",
+  "topic": "States of Matter",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-73",
+  "year": 2022,
+  "number": 73,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Statement I : Primary aliphatic amines react with HNO2 to give unstable diazonium salts.\nStatement II : Primary aromatic amines react with HNO2 to form diazonium salts which are stable even above 300 K.\nChoose the most appropriate answer :",
+  "options": [
+   "Statement I is incorrect but Statement II is correct",
+   "Both Statement I and Statement II are correct",
+   "Both Statement I and Statement II are incorrect",
+   "Statement I is correct but Statement II is incorrect"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Arenediazonium salts are stable only at low temperature (273–278 K).",
+  "topic": "Amines",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-74",
+  "year": 2022,
+  "number": 74,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Identify the incorrect statement from the following",
+  "options": [
+   "Lithium is the strongest reducing agent among the alkali metals.",
+   "Alkali metals react with water to form their hydroxides.",
+   "The oxidation number of K in KO2 is +4.",
+   "Ionisation enthalpy of alkali metals decreases from top to bottom in the group."
+  ],
+  "correctAnswer": 2,
+  "explanation": "KO2 is K⁺ O2⁻ (superoxide); oxidation number of K is +1.",
+  "topic": "s-Block Elements",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-75",
+  "year": 2022,
+  "number": 75,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "The IUPAC name of the complex [Ag(H2O)2][Ag(CN)2] is :",
+  "options": [
+   "diaquasilver(I) dicyanidoargentate(I)",
+   "dicyanidosilver(II) diaquaargentate(II)",
+   "diaquasilver(II) dicyanidoargentate(II)",
+   "dicyanidosilver(I) diaquaargentate(I)"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Cation [Ag(H2O)2]⁺ and anion [Ag(CN)2]⁻, both Ag(I).",
+  "topic": "Coordination Compounds",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-76",
+  "year": 2022,
+  "number": 76,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "The pH of the solution containing 50 mL each of 0.10 M sodium acetate and 0.01 M acetic acid is [Given pKa of CH3COOH = 4.57]",
+  "options": [
+   "2.57",
+   "5.57",
+   "3.57",
+   "4.57"
+  ],
+  "correctAnswer": 1,
+  "explanation": "pH = pKa + log(salt/acid) = 4.57 + log 10 = 5.57.",
+  "topic": "Equilibrium",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-77",
+  "year": 2022,
+  "number": 77,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Which of the following p-V curve represents maximum work done ?",
+  "options": [
+   "Steep isothermal curve over a small volume change",
+   "Cyclic process (closed loop)",
+   "Isothermal expansion over a large volume range (largest area under curve)",
+   "Vertical line (isochoric)"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Work equals the area under the p–V curve, which is largest in curve 3.",
+  "topic": "Thermodynamics",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-78",
+  "year": 2022,
+  "number": 78,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Match List-I (Products formed) with List-II (Reaction of carbonyl compound with) :\nList-I: (a) Cyanohydrin (b) Acetal (c) Schiff's base (d) Oxime\nList-II: (i) NH2OH (ii) RNH2 (iii) alcohol (iv) HCN",
+  "options": [
+   "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+   "(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)",
+   "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)",
+   "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)"
+  ],
+  "correctAnswer": 0,
+  "explanation": "HCN → cyanohydrin, alcohol → acetal, RNH2 → Schiff's base, NH2OH → oxime.",
+  "topic": "Aldehydes, Ketones and Carboxylic Acids",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-79",
+  "year": 2022,
+  "number": 79,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Which of the following sequence of reactions is suitable to synthesize chlorobenzene ?",
+  "options": [
+   "Aniline, HCl, Heating",
+   "Benzene, Cl2, anhydrous FeCl3",
+   "Phenol, NaNO2, HCl, CuCl",
+   "Cyclohexane (benzene ring drawn as cyclohexane), HCl"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Electrophilic chlorination of benzene with Cl2/anhydrous FeCl3 gives chlorobenzene.",
+  "topic": "Haloalkanes and Haloarenes",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-80",
+  "year": 2022,
+  "number": 80,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "The Kjeldahl's method for the estimation of nitrogen can be used to estimate the amount of nitrogen in which one of the following compounds ?",
+  "options": [
+   "Azobenzene (C6H5–N=N–C6H5)",
+   "Nitrobenzene",
+   "Pyridine",
+   "Aniline"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Kjeldahl's method fails for nitro, azo compounds and N in ring (pyridine).",
+  "topic": "Organic Chemistry Basics",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-81",
+  "year": 2022,
+  "number": 81,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Statement I : The boiling points of aldehydes and ketones are higher than hydrocarbons of comparable molecular masses because of weak molecular association in aldehydes and ketones due to dipole - dipole interactions.\nStatement II : The boiling points of aldehydes and ketones are lower than the alcohols of similar molecular masses due to the absence of H-bonding.\nChoose the most appropriate answer :",
+  "options": [
+   "Statement I is incorrect but Statement II is correct",
+   "Both Statement I and Statement II are correct",
+   "Both Statement I and Statement II are incorrect",
+   "Statement I is correct but Statement II is incorrect"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Both statements are correct as per NCERT.",
+  "topic": "Aldehydes, Ketones and Carboxylic Acids",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-82",
+  "year": 2022,
+  "number": 82,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Statement I : The boiling points of the following hydrides of group 16 elements increases in the order H2O < H2S < H2Se < H2Te.\nStatement II : The boiling points of these hydrides increase with increase in molar mass.\nChoose the most appropriate answer :",
+  "options": [
+   "Statement I is incorrect but Statement II is correct",
+   "Both Statement I and Statement II are correct",
+   "Both Statement I and Statement II are incorrect",
+   "Statement I is correct but Statement II is incorrect"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Due to H-bonding H2O has the highest boiling point (H2S < H2Se < H2Te < H2O), so both are incorrect.",
+  "topic": "p-Block Elements",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-83",
+  "year": 2022,
+  "number": 83,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "In one molal solution that contains 0.5 mole of a solute, there is",
+  "options": [
+   "1000 g of solvent",
+   "500 mL of solvent",
+   "500 g of solvent",
+   "100 mL of solvent"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Molality = moles/kg solvent; 0.5/1 = 0.5 kg = 500 g.",
+  "topic": "Solutions",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-84",
+  "year": 2022,
+  "number": 84,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Assertion (A) : ICl is more reactive than I2.\nReason (R) : I-Cl bond is weaker than I-I bond.\nChoose the most appropriate answer :",
+  "options": [
+   "(A) is not correct but (R) is correct.",
+   "Both (A) and (R) are correct and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are correct but (R) is not the correct explanation of (A).",
+   "(A) is correct but (R) is not correct."
+  ],
+  "correctAnswer": 1,
+  "explanation": "Interhalogen I–Cl bond is weaker (polar), making ICl more reactive.",
+  "topic": "p-Block Elements",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-85",
+  "year": 2022,
+  "number": 85,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Gadolinium has a low value of third ionisation enthalpy because of",
+  "options": [
+   "high basic character",
+   "small size",
+   "high exchange enthalpy",
+   "high electronegativity"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Removal of the third electron gives the stable 4f⁷ (half-filled) configuration with high exchange energy.",
+  "topic": "d- and f-Block Elements",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-86",
+  "year": 2022,
+  "number": 86,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Compound X on reaction with O3 followed by Zn/H2O gives formaldehyde and 2-methyl propanal as products. The compound X is :",
+  "options": [
+   "Pent-2-ene",
+   "3-Methylbut-1-ene",
+   "2-Methylbut-1-ene",
+   "2-Methylbut-2-ene"
+  ],
+  "correctAnswer": 1,
+  "explanation": "CH2=CH–CH(CH3)2 gives HCHO and (CH3)2CHCHO.",
+  "topic": "Hydrocarbons",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-87",
+  "year": 2022,
+  "number": 87,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "For a first order reaction A → Products, initial concentration of A is 0.1 M, which becomes 0.001 M after 5 minutes. Rate constant for the reaction in min⁻¹ is",
+  "options": [
+   "0.2303",
+   "1.3818",
+   "0.9212",
+   "0.4606"
+  ],
+  "correctAnswer": 2,
+  "explanation": "k = (2.303/5) log(0.1/0.001) = 0.4606 × 2 = 0.9212 min⁻¹.",
+  "topic": "Chemical Kinetics",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-88",
+  "year": 2022,
+  "number": 88,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "In the neutral or faintly alkaline medium, KMnO4 oxidises iodide into iodate. The change in oxidation state of manganese in this reaction is from",
+  "options": [
+   "+6 to +5",
+   "+7 to +4",
+   "+6 to +4",
+   "+7 to +3"
+  ],
+  "correctAnswer": 1,
+  "explanation": "In neutral/alkaline medium MnO4⁻ (+7) is reduced to MnO2 (+4).",
+  "topic": "d- and f-Block Elements",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-89",
+  "year": 2022,
+  "number": 89,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "A 10.0 L flask contains 64 g of oxygen at 27°C. (Assume O2 gas is behaving ideally). The pressure inside the flask in bar is (Given R = 0.0831 L bar K⁻¹ mol⁻¹)",
+  "options": [
+   "4.9",
+   "2.5",
+   "498.6",
+   "49.8"
+  ],
+  "correctAnswer": 0,
+  "explanation": "n = 2 mol; P = 2 × 0.0831 × 300/10 = 4.99 ≈ 4.9 bar.",
+  "topic": "States of Matter",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-90",
+  "year": 2022,
+  "number": 90,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Statement I : In Lucas test, primary, secondary and tertiary alcohols are distinguished on the basis of their reactivity with conc. HCl + ZnCl2, known as Lucas Reagent.\nStatement II : Primary alcohols are most reactive and immediately produce turbidity at room temperature on reaction with Lucas Reagent.\nChoose the most appropriate answer :",
+  "options": [
+   "Statement I is incorrect but Statement II is correct",
+   "Both Statement I and Statement II are correct",
+   "Both Statement I and Statement II are incorrect",
+   "Statement I is correct but Statement II is incorrect"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Tertiary alcohols give immediate turbidity; primary alcohols do not at room temperature.",
+  "topic": "Alcohols, Phenols and Ethers",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-91",
+  "year": 2022,
+  "number": 91,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "3O2(g) ⇌ 2O3(g). For the above reaction at 298 K, Kc is found to be 3.0×10^−59. If the concentration of O2 at equilibrium is 0.040 M then concentration of O3 in M is",
+  "options": [
+   "1.2×10^21",
+   "4.38×10^−32",
+   "1.9×10^−63",
+   "2.4×10^31"
+  ],
+  "correctAnswer": 1,
+  "explanation": "[O3]² = Kc[O2]³ = 3×10^−59 × 6.4×10^−5 = 1.92×10^−63 ⇒ [O3] = 4.38×10^−32 M.",
+  "topic": "Equilibrium",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-92",
+  "year": 2022,
+  "number": 92,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Match List-I (Ores) with List-II (Composition) :\nList-I: (a) Haematite (b) Magnetite (c) Calamine (d) Kaolinite\nList-II: (i) Fe3O4 (ii) ZnCO3 (iii) Fe2O3 (iv) [Al2(OH)4Si2O5]",
+  "options": [
+   "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+   "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+   "(a)-(iii), (b)-(i), (c)-(ii), (d)-(iv)",
+   "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Haematite Fe2O3, magnetite Fe3O4, calamine ZnCO3, kaolinite Al2(OH)4Si2O5.",
+  "topic": "Metallurgy",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-93",
+  "year": 2022,
+  "number": 93,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Copper crystallises in fcc unit cell with cell edge length of 3.608×10^−8 cm. The density of copper is 8.92 g cm⁻³. Calculate the atomic mass of copper.",
+  "options": [
+   "65 u",
+   "63.1 u",
+   "31.55 u",
+   "60 u"
+  ],
+  "correctAnswer": 1,
+  "explanation": "M = ρa³NA/Z = 8.92 × (3.608×10^−8)³ × 6.022×10^23 / 4 ≈ 63.1 u.",
+  "topic": "Solid State",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-94",
+  "year": 2022,
+  "number": 94,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "The correct IUPAC name of the compound CH3–CH(Cl)–CH(CH3)–CH(OH)–CH2–CH2–Br is :",
+  "options": [
+   "6-bromo-4-methyl-2-chlorohexan-4-ol",
+   "1-bromo-5-chloro-4-methylhexan-3-ol",
+   "6-bromo-2-chloro-4-methylhexan-4-ol",
+   "1-bromo-4-methyl-5-chlorohexan-3-ol"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Number from Br end to give –OH the lowest locant (3); substituents alphabetically: bromo, chloro, methyl.",
+  "topic": "Organic Chemistry Basics",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-95",
+  "year": 2022,
+  "number": 95,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Find the emf of the cell in which the following reaction takes place at 298 K: Ni(s) + 2Ag⁺ (0.001 M) → Ni²⁺ (0.001 M) + 2Ag(s) (Given that E°cell = 1.05 V, 2.303RT/F = 0.059 at 298 K)",
+  "options": [
+   "1.05 V",
+   "1.0385 V",
+   "1.385 V",
+   "0.9615 V"
+  ],
+  "correctAnswer": 3,
+  "explanation": "NTA dropped this question in the final answer key (bonus: every option is accepted). E = 1.05 − (0.059/2) log(0.001/(0.001)²) = 1.05 − 0.0885 = 0.9615 V.",
+  "topic": "Electrochemistry",
+  "source": "NEET 2022 (official paper)",
+  "acceptableAnswers": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-96",
+  "year": 2022,
+  "number": 96,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "The order of energy absorbed which is responsible for the color of complexes (A) [Ni(H2O)2(en)2]²⁺ (B) [Ni(H2O)4(en)]²⁺ and (C) [Ni(en)3]²⁺ is",
+  "options": [
+   "(B) > (A) > (C)",
+   "(A) > (B) > (C)",
+   "(C) > (B) > (A)",
+   "(C) > (A) > (B)"
+  ],
+  "correctAnswer": 3,
+  "explanation": "en is a stronger field ligand than H2O; more en ⇒ larger Δo: C > A > B.",
+  "topic": "Coordination Compounds",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-97",
+  "year": 2022,
+  "number": 97,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "Which one of the following is not formed when acetone reacts with 2-pentanone in the presence of dilute NaOH followed by heating ?",
+  "options": [
+   "(CH3)2C=C(CH3)–CO–CH3",
+   "(CH3)2C=CH–CO–CH3",
+   "CH3CH2–CO–C(CH3)=C(CH3)–CH2CH3 type cross product",
+   "CH3CH2CH2C(CH3)=CH–CO–CH3"
+  ],
+  "correctAnswer": 2,
+  "explanation": "As per the NTA final answer key the correct option is (3).",
+  "topic": "Aldehydes, Ketones and Carboxylic Acids",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-98",
+  "year": 2022,
+  "number": 98,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "If radius of second Bohr orbit of the He⁺ ion is 105.8 pm, what is the radius of third Bohr orbit of Li²⁺ ion ?",
+  "options": [
+   "158.7 Å",
+   "158.7 pm",
+   "15.87 pm",
+   "1.587 pm"
+  ],
+  "correctAnswer": 1,
+  "explanation": "r ∝ n²/Z: He⁺ (n=2) = 52.9×4/2 = 105.8; Li²⁺ (n=3) = 52.9×9/3 = 158.7 pm.",
+  "topic": "Structure of Atom",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-99",
+  "year": 2022,
+  "number": 99,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "The pollution due to oxides of sulphur gets enhanced due to the presence of : (a) particulate matter (b) ozone (c) hydrocarbons (d) hydrogen peroxide",
+  "options": [
+   "(a), (c), (d) only",
+   "(a), (d) only",
+   "(a), (b), (d) only",
+   "(b), (c), (d) only"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Particulate matter, ozone and H2O2 catalyse/oxidise SO2 to SO3.",
+  "topic": "Environmental Chemistry",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-100",
+  "year": 2022,
+  "number": 100,
+  "section": "chemistry",
+  "subject": "Chemistry",
+  "question": "The product formed from the following reaction sequence is: Benzonitrile (C6H5CN) —(i) LiAlH4, H2O; (ii) NaNO2 + HCl; (iii) H2O→ ?",
+  "options": [
+   "Benzyl alcohol (C6H5CH2OH)",
+   "Benzamide (C6H5CONH2)",
+   "Benzyl diazonium chloride (C6H5CH2N2⁺Cl⁻)",
+   "Benzyl chloride (C6H5CH2Cl)"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Reduction gives benzylamine; with HNO2 the aliphatic diazonium salt decomposes to benzyl alcohol.",
+  "topic": "Amines",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-101",
+  "year": 2022,
+  "number": 101,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which of the following is not observed during apoplastic pathway ?",
+  "options": [
+   "Apoplast is continuous and does not provide any barrier to water movement.",
+   "Movement of water occurs through intercellular spaces and wall of the cells.",
+   "The movement does not involve crossing of cell membrane",
+   "The movement is aided by cytoplasmic streaming"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Cytoplasmic streaming aids the symplastic pathway, not the apoplast.",
+  "topic": "Transport in Plants",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-102",
+  "year": 2022,
+  "number": 102,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "The device which can remove particulate matter present in the exhaust from a thermal power plant is :",
+  "options": [
+   "Catalytic Convertor",
+   "STP",
+   "Incinerator",
+   "Electrostatic Precipitator"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Electrostatic precipitator removes over 99% particulate matter.",
+  "topic": "Environmental Issues",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-103",
+  "year": 2022,
+  "number": 103,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which one of the following never occurs during mitotic cell division ?",
+  "options": [
+   "Coiling and condensation of the chromatids",
+   "Spindle fibres attach to kinetochores of chromosomes",
+   "Movement of centrioles towards opposite poles",
+   "Pairing of homologous chromosomes"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Pairing (synapsis) of homologues occurs only in meiosis.",
+  "topic": "Cell Cycle",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-104",
+  "year": 2022,
+  "number": 104,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Hydrocolloid carrageen is obtained from :",
+  "options": [
+   "Phaeophyceae only",
+   "Chlorophyceae and Phaeophyceae",
+   "Phaeophyceae and Rhodophyceae",
+   "Rhodophyceae only"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Carrageen comes from red algae (Rhodophyceae); algin from brown algae.",
+  "topic": "Plant Kingdom",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-105",
+  "year": 2022,
+  "number": 105,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Read the following statements about the vascular bundles :\n(a) In roots, xylem and phloem in a vascular bundle are arranged in an alternate manner along the different radii.\n(b) Conjoint closed vascular bundles do not possess cambium\n(c) In open vascular bundles, cambium is present in between xylem and phloem\n(d) The vascular bundles of dicotyledonous stem possess endarch protoxylem\n(e) In monocotyledonous root, usually there are more than six xylem bundles present\nChoose the correct answer :",
+  "options": [
+   "(a), (c), (d) and (e) Only",
+   "(a), (b) and (d) Only",
+   "(b), (c), (d) and (e) Only",
+   "(a), (b), (c) and (d) Only"
+  ],
+  "correctAnswer": 2,
+  "explanation": "As per the NTA final answer key the correct option is (3).",
+  "topic": "Anatomy of Flowering Plants",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-106",
+  "year": 2022,
+  "number": 106,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "DNA polymorphism forms the basis of :",
+  "options": [
+   "Translation",
+   "Genetic mapping",
+   "DNA finger printing",
+   "Both genetic mapping and DNA finger printing"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Polymorphism is the basis of genetic mapping and DNA fingerprinting.",
+  "topic": "Molecular Basis of Inheritance",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-107",
+  "year": 2022,
+  "number": 107,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Assertion (A) : Polymerase chain reaction is used in DNA amplification.\nReason (R) : The ampicillin resistant gene is used as a selectable marker to check transformation.\nChoose the correct answer :",
+  "options": [
+   "(A) is not correct but (R) is correct",
+   "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+   "(A) is correct but (R) is not correct"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Both are true but unrelated.",
+  "topic": "Biotechnology Principles",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-108",
+  "year": 2022,
+  "number": 108,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "The appearance of recombination nodules on homologous chromosomes during meiosis characterizes :",
+  "options": [
+   "Terminalization",
+   "Synaptonemal complex",
+   "Bivalent",
+   "Sites at which crossing over occurs"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Recombination nodules are sites of crossing over in pachytene.",
+  "topic": "Cell Cycle",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-109",
+  "year": 2022,
+  "number": 109,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "The flowers are Zygomorphic in : (a) Mustard (b) Gulmohar (c) Cassia (d) Datura (e) Chilly",
+  "options": [
+   "(c), (d), (e) Only",
+   "(a), (b), (c) Only",
+   "(b), (c) Only",
+   "(d), (e) Only"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Gulmohar and Cassia have zygomorphic flowers; mustard, datura, chilli are actinomorphic.",
+  "topic": "Morphology of Flowering Plants",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-110",
+  "year": 2022,
+  "number": 110,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Production of Cucumber has increased manifold in recent years. Application of which of the following phytohormones has resulted in this increased yield as the hormone is known to produce female flowers in the plants :",
+  "options": [
+   "Cytokinin",
+   "ABA",
+   "Gibberellin",
+   "Ethylene"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Ethylene promotes female flowers in cucumber.",
+  "topic": "Plant Growth",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-111",
+  "year": 2022,
+  "number": 111,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which one of the following statement is not true regarding gel electrophoresis technique ?",
+  "options": [
+   "Bright orange coloured bands of DNA can be observed in the gel when exposed to UV light.",
+   "The process of extraction of separated DNA strands from gel is called elution.",
+   "The separated DNA fragments are stained by using ethidium bromide.",
+   "The presence of chromogenic substrate gives blue coloured DNA bands on the gel."
+  ],
+  "correctAnswer": 3,
+  "explanation": "Chromogenic substrate (blue colour) is used in insertional inactivation of lacZ, not gel electrophoresis.",
+  "topic": "Biotechnology Principles",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-112",
+  "year": 2022,
+  "number": 112,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "In old trees the greater part of secondary xylem is dark brown and resistant to insect attack due to :\n(a) secretion of secondary metabolites and their deposition in the lumen of vessels.\n(b) deposition of organic compounds like tannins and resins in the central layers of stem.\n(c) deposition of suberin and aromatic substances in the outer layer of stem.\n(d) deposition of tannins, gum, resin and aromatic substances in the peripheral layers of stem.\n(e) presence of parenchyma cells, functionally active xylem elements and essential oils.\nChoose the correct answer :",
+  "options": [
+   "(b) and (d) Only",
+   "(a) and (b) Only",
+   "(c) and (d) Only",
+   "(d) and (e) Only"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Heartwood forms by deposition of organic compounds (tannins, resins) in the central layers, filling vessel lumens.",
+  "topic": "Anatomy of Flowering Plants",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-113",
+  "year": 2022,
+  "number": 113,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which of the following is incorrectly matched ?",
+  "options": [
+   "Volvox – Starch",
+   "Ectocarpus – Fucoxanthin",
+   "Ulothrix – Mannitol",
+   "Porphyra – Floridian Starch"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Ulothrix is a green alga storing starch; mannitol is in brown algae.",
+  "topic": "Plant Kingdom",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-114",
+  "year": 2022,
+  "number": 114,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which one of the following plants does not show plasticity ?",
+  "options": [
+   "Maize",
+   "Cotton",
+   "Coriander",
+   "Buttercup"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Heterophylly (plasticity) is seen in cotton, coriander, larkspur and buttercup, not maize.",
+  "topic": "Plant Growth",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-115",
+  "year": 2022,
+  "number": 115,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Read the following statements and choose the set of correct statements :\n(a) Euchromatin is loosely packed chromatin\n(b) Heterochromatin is transcriptionally active\n(c) Histone octomer is wrapped by negatively charged DNA in nucleosome\n(d) Histones are rich in lysine and arginine\n(e) A typical nucleosome contains 400 bp of DNA helix",
+  "options": [
+   "(a), (c), (e) Only",
+   "(b), (d), (e) Only",
+   "(a), (c), (d) Only",
+   "(b), (e) Only"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Heterochromatin is inactive and a nucleosome has ~200 bp.",
+  "topic": "Molecular Basis of Inheritance",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-116",
+  "year": 2022,
+  "number": 116,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which one of the following produces nitrogen fixing nodules on the roots of Alnus ?",
+  "options": [
+   "Beijernickia",
+   "Rhizobium",
+   "Frankia",
+   "Rhodospirillum"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Frankia forms nodules on non-leguminous Alnus.",
+  "topic": "Mineral Nutrition",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-117",
+  "year": 2022,
+  "number": 117,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Identify the incorrect statement related to Pollination :",
+  "options": [
+   "Moths and butterflies are the most dominant pollinating agents among insects",
+   "Pollination by water is quite rare in flowering plants",
+   "Pollination by wind is more common amongst abiotic pollination",
+   "Flowers produce foul odours to attract flies and beetles to get pollinated"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Bees are the dominant insect pollinators.",
+  "topic": "Sexual Reproduction in Flowering Plants",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-118",
+  "year": 2022,
+  "number": 118,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which of the following is not a method of ex situ conservation ?",
+  "options": [
+   "Cryopreservation",
+   "In vitro fertilization",
+   "National Parks",
+   "Micropropagation"
+  ],
+  "correctAnswer": 2,
+  "explanation": "National parks are in situ conservation.",
+  "topic": "Biodiversity and Conservation",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-119",
+  "year": 2022,
+  "number": 119,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which one of the following is not true regarding the release of energy during ATP synthesis through chemiosmosis ? It involves :",
+  "options": [
+   "Reduction of NADP to NADPH2 on the stroma side of the membrane",
+   "Breakdown of proton gradient",
+   "Breakdown of electron gradient",
+   "Movement of protons across the membrane to the stroma"
+  ],
+  "correctAnswer": 2,
+  "explanation": "ATP synthesis is driven by the proton gradient; there is no electron gradient.",
+  "topic": "Photosynthesis in Higher Plants",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-120",
+  "year": 2022,
+  "number": 120,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which one of the following statements cannot be connected to Predation ?",
+  "options": [
+   "It is necessitated by nature to maintain the ecological balance",
+   "It helps in maintaining species diversity in a community",
+   "It might lead to extinction of a species",
+   "Both the interacting species are negatively impacted"
+  ],
+  "correctAnswer": 3,
+  "explanation": "In predation the predator benefits (+) and prey is harmed (−).",
+  "topic": "Organisms and Populations",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-121",
+  "year": 2022,
+  "number": 121,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Statement I : Cleistogamous flowers are invariably autogamous\nStatement II : Cleistogamy is disadvantageous as there is no chance for cross pollination\nChoose the correct answer :",
+  "options": [
+   "Statement I is incorrect but Statement II is correct",
+   "Both Statement I and Statement II are correct",
+   "Both Statement I and Statement II are incorrect",
+   "Statement I is correct but Statement II is incorrect"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Cleistogamous flowers never open, so they always self-pollinate; no cross-pollination is possible.",
+  "topic": "Sexual Reproduction in Flowering Plants",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-122",
+  "year": 2022,
+  "number": 122,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Statement I : The primary CO2 acceptor in C4 plants is phosphoenolpyruvate and is found in the mesophyll cells.\nStatement II : Mesophyll cells of C4 plants lack RuBisCo enzyme.\nChoose the correct answer :",
+  "options": [
+   "Statement I is incorrect but Statement II is correct",
+   "Both Statement I and Statement II are correct",
+   "Both Statement I and Statement II are incorrect",
+   "Statement I is correct but Statement II is incorrect"
+  ],
+  "correctAnswer": 1,
+  "explanation": "PEP in mesophyll is the primary acceptor; RuBisCO is only in bundle sheath.",
+  "topic": "Photosynthesis in Higher Plants",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-123",
+  "year": 2022,
+  "number": 123,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Identify the correct set of statements :\n(a) The leaflets are modified into pointed hard thorns in Citrus and Bougainvillea\n(b) Axillary buds form slender and spirally coiled tendrils in cucumber and pumpkin\n(c) Stem is flattened and fleshy in Opuntia and modified to perform the function of leaves\n(d) Rhizophora shows vertically upward growing roots that help to get oxygen for respiration\n(e) Subaerially growing stems in grasses and strawberry help in vegetative propagation\nChoose the correct answer :",
+  "options": [
+   "(a), (b), (d) and (e) Only",
+   "(b) and (c) Only",
+   "(a) and (d) Only",
+   "(b), (c), (d) and (e) Only"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Thorns of Citrus and Bougainvillea are modified axillary buds (stem), not leaflets.",
+  "topic": "Morphology of Flowering Plants",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-124",
+  "year": 2022,
+  "number": 124,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "The gaseous plant growth regulator is used in plants to :",
+  "options": [
+   "kill dicotyledonous weeds in the fields",
+   "speed up the malting process",
+   "promote root growth and roothair formation to increase the absorption surface",
+   "help overcome apical dominance"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Ethylene promotes root growth and root hair formation.",
+  "topic": "Plant Growth",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-125",
+  "year": 2022,
+  "number": 125,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which one of the following plants shows vexillary aestivation and diadelphous stamens ?",
+  "options": [
+   "Solanum nigrum",
+   "Colchicum autumnale",
+   "Pisum sativum",
+   "Allium cepa"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Pea (Fabaceae) has vexillary aestivation and diadelphous stamens.",
+  "topic": "Morphology of Flowering Plants",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-126",
+  "year": 2022,
+  "number": 126,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "XO type of sex determination can be found in :",
+  "options": [
+   "Monkeys",
+   "Drosophila",
+   "Birds",
+   "Grasshoppers"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Grasshoppers show XX–XO sex determination.",
+  "topic": "Principles of Inheritance",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-127",
+  "year": 2022,
+  "number": 127,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "What amount of energy is released from glucose during lactic acid fermentation ?",
+  "options": [
+   "Less than 7%",
+   "Approximately 15%",
+   "More than 18%",
+   "About 10%"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Fermentation releases less than 7% of the energy in glucose.",
+  "topic": "Respiration in Plants",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-128",
+  "year": 2022,
+  "number": 128,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Statement I : Decomposition is a process in which the detritus is degraded into simpler substances by microbes.\nStatement II : Decomposition is faster if the detritus is rich in lignin and chitin\nChoose the correct answer :",
+  "options": [
+   "Statement I is incorrect but Statement II is correct",
+   "Both Statement I and Statement II are correct",
+   "Both Statement I and Statement II are incorrect",
+   "Statement I is correct but Statement II is incorrect"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Lignin and chitin slow down decomposition.",
+  "topic": "Ecosystem",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-129",
+  "year": 2022,
+  "number": 129,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "What is the net gain of ATP when each molecule of glucose is converted to two molecules of pyruvic acid ?",
+  "options": [
+   "Eight",
+   "Four",
+   "Six",
+   "Two"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Glycolysis: 4 ATP formed − 2 used = net 2 ATP.",
+  "topic": "Respiration in Plants",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-130",
+  "year": 2022,
+  "number": 130,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Match List-I with List-II :\nList-I: (a) Manganese (b) Magnesium (c) Boron (d) Iron\nList-II: (i) Activates the enzyme catalase (ii) Required for pollen germination (iii) Activates enzymes of respiration (iv) Functions in splitting of water during photosynthesis",
+  "options": [
+   "(a)-(iii), (b)-(i), (c)-(ii), (d)-(iv)",
+   "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+   "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+   "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Mn–water splitting, Mg–respiratory enzymes, B–pollen germination, Fe–catalase.",
+  "topic": "Mineral Nutrition",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-131",
+  "year": 2022,
+  "number": 131,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Habitat loss and fragmentation, over exploitation, alien species invasion and co-extinction are causes for :",
+  "options": [
+   "Natality",
+   "Population explosion",
+   "Competition",
+   "Biodiversity loss"
+  ],
+  "correctAnswer": 3,
+  "explanation": "These are the 'Evil Quartet' causes of biodiversity loss.",
+  "topic": "Biodiversity and Conservation",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-132",
+  "year": 2022,
+  "number": 132,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "The process of translation of mRNA to proteins begins as soon as :",
+  "options": [
+   "The tRNA is activated and the larger subunit of ribosome encounters mRNA",
+   "The small subunit of ribosome encounters mRNA",
+   "The larger subunit of ribosome encounters mRNA",
+   "Both the subunits join together to bind with mRNA"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Translation begins when the small ribosomal subunit binds mRNA.",
+  "topic": "Molecular Basis of Inheritance",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-133",
+  "year": 2022,
+  "number": 133,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "\"Girdling Experiment\" was performed by Plant Physiologists to identify the plant tissue through which :",
+  "options": [
+   "osmosis is observed",
+   "water is transported",
+   "food is transported",
+   "for both water and food transportation"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Girdling showed that phloem transports food.",
+  "topic": "Transport in Plants",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-134",
+  "year": 2022,
+  "number": 134,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Exoskeleton of arthropods is composed of :",
+  "options": [
+   "Glucosamine",
+   "Cutin",
+   "Cellulose",
+   "Chitin"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Arthropod exoskeleton is chitinous.",
+  "topic": "Animal Kingdom",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-135",
+  "year": 2022,
+  "number": 135,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Statement I : Mendel studied seven pairs of contrasting traits in pea plants and proposed the Laws of Inheritance\nStatement II : Seven characters examined by Mendel in his experiment on pea plants were seed shape and colour, flower colour, pod shape and colour, flower position and stem height\nChoose the correct answer :",
+  "options": [
+   "Statement I is incorrect but Statement II is correct",
+   "Both Statement I and Statement II are correct",
+   "Both Statement I and Statement II are incorrect",
+   "Statement I is correct but Statement II is incorrect"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Both statements are correct.",
+  "topic": "Principles of Inheritance",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-136",
+  "year": 2022,
+  "number": 136,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which part of the fruit (apple, transverse section with parts A, B, C, D labelled), makes it a false fruit ?",
+  "options": [
+   "D → Seed",
+   "A → Mesocarp",
+   "B → Endocarp",
+   "C → Thalamus"
+  ],
+  "correctAnswer": 3,
+  "explanation": "In apple the fleshy thalamus contributes to the fruit, making it a false fruit.",
+  "topic": "Morphology of Flowering Plants",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-137",
+  "year": 2022,
+  "number": 137,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Addition of more solutes in a given solution will :",
+  "options": [
+   "not affect the water potential at all",
+   "raise its water potential",
+   "lower its water potential",
+   "make its water potential zero"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Solute potential is negative, so adding solutes lowers water potential.",
+  "topic": "Transport in Plants",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-138",
+  "year": 2022,
+  "number": 138,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Identify the correct set of statements about springwood :\n(a) It is also called as the earlywood\n(b) In spring season cambium produces xylem elements with narrow vessels\n(c) It is lighter in colour\n(d) The springwood along with autumnwood shows alternate concentric rings forming annual rings\n(e) It has lower density",
+  "options": [
+   "(c), (d) and (e) Only",
+   "(a), (b), (d) and (e) Only",
+   "(a), (c), (d) and (e) Only",
+   "(a), (b) and (d) Only"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Springwood has wider vessels; the other features are correct.",
+  "topic": "Anatomy of Flowering Plants",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-139",
+  "year": 2022,
+  "number": 139,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which one of the following will accelerate phosphorus cycle ?",
+  "options": [
+   "Rain fall and storms",
+   "Burning of fossil fuels",
+   "Volcanic activity",
+   "Weathering of rocks"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Rocks are the reservoir of phosphorus; weathering releases phosphates.",
+  "topic": "Ecosystem",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-140",
+  "year": 2022,
+  "number": 140,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "The entire fleet of buses in Delhi were converted to CNG from diesel. In reference to this, which one of the following statements is false ?",
+  "options": [
+   "It can not be adulterated like diesel",
+   "CNG burns more efficiently than diesel",
+   "The same diesel engine is used in CNG buses making the cost of conversion low",
+   "It is cheaper than diesel"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Diesel engines cannot run on CNG; engines must be replaced.",
+  "topic": "Environmental Issues",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-141",
+  "year": 2022,
+  "number": 141,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "What is the role of large bundle sheath cells found around the vascular bundles in C4 plants ?",
+  "options": [
+   "To protect the vascular tissue from high light intensity",
+   "To provide the site for photorespiratory pathway",
+   "To increase the number of chloroplast for the operation of Calvin cycle",
+   "To enable the plant to tolerate high temperature"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Bundle sheath cells have many chloroplasts where the Calvin cycle occurs.",
+  "topic": "Photosynthesis in Higher Plants",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-142",
+  "year": 2022,
+  "number": 142,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which of the following occurs due to the presence of autosome linked dominant trait ?",
+  "options": [
+   "Thalessemia",
+   "Sickle cell anaemia",
+   "Myotonic dystrophy",
+   "Haemophilia"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Myotonic dystrophy is autosomal dominant.",
+  "topic": "Principles of Inheritance",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-143",
+  "year": 2022,
+  "number": 143,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Read the following statements on lipids and find out correct set of statements :\n(a) Lecithin found in the plasma membrane is a glycolipid\n(b) Saturated fatty acids possess one or more c=c bonds\n(c) Gingely oil has lower melting point, hence remains as oil in winter\n(d) Lipids are generally insoluble in water but soluble in some organic solvents\n(e) When fatty acid is esterified with glycerol, monoglycerides are formed",
+  "options": [
+   "(a), (b) and (d) only",
+   "(a), (b) and (c) only",
+   "(a), (d) and (e) only",
+   "(c), (d) and (e) only"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Lecithin is a phospholipid and saturated fatty acids have no C=C.",
+  "topic": "Biomolecules",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-144",
+  "year": 2022,
+  "number": 144,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "If a geneticist uses the blind approach for sequencing the whole genome of an organism, followed by assignment of function to different segments, the methodology adopted by him is called as :",
+  "options": [
+   "Bioinformatics",
+   "Sequence annotation",
+   "Gene mapping",
+   "Expressed sequence tags"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Sequencing everything then assigning function is sequence annotation.",
+  "topic": "Molecular Basis of Inheritance",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-145",
+  "year": 2022,
+  "number": 145,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "In the following palindromic base sequences of DNA, which one can be cut easily by particular restriction enzyme ?",
+  "options": [
+   "5'GTATTC3'; 3'CATAAG5'",
+   "5'GATACT3'; 3'CTATGA5'",
+   "5'GAATTC3'; 3'CTTAAG5'",
+   "5'CTCAGT3'; 3'GAGTCA5'"
+  ],
+  "correctAnswer": 2,
+  "explanation": "GAATTC is the true palindrome (EcoRI site).",
+  "topic": "Biotechnology Principles",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-146",
+  "year": 2022,
+  "number": 146,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Match the plant with the kind of life cycle it exhibits :\nList-I: (a) Spirogyra (b) Fern (c) Funaria (d) Cycas\nList-II: (i) Dominant diploid sporophyte vascular plant, with highly reduced male or female gametophyte (ii) Dominant haploid free-living gametophyte (iii) Dominant diploid sporophyte alternating with reduced gametophyte called prothallus (iv) Dominant haploid leafy gametophyte alternating with partially dependent multicellular sporophyte",
+  "options": [
+   "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+   "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",
+   "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)",
+   "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Spirogyra haplontic, fern with prothallus, Funaria leafy gametophyte, Cycas reduced gametophyte.",
+  "topic": "Plant Kingdom",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-147",
+  "year": 2022,
+  "number": 147,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "While explaining interspecific interaction of population, (+) sign is assigned for beneficial interaction, (−) sign is assigned for detrimental interaction and (0) for neutral interaction. Which of the following interactions can be assigned (+) for one species and (−) for another species involved in the interaction ?",
+  "options": [
+   "Competition",
+   "Predation",
+   "Amensalism",
+   "Commensalism"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Predation is +/−.",
+  "topic": "Organisms and Populations",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-148",
+  "year": 2022,
+  "number": 148,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Transposons can be used during which one of the following ?",
+  "options": [
+   "Gene sequencing",
+   "Polymerase Chain Reaction",
+   "Gene silencing",
+   "Autoradiography"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Mobile genetic elements (transposons) are used for gene silencing via RNAi in tobacco.",
+  "topic": "Biotechnology Applications",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-149",
+  "year": 2022,
+  "number": 149,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Match List-I with List-II :\nList-I: (a) Metacentric chromosome (b) Acrocentric chromosome (c) Sub-metacentric (d) Telocentric chromosome\nList-II: (i) Centromere situated close to the end forming one extremely short and one very long arms (ii) Centromere at the terminal end (iii) Centromere in the middle forming two equal arms of chromosomes (iv) Centromere slightly away from the middle forming one shorter arm and one longer arm",
+  "options": [
+   "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+   "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+   "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+   "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Metacentric middle, acrocentric near end, sub-metacentric slightly off middle, telocentric terminal.",
+  "topic": "Cell Cycle",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-150",
+  "year": 2022,
+  "number": 150,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Assertion (A) : Mendel's law of Independent assortment does not hold good for the genes that are located closely on the same chromosome.\nReason (R) : Closely located genes assort independently.\nChoose the correct answer :",
+  "options": [
+   "(A) is not correct but (R) is correct",
+   "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+   "(A) is correct but (R) is not correct"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Closely linked genes are inherited together, not independently.",
+  "topic": "Principles of Inheritance",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-151",
+  "year": 2022,
+  "number": 151,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which of the following statements with respect to Endoplasmic Reticulum is incorrect ?",
+  "options": [
+   "SER are the sites for lipid synthesis",
+   "RER has ribosomes attached to ER",
+   "SER is devoid of ribosomes",
+   "In prokaryotes only RER are present"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Prokaryotes lack endoplasmic reticulum.",
+  "topic": "Cell: The Unit of Life",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-152",
+  "year": 2022,
+  "number": 152,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Regarding Meiosis, which of the statements is incorrect ?",
+  "options": [
+   "Four haploid cells are formed at the end of Meiosis-II",
+   "There are two stages in Meiosis, Meiosis-I and II",
+   "DNA replication occurs in S phase of Meiosis-II",
+   "Pairing of homologous chromosomes and recombination occurs in Meiosis-I"
+  ],
+  "correctAnswer": 2,
+  "explanation": "There is no S phase before meiosis II.",
+  "topic": "Cell Cycle",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-153",
+  "year": 2022,
+  "number": 153,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Statement I : The coagulum is formed of network of threads called thrombins.\nStatement II : Spleen is the graveyard of erythrocytes.\nChoose the most appropriate answer :",
+  "options": [
+   "Statement I is incorrect but Statement II is correct",
+   "Both Statement I and Statement II are correct",
+   "Both Statement I and Statement II are incorrect",
+   "Statement I is correct but Statement II is incorrect"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The coagulum is a network of fibrin threads.",
+  "topic": "Body Fluids and Circulation",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-154",
+  "year": 2022,
+  "number": 154,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Statement I : Restriction endonucleases recognise specific sequence to cut DNA known as palindromic nucleotide sequence.\nStatement II : Restriction endonucleases cut the DNA strand a little away from the centre of the palindromic site.\nChoose the most appropriate answer :",
+  "options": [
+   "Statement I is incorrect but Statement II is correct",
+   "Both Statement I and Statement II are correct",
+   "Both Statement I and Statement II are incorrect",
+   "Statement I is correct but Statement II is incorrect"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Both are correct; cutting away from the centre gives sticky ends.",
+  "topic": "Biotechnology Principles",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-155",
+  "year": 2022,
+  "number": 155,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Identify the asexual reproductive structure associated with Penicillium :",
+  "options": [
+   "Buds",
+   "Zoospores",
+   "Conidia",
+   "Gemmules"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Penicillium reproduces asexually by conidia.",
+  "topic": "Biological Classification",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-156",
+  "year": 2022,
+  "number": 156,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Nitrogenous waste is excreted in the form of pellet or paste by :",
+  "options": [
+   "Pavo",
+   "Ornithorhynchus",
+   "Salamandra",
+   "Hippocampus"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Birds (Pavo) are uricotelic and excrete uric acid as pellet/paste.",
+  "topic": "Excretory Products",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-157",
+  "year": 2022,
+  "number": 157,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which of the following is present between the adjacent bones of the vertebral column ?",
+  "options": [
+   "Smooth muscle",
+   "Intercalated discs",
+   "Cartilage",
+   "Areolar tissue"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Intervertebral discs are made of cartilage.",
+  "topic": "Locomotion and Movement",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-158",
+  "year": 2022,
+  "number": 158,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Assertion (A) : All vertebrates are chordates but all chordates are not vertebrates.\nReason (R) : Notochord is replaced by vertebral column in the adult vertebrates.\nChoose the most appropriate answer :",
+  "options": [
+   "(A) is not correct but (R) is correct",
+   "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+   "(A) is correct but (R) is not correct"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Vertebrates have notochord replaced by vertebral column, which distinguishes them within chordates.",
+  "topic": "Animal Kingdom",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-159",
+  "year": 2022,
+  "number": 159,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Lippe's loop is a type of contraceptive used as :",
+  "options": [
+   "Copper releasing IUD",
+   "Cervical barrier",
+   "Vault barrier",
+   "Non-Medicated IUD"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Lippes loop is a non-medicated IUD.",
+  "topic": "Reproductive Health",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-160",
+  "year": 2022,
+  "number": 160,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "At which stage of life the oogenesis process is initiated ?",
+  "options": [
+   "Adult",
+   "Puberty",
+   "Embryonic development stage",
+   "Birth"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Oogenesis starts during embryonic development (oogonia form in foetal ovary).",
+  "topic": "Human Reproduction",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-161",
+  "year": 2022,
+  "number": 161,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which of the following is not a connective tissue ?",
+  "options": [
+   "Neuroglia",
+   "Blood",
+   "Adipose tissue",
+   "Cartilage"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Neuroglia is part of neural tissue.",
+  "topic": "Structural Organisation in Animals",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-162",
+  "year": 2022,
+  "number": 162,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Assertion (A) : Osteoporosis is characterised by decreased bone mass and increased chances of fractures.\nReason (R) : Common cause of osteoporosis is increased levels of estrogen.\nChoose the most appropriate answer :",
+  "options": [
+   "(A) is not correct but (R) is correct",
+   "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+   "(A) is correct but (R) is not correct"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Osteoporosis is commonly due to decreased estrogen.",
+  "topic": "Locomotion and Movement",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-163",
+  "year": 2022,
+  "number": 163,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which of the following statements are true for spermatogenesis but do not hold true for Oogenesis ?\n(a) It results in the formation of haploid gametes\n(b) Differentiation of gamete occurs after the completion of meiosis\n(c) Meiosis occurs continuously in a mitotically dividing stem cell population\n(d) It is controlled by the Luteinising hormone (LH) and Follicle Stimulating Hormone (FSH) secreted by the anterior pituitary\n(e) It is initiated at puberty",
+  "options": [
+   "(b), (c) and (e) only",
+   "(c) and (e) only",
+   "(b) and (c) only",
+   "(b), (d) and (e) only"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Spermiogenesis after meiosis, continuous meiosis and initiation at puberty are unique to spermatogenesis.",
+  "topic": "Human Reproduction",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-164",
+  "year": 2022,
+  "number": 164,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "A dehydration reaction links two glucose molecules to produce maltose. If the formula for glucose is C6H12O6 then what is the formula for maltose ?",
+  "options": [
+   "C12H24O11",
+   "C12H20O10",
+   "C12H24O12",
+   "C12H22O11"
+  ],
+  "correctAnswer": 3,
+  "explanation": "2 C6H12O6 − H2O = C12H22O11.",
+  "topic": "Biomolecules",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-165",
+  "year": 2022,
+  "number": 165,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Breeding crops with higher levels of vitamins and minerals or higher proteins and healthier fats is called :",
+  "options": [
+   "Bio-accumulation",
+   "Bio-magnification",
+   "Bio-remediation",
+   "Bio-fortification"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Biofortification breeds crops for higher nutritional quality.",
+  "topic": "Strategies for Enhancement in Food Production",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-166",
+  "year": 2022,
+  "number": 166,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Identify the microorganism which is responsible for the production of an immunosuppressive molecule cyclosporin A :",
+  "options": [
+   "Streptococcus cerevisiae",
+   "Trichoderma polysporum",
+   "Clostridium butylicum",
+   "Aspergillus niger"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Cyclosporin A is produced by the fungus Trichoderma polysporum.",
+  "topic": "Microbes in Human Welfare",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-167",
+  "year": 2022,
+  "number": 167,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Tegmina in cockroach, arises from :",
+  "options": [
+   "Prothorax and Mesothorax",
+   "Prothorax",
+   "Mesothorax",
+   "Metathorax"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Forewings (tegmina) arise from the mesothorax.",
+  "topic": "Structural Organisation in Animals",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-168",
+  "year": 2022,
+  "number": 168,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Detritivores breakdown detritus into smaller particles. This process is called :",
+  "options": [
+   "Decomposition",
+   "Catabolism",
+   "Fragmentation",
+   "Humification"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Breaking detritus into small particles by detritivores is fragmentation.",
+  "topic": "Ecosystem",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-169",
+  "year": 2022,
+  "number": 169,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "If '8' Drosophila in a laboratory population of '80' died during a week, the death rate in the population is _____ individuals per Drosophila per week.",
+  "options": [
+   "zero",
+   "0.1",
+   "10",
+   "1.0"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Death rate = 8/80 = 0.1 per individual per week.",
+  "topic": "Organisms and Populations",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-170",
+  "year": 2022,
+  "number": 170,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "In which of the following animals, digestive tract has additional chambers like crop and gizzard ?",
+  "options": [
+   "Pavo, Psittacula, Corvus",
+   "Corvus, Columba, Chameleon",
+   "Bufo, Balaenoptera, Bangarus",
+   "Catla, Columba, Crocodilus"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Birds (peacock, parrot, crow) have crop and gizzard.",
+  "topic": "Animal Kingdom",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-171",
+  "year": 2022,
+  "number": 171,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Statement I : The release of sperms into the seminiferous tubules is called spermiation.\nStatement II : Spermiogenesis is the process of formation of sperms from spermatogonia.\nChoose the most appropriate answer :",
+  "options": [
+   "Statement I is incorrect but Statement II is correct",
+   "Both Statement I and Statement II are correct",
+   "Both Statement I and Statement II are incorrect",
+   "Statement I is correct but Statement II is incorrect"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Spermiogenesis converts spermatids (not spermatogonia) into sperms.",
+  "topic": "Human Reproduction",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-172",
+  "year": 2022,
+  "number": 172,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which of the following functions is not performed by secretions from salivary glands ?",
+  "options": [
+   "Digestion of disaccharides",
+   "Control bacterial population in mouth",
+   "Digestion of complex carbohydrates",
+   "Lubrication of oral cavity"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Salivary amylase acts on starch; disaccharides are digested in the intestine.",
+  "topic": "Digestion and Absorption",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-173",
+  "year": 2022,
+  "number": 173,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "In-situ conservation refers to :",
+  "options": [
+   "Conserve only extinct species",
+   "Protect and conserve the whole ecosystem",
+   "Conserve only high risk species",
+   "Conserve only endangered species"
+  ],
+  "correctAnswer": 1,
+  "explanation": "In-situ conservation protects the entire ecosystem.",
+  "topic": "Biodiversity and Conservation",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-174",
+  "year": 2022,
+  "number": 174,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "In gene therapy of Adenosine Deaminase (ADA) deficiency, the patient requires periodic infusion of genetically engineered lymphocytes because :",
+  "options": [
+   "Genetically engineered lymphocytes are not immortal cells.",
+   "Retroviral vector is introduced into these lymphocytes.",
+   "Gene isolated from marrow cells producing ADA is introduced into cells at embryonic stages",
+   "Lymphocytes from patient's blood are grown in culture, outside the body."
+  ],
+  "correctAnswer": 0,
+  "explanation": "Lymphocytes are mortal, so engineered cells must be infused periodically.",
+  "topic": "Biotechnology Applications",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-175",
+  "year": 2022,
+  "number": 175,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Statement I : Mycoplasma can pass through less than 1 micron filter size.\nStatement II : Mycoplasma are bacteria with cell wall\nChoose the most appropriate answer :",
+  "options": [
+   "Statement I is incorrect but Statement II is correct",
+   "Both Statement I and Statement II are correct",
+   "Both Statement I and Statement II are incorrect",
+   "Statement I is correct but Statement II is incorrect"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Mycoplasma lack a cell wall.",
+  "topic": "Biological Classification",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-176",
+  "year": 2022,
+  "number": 176,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which of the following is not the function of conducting part of respiratory system ?",
+  "options": [
+   "Provides surface for diffusion of O2 and CO2",
+   "It clears inhaled air from foreign particles",
+   "Inhaled air is humidified",
+   "Temperature of inhaled air is brought to body temperature"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Gas diffusion occurs in the exchange part (alveoli).",
+  "topic": "Breathing and Exchange of Gases",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-177",
+  "year": 2022,
+  "number": 177,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "In the taxonomic categories which hierarchial arrangement in ascending order is correct in case of animals ?",
+  "options": [
+   "Kingdom, Order, Phylum, Class, Family, Genus, Species",
+   "Kingdom, Phylum, Class, Order, Family, Genus, Species",
+   "Kingdom, Class, Phylum, Family, Order, Genus, Species",
+   "Kingdom, Order, Class, Phylum, Family, Genus, Species"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The correct sequence is Kingdom–Phylum–Class–Order–Family–Genus–Species.",
+  "topic": "The Living World",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-178",
+  "year": 2022,
+  "number": 178,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Statement I : Fatty acids and glycerols cannot be absorbed into the blood.\nStatement II : Specialized lymphatic capillaries called lacteals carry chylomicrons into lymphatic vessels and ultimately into the blood.\nChoose the most appropriate answer :",
+  "options": [
+   "Statement I is incorrect but Statement II is correct",
+   "Both Statement I and Statement II are correct",
+   "Both Statement I and Statement II are incorrect",
+   "Statement I is correct but Statement II is incorrect"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Fatty acids and glycerol are absorbed into intestinal cells, re-formed into chylomicrons and carried by lacteals into lymph, then blood. Both statements are correct.",
+  "topic": "Digestion and Absorption",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-179",
+  "year": 2022,
+  "number": 179,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Statement I : Autoimmune disorder is a condition where body defense mechanism recognizes its own cells as foreign bodies.\nStatement II : Rheumatoid arthritis is a condition where body does not attack self cells.\nChoose the most appropriate answer :",
+  "options": [
+   "Statement I is incorrect but Statement II is correct",
+   "Both Statement I and Statement II are correct",
+   "Both Statement I and Statement II are incorrect",
+   "Statement I is correct but Statement II is incorrect"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Rheumatoid arthritis is autoimmune — the body attacks self cells.",
+  "topic": "Human Health and Disease",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-180",
+  "year": 2022,
+  "number": 180,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "In an E.coli strain i gene gets mutated and its product can not bind the inducer molecule. If growth medium is provided with lactose, what will be the outcome ?",
+  "options": [
+   "RNA polymerase will bind the promoter region",
+   "Only z gene will get transcribed",
+   "z, y, a genes will be transcribed",
+   "z, y, a genes will not be translated"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Repressor stays bound to operator, so z, y, a are not expressed.",
+  "topic": "Molecular Basis of Inheritance",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-181",
+  "year": 2022,
+  "number": 181,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Select the incorrect statement with reference to mitosis :",
+  "options": [
+   "Splitting of centromere occurs at anaphase.",
+   "All the chromosomes lie at the equator at metaphase.",
+   "Spindle fibres attach to centromere of chromosomes.",
+   "Chromosomes decondense at telophase."
+  ],
+  "correctAnswer": 2,
+  "explanation": "Spindle fibres attach to kinetochores.",
+  "topic": "Cell Cycle",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-182",
+  "year": 2022,
+  "number": 182,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which of the following is a correct match for disease and its symptoms ?",
+  "options": [
+   "Muscular dystrophy - An auto immune disorder causing progressive degeneration of skeletal muscle",
+   "Arthritis - Inflammed joints",
+   "Tetany - high Ca²⁺ level causing rapid spasms.",
+   "Myasthenia gravis - Genetic disorder resulting in weakening and paralysis of skeletal muscle"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Arthritis is inflammation of joints; the others are mismatched.",
+  "topic": "Locomotion and Movement",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-183",
+  "year": 2022,
+  "number": 183,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Natural selection where more individuals acquire specific character value other than the mean character value, leads to :",
+  "options": [
+   "Random change",
+   "Stabilising change",
+   "Directional change",
+   "Disruptive change"
+  ],
+  "correctAnswer": 2,
+  "explanation": "NTA key: directional selection shifts the population to a value other than the mean.",
+  "topic": "Evolution",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-184",
+  "year": 2022,
+  "number": 184,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Under normal physiological conditions in human being every 100 ml of oxygenated blood can deliver _____ ml of O2 to the tissues.",
+  "options": [
+   "10 ml",
+   "2 ml",
+   "5 ml",
+   "4 ml"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Every 100 ml oxygenated blood delivers about 5 ml O2.",
+  "topic": "Breathing and Exchange of Gases",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-185",
+  "year": 2022,
+  "number": 185,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "If the length of a DNA molecule is 1.1 metres, what will be the approximate number of base pairs ?",
+  "options": [
+   "6.6×10^6 bp",
+   "3.3×10^9 bp",
+   "6.6×10^9 bp",
+   "3.3×10^6 bp"
+  ],
+  "correctAnswer": 1,
+  "explanation": "1.1/(0.34×10^−9) ≈ 3.3×10^9 bp.",
+  "topic": "Molecular Basis of Inheritance",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-186",
+  "year": 2022,
+  "number": 186,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Select the incorrect statement with respect to acquired immunity.",
+  "options": [
+   "Acquired immunity is non-specific type of defense present at the time of birth.",
+   "Primary response is produced when our body encounters a pathogen for the first time.",
+   "Anamnestic response is elicited on subsequent encounters with the same pathogen.",
+   "Anamnestic response is due to memory of first encounter."
+  ],
+  "correctAnswer": 0,
+  "explanation": "Innate immunity is non-specific and present at birth; acquired immunity is specific.",
+  "topic": "Human Health and Disease",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-187",
+  "year": 2022,
+  "number": 187,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Match List-I with List-II :\nList-I: (a) Bronchioles (b) Goblet cell (c) Tendons (d) Adipose Tissue\nList-II: (i) Dense Regular Connective Tissue (ii) Loose Connective Tissue (iii) Glandular Tissue (iv) Ciliated Epithelium",
+  "options": [
+   "(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)",
+   "(a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)",
+   "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+   "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Bronchioles ciliated epithelium, goblet cell glandular, tendon dense regular, adipose loose connective tissue.",
+  "topic": "Structural Organisation in Animals",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-188",
+  "year": 2022,
+  "number": 188,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "The recombination frequency between the genes a & c is 5%, b & c is 15%, b & d is 9%, a & b is 20%, c & d is 24% and a & d is 29%. What will be the sequence of these genes on a linear chromosome ?",
+  "options": [
+   "a, c, b, d",
+   "a, d, b, c",
+   "d, b, a, c",
+   "a, b, c, d"
+  ],
+  "correctAnswer": 0,
+  "explanation": "a–c 5 + c–b 15 = a–b 20; b–d 9 on the far side: a, c, b, d.",
+  "topic": "Principles of Inheritance",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-189",
+  "year": 2022,
+  "number": 189,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which one of the following statements is correct ?",
+  "options": [
+   "Increased ventricular pressure causes closing of the semilunar valves.",
+   "The atrio-ventricular node (AVN) generates an action potential to stimulate atrial contraction",
+   "The tricuspid and the bicuspid valves open due to the pressure exerted by the simultaneous contraction of the atria",
+   "Blood moves freely from atrium to the ventricle during joint diastole."
+  ],
+  "correctAnswer": 3,
+  "explanation": "During joint diastole AV valves are open and blood flows into ventricles.",
+  "topic": "Body Fluids and Circulation",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-190",
+  "year": 2022,
+  "number": 190,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Statements related to human Insulin are given below. Which statement(s) is/are correct about genetically engineered Insulin ?\n(a) Pro-hormone insulin contain extra stretch of C-peptide\n(b) A-peptide and B-peptide chains of insulin were produced separately in E.coli, extracted and combined by creating disulphide bond between them.\n(c) Insulin used for treating Diabetes was extracted from Cattles and Pigs.\n(d) Pro-hormone Insulin needs to be processed for converting into a mature and functional hormone.\n(e) Some patients develop allergic reactions to the foreign insulin.",
+  "options": [
+   "(c), (d) and (e) only",
+   "(a), (b) and (d) only",
+   "(b) only",
+   "(c) and (d) only"
+  ],
+  "correctAnswer": 2,
+  "explanation": "As per the NTA final answer key the correct option is (3).",
+  "topic": "Biotechnology Applications",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-191",
+  "year": 2022,
+  "number": 191,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "If a colour blind female marries a man whose mother was also colour blind, what are the chances of her progeny having colour blindness ?",
+  "options": [
+   "100%",
+   "25%",
+   "50%",
+   "75%"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The man's mother was colour blind, so he is colour blind (XᶜY). XᶜXᶜ × XᶜY gives 100% colour-blind progeny.",
+  "topic": "Principles of Inheritance",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-192",
+  "year": 2022,
+  "number": 192,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which of the following are not the effects of Parathyroid hormone ?\n(a) Stimulates the process of bone resorption\n(b) Decreases Ca²⁺ level in blood\n(c) Reabsorption of Ca²⁺ by renal tubules\n(d) Decreases the absorption of Ca²⁺ from digested food\n(e) Increases metabolism of carbohydrates",
+  "options": [
+   "(b) and (c) only",
+   "(a) and (c) only",
+   "(b), (d) and (e) only",
+   "(a) and (e) only"
+  ],
+  "correctAnswer": 2,
+  "explanation": "PTH raises blood Ca²⁺ (bone resorption, renal reabsorption, intestinal absorption).",
+  "topic": "Chemical Coordination",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-193",
+  "year": 2022,
+  "number": 193,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Ten E.coli cells with ¹⁵N-dsDNA are incubated in medium containing ¹⁴N nucleotide. After 60 minutes, how many E.coli cells will have DNA totally free from ¹⁵N ?",
+  "options": [
+   "80 cells",
+   "20 cells",
+   "40 cells",
+   "60 cells"
+  ],
+  "correctAnswer": 3,
+  "explanation": "3 generations (20 min each) give 80 cells; 20 are hybrid, 60 are totally ¹⁴N.",
+  "topic": "Molecular Basis of Inheritance",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-194",
+  "year": 2022,
+  "number": 194,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Select the incorrect statement regarding synapses :",
+  "options": [
+   "Impulse transmission across a chemical synapse is always faster than that across an electrical synapse.",
+   "The membranes of presynaptic and postsynaptic neurons are in close proximity in an electrical synapse.",
+   "Electrical current can flow directly from one neuron into the other across the electrical synapse.",
+   "Chemical synapses use neurotransmitters"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Electrical synapses are faster than chemical synapses.",
+  "topic": "Neural Control and Coordination",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-195",
+  "year": 2022,
+  "number": 195,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Statement I : In a scrubber the exhaust from the thermal plant is passed through the electric wires to charge the dust particles.\nStatement II : Particulate matter (PM 2.5) can not be removed by scrubber but can be removed by an electrostatic precipitator.\nChoose the most appropriate answer :",
+  "options": [
+   "Statement I is incorrect but Statement II is correct",
+   "Both Statement I and Statement II are correct",
+   "Both Statement I and Statement II are incorrect",
+   "Statement I is correct but Statement II is incorrect"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Electric wires charging dust is the electrostatic precipitator, not a scrubber.",
+  "topic": "Environmental Issues",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-196",
+  "year": 2022,
+  "number": 196,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which of the following is not a desirable feature of a cloning vector ?",
+  "options": [
+   "Presence of two or more recognition sites",
+   "Presence of origin of replication",
+   "Presence of a marker gene",
+   "Presence of single restriction enzyme site"
+  ],
+  "correctAnswer": 0,
+  "explanation": "A vector should have a single recognition site for an enzyme.",
+  "topic": "Biotechnology Principles",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-197",
+  "year": 2022,
+  "number": 197,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Which of the following statements is not true ?",
+  "options": [
+   "Flippers of penguins and dolphins are a pair of homologous organs",
+   "Analogous structures are a result of convergent evolution",
+   "Sweet potato and potato is an example of analogy",
+   "Homology indicates common ancestry"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Flippers of penguins and dolphins are analogous.",
+  "topic": "Evolution",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-198",
+  "year": 2022,
+  "number": 198,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Match List-I with List-II with respect to methods of Contraception and their respective actions.\nList-I: (a) Diaphragms (b) Contraceptive Pills (c) Intra Uterine Devices (d) Lactational Amenorrhea\nList-II: (i) Inhibit ovulation and Implantation (ii) Increase phagocytosis of sperm within Uterus (iii) Absence of Menstrual cycle and ovulation following parturition (iv) They cover the cervix blocking the entry of sperms",
+  "options": [
+   "(a)-(iii), (b)-(ii), (c)-(i), (d)-(iv)",
+   "(a)-(iv), (b)-(i), (c)-(iii), (d)-(ii)",
+   "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",
+   "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Diaphragm covers cervix, pills inhibit ovulation, IUD increases phagocytosis, LAM is absence of cycle after parturition.",
+  "topic": "Reproductive Health",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-199",
+  "year": 2022,
+  "number": 199,
+  "section": "zoology",
+  "subject": "Biology",
+  "question": "Match List-I (Biological Molecules) with List-II (Biological functions) :\nList-I: (a) Glycogen (b) Globulin (c) Steroids (d) Thrombin\nList-II: (i) Hormone (ii) Biocatalyst (iii) Antibody (iv) Storage product",
+  "options": [
+   "(a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)",
+   "(a)-(iii), (b)-(ii), (c)-(iv), (d)-(i)",
+   "(a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)",
+   "(a)-(ii), (b)-(iv), (c)-(iii), (d)-(i)"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Glycogen storage, globulin antibody, steroids hormones, thrombin enzyme.",
+  "topic": "Biomolecules",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ },
+ {
+  "id": "neet-2022-200",
+  "year": 2022,
+  "number": 200,
+  "section": "botany",
+  "subject": "Biology",
+  "question": "Which of the following is a correct statement ?",
+  "options": [
+   "Mycoplasma have DNA, Ribosome and cell wall",
+   "Cyanobacteria are a group of autotrophic organisms classified under Kingdom Monera.",
+   "Bacteria are exclusively heterotrophic organisms.",
+   "Slime moulds are saprophytic organisms classified under Kingdom Monera."
+  ],
+  "correctAnswer": 1,
+  "explanation": "Cyanobacteria are photosynthetic autotrophs in Monera.",
+  "topic": "Biological Classification",
+  "source": "NEET 2022 (official paper)",
+  "verified": true,
+  "answerKeySource": "NTA final answer key, Set R6"
+ }
+]
