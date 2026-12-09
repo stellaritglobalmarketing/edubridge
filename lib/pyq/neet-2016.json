@@ -37,7 +37,9 @@
   "topic": "Moving Charges and Magnetism",
   "source": "NEET 2016 (official paper)",
   "verified": true,
-  "answerKeySource": "CBSE answer key, NEET-I (1 May 2016) Set A"
+  "answerKeySource": "CBSE answer key, NEET-I (1 May 2016) Set A",
+  "image": "/papers/img/neet-2016/q2.png",
+  "imageFull": true
  },
  {
   "id": "neet-2016-3",
@@ -137,7 +139,9 @@
   "topic": "Gravitation",
   "source": "NEET 2016 (official paper)",
   "verified": true,
-  "answerKeySource": "CBSE answer key, NEET-I (1 May 2016) Set A"
+  "answerKeySource": "CBSE answer key, NEET-I (1 May 2016) Set A",
+  "image": "/papers/img/neet-2016/q7.png",
+  "imageFull": true
  },
  {
   "id": "neet-2016-8",
@@ -197,7 +201,9 @@
   "topic": "Waves",
   "source": "NEET 2016 (official paper)",
   "verified": true,
-  "answerKeySource": "CBSE answer key, NEET-I (1 May 2016) Set A"
+  "answerKeySource": "CBSE answer key, NEET-I (1 May 2016) Set A",
+  "image": "/papers/img/neet-2016/q10.png",
+  "imageFull": true
  },
  {
   "id": "neet-2016-11",
@@ -257,7 +263,9 @@
   "topic": "Semiconductors",
   "source": "NEET 2016 (official paper)",
   "verified": true,
-  "answerKeySource": "CBSE answer key, NEET-I (1 May 2016) Set A"
+  "answerKeySource": "CBSE answer key, NEET-I (1 May 2016) Set A",
+  "image": "/papers/img/neet-2016/q13.png",
+  "imageFull": true
  },
  {
   "id": "neet-2016-14",
@@ -337,7 +345,9 @@
   "topic": "Semiconductors",
   "source": "NEET 2016 (official paper)",
   "verified": true,
-  "answerKeySource": "CBSE answer key, NEET-I (1 May 2016) Set A"
+  "answerKeySource": "CBSE answer key, NEET-I (1 May 2016) Set A",
+  "image": "/papers/img/neet-2016/q17.png",
+  "imageFull": true
  },
  {
   "id": "neet-2016-18",
@@ -517,7 +527,9 @@
   "topic": "Moving Charges and Magnetism",
   "source": "NEET 2016 (official paper)",
   "verified": true,
-  "answerKeySource": "CBSE answer key, NEET-I (1 May 2016) Set A"
+  "answerKeySource": "CBSE answer key, NEET-I (1 May 2016) Set A",
+  "image": "/papers/img/neet-2016/q26.png",
+  "imageFull": true
  },
  {
   "id": "neet-2016-27",
@@ -677,7 +689,9 @@
   "topic": "Semiconductors",
   "source": "NEET 2016 (official paper)",
   "verified": true,
-  "answerKeySource": "CBSE answer key, NEET-I (1 May 2016) Set A"
+  "answerKeySource": "CBSE answer key, NEET-I (1 May 2016) Set A",
+  "image": "/papers/img/neet-2016/q34.png",
+  "imageFull": true
  },
  {
   "id": "neet-2016-35",
@@ -897,7 +911,9 @@
   "topic": "Laws of Motion",
   "source": "NEET 2016 (official paper)",
   "verified": true,
-  "answerKeySource": "CBSE answer key, NEET-I (1 May 2016) Set A"
+  "answerKeySource": "CBSE answer key, NEET-I (1 May 2016) Set A",
+  "image": "/papers/img/neet-2016/q45.png",
+  "imageFull": true
  },
  {
   "id": "neet-2016-46",
@@ -1097,7 +1113,9 @@
   "topic": "Equilibrium",
   "source": "NEET 2016 (official paper)",
   "verified": true,
-  "answerKeySource": "CBSE answer key, NEET-I (1 May 2016) Set A"
+  "answerKeySource": "CBSE answer key, NEET-I (1 May 2016) Set A",
+  "image": "/papers/img/neet-2016/q55.png",
+  "imageFull": true
  },
  {
   "id": "neet-2016-56",
@@ -1157,7 +1175,9 @@
   "topic": "Metallurgy",
   "source": "NEET 2016 (official paper)",
   "verified": true,
-  "answerKeySource": "CBSE answer key, NEET-I (1 May 2016) Set A"
+  "answerKeySource": "CBSE answer key, NEET-I (1 May 2016) Set A",
+  "image": "/papers/img/neet-2016/q58.png",
+  "imageFull": true
  },
  {
   "id": "neet-2016-59",
@@ -1637,7 +1657,9 @@
   "topic": "Alcohols, Phenols and Ethers",
   "source": "NEET 2016 (official paper)",
   "verified": true,
-  "answerKeySource": "CBSE answer key, NEET-I (1 May 2016) Set A"
+  "answerKeySource": "CBSE answer key, NEET-I (1 May 2016) Set A",
+  "image": "/papers/img/neet-2016/q82.png",
+  "imageFull": true
  },
  {
   "id": "neet-2016-83",
@@ -1677,7 +1699,9 @@
   "topic": "Organic Chemistry Basics",
   "source": "NEET 2016 (official paper)",
   "verified": true,
-  "answerKeySource": "CBSE answer key, NEET-I (1 May 2016) Set A"
+  "answerKeySource": "CBSE answer key, NEET-I (1 May 2016) Set A",
+  "image": "/papers/img/neet-2016/q84.png",
+  "imageFull": true
  },
  {
   "id": "neet-2016-85",
@@ -1697,7 +1721,9 @@
   "topic": "Haloalkanes and Haloarenes",
   "source": "NEET 2016 (official paper)",
   "verified": true,
-  "answerKeySource": "CBSE answer key, NEET-I (1 May 2016) Set A"
+  "answerKeySource": "CBSE answer key, NEET-I (1 May 2016) Set A",
+  "image": "/papers/img/neet-2016/q85.png",
+  "imageFull": true
  },
  {
   "id": "neet-2016-86",
@@ -2623,7 +2649,9 @@
   "topic": "Reproductive Health",
   "source": "NEET 2016 (official paper)",
   "verified": true,
-  "answerKeySource": "CBSE answer key, NEET-I (1 May 2016) Set A"
+  "answerKeySource": "CBSE answer key, NEET-I (1 May 2016) Set A",
+  "image": "/papers/img/neet-2016/q131.png",
+  "imageFull": true
  },
  {
   "id": "neet-2016-132",
@@ -2903,7 +2931,9 @@
   "topic": "Animal Kingdom",
   "source": "NEET 2016 (official paper)",
   "verified": true,
-  "answerKeySource": "CBSE answer key, NEET-I (1 May 2016) Set A"
+  "answerKeySource": "CBSE answer key, NEET-I (1 May 2016) Set A",
+  "image": "/papers/img/neet-2016/q145.png",
+  "imageFull": true
  },
  {
   "id": "neet-2016-146",
@@ -3383,7 +3413,9 @@
   "topic": "Microbes in Human Welfare",
   "source": "NEET 2016 (official paper)",
   "verified": true,
-  "answerKeySource": "CBSE answer key, NEET-I (1 May 2016) Set A"
+  "answerKeySource": "CBSE answer key, NEET-I (1 May 2016) Set A",
+  "image": "/papers/img/neet-2016/q169.png",
+  "imageFull": true
  },
  {
   "id": "neet-2016-170",

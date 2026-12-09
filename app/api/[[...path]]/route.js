@@ -351,12 +351,30 @@ async function handleRoute(request, { params }) {
     // student progresses via Save & Next. This is what avoids generating
     // every question (and burning AI credits) upfront.
     if (route === '/test/start' && method === 'POST') {
-      const { examType = 'upsc', userId = null, year = null } = await request.json()
+      const { examType = 'upsc', userId = null, year = null, localTestCount = 0 } = await request.json()
       if (!TEST_EXAMS.includes(examType)) return err('This test is closed until real papers are added.', 403)
       const cfg = getExam(examType)
       const testId = uuid()
+      // Which test number is this for the user? Stored server-side so it survives
+      // logout / new device; falls back to the browser's count without Firestore.
+      let testIndex = Math.max(0, Number(localTestCount) || 0)
+      {
+        const { db, enabled } = await getAdmin()
+        if (enabled && db && userId && !year) {
+          try {
+            const ref = db.collection('users').doc(String(userId))
+            testIndex = await db.runTransaction(async tx => {
+              const snap = await tx.get(ref)
+              const n = Number(snap.exists ? snap.data()?.testCounts?.[examType] : 0) || 0
+              tx.set(ref, { testCounts: { [examType]: n + 1 } }, { merge: true })
+              return Math.max(n, testIndex)
+            })
+          } catch (e) { console.warn('[test/start] testIndex fallback', e?.message) }
+        }
+      }
       // Real questions first: NEET tests are served from the PYQ bank.
-      const pyqSeed = Math.floor(Math.random() * 2 ** 31)
+      const { userSeed } = await import('@/lib/pyqBank')
+      const pyqSeed = userId ? userSeed(userId) : Math.floor(Math.random() * 2 ** 31)
       const payload = {
         id: testId,
         testId,
@@ -377,13 +395,14 @@ async function handleRoute(request, { params }) {
         })),
         startedAt: new Date().toISOString(),
         pyqSeed: examType === 'neet' ? pyqSeed : null,
+        testIndex,
         pyqYear: examType === 'neet' && year ? String(year) : null,
         questionSource: examType === 'neet' ? (year ? `NEET ${year} paper` : 'NEET previous-year questions') : 'generated',
       }
       // JEE / SSC: serve a real paper - the one asked for, else a random loaded one.
       if (examType !== 'neet') {
-        const { hasPaper, randomPaperKey } = await import('@/lib/paperBank')
-        const key = year ? String(year) : randomPaperKey(examType)
+        const { hasPaper, paperKeyForTest } = await import('@/lib/paperBank')
+        const key = year ? String(year) : paperKeyForTest(examType, testIndex)
         if (key && hasPaper(examType, key)) {
           payload.pyqYear = key
           payload.questionSource = `${cfg.name} ${key} paper`
@@ -411,6 +430,7 @@ async function handleRoute(request, { params }) {
         recentTypes = [],
         pyqSeed = null,
         pyqYear = null,
+        testIndex = 0,
       } = await request.json()
 
       if (!sectionId) return err('sectionId required')
@@ -423,7 +443,8 @@ async function handleRoute(request, { params }) {
 
       if (examType === 'neet') {
         const { pickPyq } = await import('@/lib/pyqBank')
-        const pyq = pickPyq(sectionId, questionNumber, { seed: pyqSeed || 1, year: pyqYear })
+        const offset = pyqYear ? 0 : (Number(testIndex) || 0) * (Number(totalInSection) || 45)
+        const pyq = pickPyq(sectionId, questionNumber, { seed: pyqSeed || 1, year: pyqYear, offset })
         if (pyq) return ok({ question: { ...pyq, ...(await reviewedOverride(pyq.pyqId || pyq.id)), _sectionId: sectionId }, sectionId, questionNumber, totalInSection })
       }
 

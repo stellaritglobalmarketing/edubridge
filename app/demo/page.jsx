@@ -191,11 +191,11 @@ export default function DemoPage() {
           </div>
           <div className="grid lg:grid-cols-3 gap-5 lg:gap-6">
             {TIERS.map((t) => (
-              <div key={t.name} className={`relative eb-card p-7 ${t.best ? 'border-2 border-gold-400 ring-2 ring-gold-200' : 'border-2 border-cream-300'}`}>
+              <div key={t.name} className={`relative eb-card p-5 sm:p-7 ${t.best ? 'border-2 border-gold-400 ring-2 ring-gold-200' : 'border-2 border-cream-300'}`}>
                 {t.best && <span className="absolute -top-3 left-6 eb-pill" style={{ background: 'linear-gradient(135deg, #E2BD3F, #D4AF37)', color: '#143A28', border: 0 }}><Crown className="w-3 h-3" /> Most Popular</span>}
                 <div className="relative z-10">
                   <p className="text-[10px] tracking-widest font-extrabold text-forest-700/60">{t.name.toUpperCase()}</p>
-                  <p className="mt-2 text-5xl font-black tracking-tight" style={{ color: '#1a1a1a' }}>{t.price}</p>
+                  <p className="mt-2 text-4xl sm:text-5xl font-black tracking-tight" style={{ color: '#1a1a1a' }}>{t.price}</p>
                   <p className="text-xs font-bold text-forest-700/70 mt-1">{t.unit}</p>
                   <p className="mt-2 text-xs italic text-gold-700">{t.note}</p>
                   <ul className="mt-5 space-y-2">
@@ -244,7 +244,7 @@ function PartnershipForm() {
   return (
     <section className="pb-20">
       <div className="container mx-auto px-4 max-w-2xl">
-        <div className="eb-card-dark p-7 lg:p-10 relative overflow-hidden">
+        <div className="eb-card-dark p-5 sm:p-7 lg:p-10 relative overflow-hidden">
           <div className="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-gold-400/15 blur-3xl pointer-events-none" />
           <div className="relative z-10">
             <div className="eb-pill mb-3" style={{ background: 'rgba(212,175,55,0.18)', color: '#E2BD3F', border: '1px solid rgba(212,175,55,0.4)' }}><Building2 className="w-3.5 h-3.5" /> Partnership request</div>

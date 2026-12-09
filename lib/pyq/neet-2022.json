@@ -177,7 +177,9 @@
   "topic": "Dual Nature",
   "source": "NEET 2022 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Set R6"
+  "answerKeySource": "NTA final answer key, Set R6",
+  "image": "/papers/img/neet-2022/q9.png",
+  "imageFull": true
  },
  {
   "id": "neet-2022-10",
@@ -237,7 +239,9 @@
   "topic": "Thermodynamics",
   "source": "NEET 2022 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Set R6"
+  "answerKeySource": "NTA final answer key, Set R6",
+  "image": "/papers/img/neet-2022/q12.png",
+  "imageFull": true
  },
  {
   "id": "neet-2022-13",
@@ -417,7 +421,9 @@
   "topic": "Mechanical Properties of Fluids",
   "source": "NEET 2022 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Set R6"
+  "answerKeySource": "NTA final answer key, Set R6",
+  "image": "/papers/img/neet-2022/q21.png",
+  "imageFull": true
  },
  {
   "id": "neet-2022-22",
@@ -777,7 +783,9 @@
   "topic": "Gravitation",
   "source": "NEET 2022 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Set R6"
+  "answerKeySource": "NTA final answer key, Set R6",
+  "image": "/papers/img/neet-2022/q39.png",
+  "imageFull": true
  },
  {
   "id": "neet-2022-40",
@@ -857,7 +865,9 @@
   "topic": "Mechanical Properties of Solids",
   "source": "NEET 2022 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Set R6"
+  "answerKeySource": "NTA final answer key, Set R6",
+  "image": "/papers/img/neet-2022/q43.png",
+  "imageFull": true
  },
  {
   "id": "neet-2022-44",
@@ -877,7 +887,9 @@
   "topic": "Semiconductors",
   "source": "NEET 2022 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Set R6"
+  "answerKeySource": "NTA final answer key, Set R6",
+  "image": "/papers/img/neet-2022/q44.png",
+  "imageFull": true
  },
  {
   "id": "neet-2022-45",
@@ -917,7 +929,9 @@
   "topic": "Current Electricity",
   "source": "NEET 2022 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Set R6"
+  "answerKeySource": "NTA final answer key, Set R6",
+  "image": "/papers/img/neet-2022/q46.png",
+  "imageFull": true
  },
  {
   "id": "neet-2022-47",
@@ -977,7 +991,9 @@
   "topic": "Electric Charges and Fields",
   "source": "NEET 2022 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Set R6"
+  "answerKeySource": "NTA final answer key, Set R6",
+  "image": "/papers/img/neet-2022/q49.png",
+  "imageFull": true
  },
  {
   "id": "neet-2022-50",
@@ -997,7 +1013,9 @@
   "topic": "Capacitors",
   "source": "NEET 2022 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Set R6"
+  "answerKeySource": "NTA final answer key, Set R6",
+  "image": "/papers/img/neet-2022/q50.png",
+  "imageFull": true
  },
  {
   "id": "neet-2022-51",
@@ -1397,7 +1415,9 @@
   "topic": "Organic Chemistry Basics",
   "source": "NEET 2022 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Set R6"
+  "answerKeySource": "NTA final answer key, Set R6",
+  "image": "/papers/img/neet-2022/q70.png",
+  "imageFull": true
  },
  {
   "id": "neet-2022-71",
@@ -1417,7 +1437,9 @@
   "topic": "Chemical Kinetics",
   "source": "NEET 2022 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Set R6"
+  "answerKeySource": "NTA final answer key, Set R6",
+  "image": "/papers/img/neet-2022/q71.png",
+  "imageFull": true
  },
  {
   "id": "neet-2022-72",
@@ -1537,7 +1559,9 @@
   "topic": "Thermodynamics",
   "source": "NEET 2022 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Set R6"
+  "answerKeySource": "NTA final answer key, Set R6",
+  "image": "/papers/img/neet-2022/q77.png",
+  "imageFull": true
  },
  {
   "id": "neet-2022-78",
@@ -1943,7 +1967,9 @@
   "topic": "Aldehydes, Ketones and Carboxylic Acids",
   "source": "NEET 2022 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Set R6"
+  "answerKeySource": "NTA final answer key, Set R6",
+  "image": "/papers/img/neet-2022/q97.png",
+  "imageFull": true
  },
  {
   "id": "neet-2022-98",
@@ -2003,7 +2029,9 @@
   "topic": "Amines",
   "source": "NEET 2022 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Set R6"
+  "answerKeySource": "NTA final answer key, Set R6",
+  "image": "/papers/img/neet-2022/q100.png",
+  "imageFull": true
  },
  {
   "id": "neet-2022-101",
@@ -2603,7 +2631,9 @@
   "topic": "Mineral Nutrition",
   "source": "NEET 2022 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Set R6"
+  "answerKeySource": "NTA final answer key, Set R6",
+  "image": "/papers/img/neet-2022/q130.png",
+  "imageFull": true
  },
  {
   "id": "neet-2022-131",
@@ -2723,7 +2753,9 @@
   "topic": "Morphology of Flowering Plants",
   "source": "NEET 2022 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Set R6"
+  "answerKeySource": "NTA final answer key, Set R6",
+  "image": "/papers/img/neet-2022/q136.png",
+  "imageFull": true
  },
  {
   "id": "neet-2022-137",

@@ -40,12 +40,12 @@ export default function StudyPlanPage() {
     <div className="space-y-6">
       <div className="flex items-center justify-between flex-wrap gap-3">
         <div>
-          <h1 className="text-3xl font-bold tracking-tight">Your AI Study Plan</h1>
+          <h1 className="text-2xl sm:text-3xl font-bold tracking-tight">Your AI Study Plan</h1>
           <p className="text-slate-600 mt-1">Personalised for {EXAM_LABELS[user?.examType] || 'your exam'} · {user?.studyHoursPerDay || 4} hrs/day</p>
         </div>
-        <div className="flex gap-2">
+        <div className="flex gap-2 w-full sm:w-auto">
           {[30, 60, 90].map(d => (
-            <Button key={d} variant={days === d ? 'default' : 'outline'} onClick={() => setDays(d)} className={days === d ? 'bg-forest-800 hover:bg-forest-900' : ''}>{d}-day</Button>
+            <Button key={d} variant={days === d ? 'default' : 'outline'} onClick={() => setDays(d)} className={'flex-1 sm:flex-none ' + (days === d ? 'bg-forest-800 hover:bg-forest-900' : '')}>{d}-day</Button>
           ))}
           <Button variant="outline" onClick={load} disabled={loading}>{loading ? <Loader2 className="w-4 h-4 animate-spin" /> : <RefreshCw className="w-4 h-4" />}</Button>
         </div>
@@ -56,7 +56,7 @@ export default function StudyPlanPage() {
       ) : loading || !plan ? (
         <div className="text-center py-20"><Loader2 className="w-8 h-8 mx-auto animate-spin text-forest-700" /><p className="mt-3 text-slate-500">Gemini is crafting your plan…</p></div>
       ) : (
-        <div className="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3">
           {(plan.days || []).slice(0, 30).map(d => (
             <Card key={d.dayNumber} className="border-slate-200 hover:shadow-md transition">
               <CardContent className="p-4">

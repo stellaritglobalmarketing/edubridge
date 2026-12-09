@@ -42,9 +42,9 @@ export default function UnacademyPage() {
 
   return (
     <div className="space-y-6">
-      <div className="rounded-2xl bg-gradient-to-br from-amber-100 via-orange-50 to-amber-50 p-8 border border-amber-200">
+      <div className="rounded-2xl bg-gradient-to-br from-amber-100 via-orange-50 to-amber-50 p-5 sm:p-8 border border-amber-200">
         <Badge className="bg-amber-200 text-amber-900 hover:bg-amber-200 border-0 mb-3">Personalised · Unacademy Partner</Badge>
-        <h1 className="text-3xl lg:text-4xl font-bold tracking-tight">Based on your weak areas in <span className="text-amber-700">{weak}</span>, here is what Unacademy recommends</h1>
+        <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight">Based on your weak areas in <span className="text-amber-700">{weak}</span>, here is what Unacademy recommends</h1>
         <p className="mt-3 text-slate-700 max-w-2xl">First week is free on every plan. Cancel anytime.</p>
       </div>
 
@@ -52,7 +52,7 @@ export default function UnacademyPage() {
         {recs.map((c, i) => (
           <Card key={i} className={`border-slate-200 ${c.featured ? 'ring-2 ring-amber-400 lg:scale-[1.02]' : ''} relative overflow-hidden`}>
             {c.featured && <Badge className="absolute top-4 right-4 bg-amber-500 hover:bg-amber-500 text-white border-0">Best fit</Badge>}
-            <CardContent className="p-6">
+            <CardContent className="p-5 sm:p-6">
               <div className="flex items-center gap-2 text-amber-600"><Star className="w-4 h-4 fill-current" /><span className="font-bold text-sm">{c.rating}</span><span className="text-xs text-slate-500">· {c.students} students</span></div>
               <h3 className="font-bold text-lg mt-2">{c.name}</h3>
               <p className="text-sm text-slate-500 mt-1">By {c.educator}</p>

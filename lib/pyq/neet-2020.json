@@ -1897,7 +1897,9 @@
   "topic": "Haloalkanes and Haloarenes",
   "source": "NEET 2020 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book E1"
+  "answerKeySource": "NTA final answer key, Book E1",
+  "image": "/papers/img/neet-2020/q95.png",
+  "imageFull": true
  },
  {
   "id": "neet-2020-96",
@@ -2037,7 +2039,9 @@
   "topic": "Amines",
   "source": "NEET 2020 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book E1"
+  "answerKeySource": "NTA final answer key, Book E1",
+  "image": "/papers/img/neet-2020/q102.png",
+  "imageFull": true
  },
  {
   "id": "neet-2020-103",
@@ -2477,7 +2481,9 @@
   "topic": "Structure of Atom",
   "source": "NEET 2020 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book E1"
+  "answerKeySource": "NTA final answer key, Book E1",
+  "image": "/papers/img/neet-2020/q124.png",
+  "imageFull": true
  },
  {
   "id": "neet-2020-125",
@@ -2657,7 +2663,9 @@
   "topic": "Hydrocarbons",
   "source": "NEET 2020 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book E1"
+  "answerKeySource": "NTA final answer key, Book E1",
+  "image": "/papers/img/neet-2020/q133.png",
+  "imageFull": true
  },
  {
   "id": "neet-2020-134",
@@ -2697,7 +2705,9 @@
   "topic": "Alcohols, Phenols and Ethers",
   "source": "NEET 2020 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book E1"
+  "answerKeySource": "NTA final answer key, Book E1",
+  "image": "/papers/img/neet-2020/q135.png",
+  "imageFull": true
  },
  {
   "id": "neet-2020-136",
@@ -3097,7 +3107,9 @@
   "topic": "Kinetic Theory",
   "source": "NEET 2020 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book E1"
+  "answerKeySource": "NTA final answer key, Book E1",
+  "image": "/papers/img/neet-2020/q155.png",
+  "imageFull": true
  },
  {
   "id": "neet-2020-156",
@@ -3197,7 +3209,9 @@
   "topic": "Laws of Motion",
   "source": "NEET 2020 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book E1"
+  "answerKeySource": "NTA final answer key, Book E1",
+  "image": "/papers/img/neet-2020/q160.png",
+  "imageFull": true
  },
  {
   "id": "neet-2020-161",
@@ -3257,7 +3271,9 @@
   "topic": "Current Electricity",
   "source": "NEET 2020 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book E1"
+  "answerKeySource": "NTA final answer key, Book E1",
+  "image": "/papers/img/neet-2020/q163.png",
+  "imageFull": true
  },
  {
   "id": "neet-2020-164",
@@ -3277,7 +3293,9 @@
   "topic": "Current Electricity",
   "source": "NEET 2020 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book E1"
+  "answerKeySource": "NTA final answer key, Book E1",
+  "image": "/papers/img/neet-2020/q164.png",
+  "imageFull": true
  },
  {
   "id": "neet-2020-165",
@@ -3597,6 +3615,8 @@
   "topic": "Semiconductors",
   "source": "NEET 2020 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book E1"
+  "answerKeySource": "NTA final answer key, Book E1",
+  "image": "/papers/img/neet-2020/q180.png",
+  "imageFull": true
  }
 ]

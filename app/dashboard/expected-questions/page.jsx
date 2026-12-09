@@ -57,7 +57,7 @@ export default function ExpectedQuestionsPage() {
     <div className="space-y-6 max-w-6xl mx-auto">
 
       {/* Header */}
-      <div className="eb-card-dark p-7 relative overflow-hidden">
+      <div className="eb-card-dark p-5 sm:p-7 relative overflow-hidden">
         <div className="absolute -top-20 -right-20 w-64 h-64 rounded-full bg-gold-400/10 blur-3xl" />
         <div className="relative z-10 flex items-start justify-between flex-wrap gap-4">
           <div>
@@ -65,7 +65,7 @@ export default function ExpectedQuestionsPage() {
               <Sparkles className="w-5 h-5 text-gold-400" />
               <span className="text-xs font-bold tracking-widest text-gold-400">AI FORECAST ENGINE</span>
             </div>
-            <h1 className="text-3xl font-black text-white tracking-tight">
+            <h1 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
               {examLabel} 2026 — Guess Paper
             </h1>
             <p className="text-cream-200 mt-1 text-sm">
@@ -80,7 +80,7 @@ export default function ExpectedQuestionsPage() {
           <button
             onClick={() => load(user)}
             disabled={loading}
-            className="eb-btn-gold px-5 py-2.5 text-sm flex items-center gap-2"
+            className="eb-btn-gold px-5 py-2.5 text-sm flex items-center justify-center gap-2 w-full sm:w-auto"
           >
             {loading
               ? <><Loader2 className="w-4 h-4 animate-spin" /> Generating...</>
@@ -134,20 +134,20 @@ export default function ExpectedQuestionsPage() {
       {/* Stats bar */}
       {!loading && !error && guessPaper.length > 0 && (
         <>
-          <div className="grid grid-cols-3 gap-3">
-            <div className="eb-card p-4 text-center border-l-4 border-red-400">
-              <div className="text-2xl font-black text-red-600">{veryHigh.length}</div>
-              <div className="text-xs font-bold text-forest-700/60 mt-0.5">VERY HIGH</div>
+          <div className="grid grid-cols-3 gap-2 sm:gap-3">
+            <div className="eb-card p-3 sm:p-4 text-center border-l-4 border-red-400">
+              <div className="text-xl sm:text-2xl font-black text-red-600">{veryHigh.length}</div>
+              <div className="text-[10px] sm:text-xs font-bold text-forest-700/60 mt-0.5 whitespace-nowrap">VERY HIGH</div>
               <div className="text-[10px] text-forest-700/40">AI estimate</div>
             </div>
-            <div className="eb-card p-4 text-center border-l-4 border-orange-400">
-              <div className="text-2xl font-black text-orange-600">{high.length}</div>
-              <div className="text-xs font-bold text-forest-700/60 mt-0.5">HIGH</div>
+            <div className="eb-card p-3 sm:p-4 text-center border-l-4 border-orange-400">
+              <div className="text-xl sm:text-2xl font-black text-orange-600">{high.length}</div>
+              <div className="text-[10px] sm:text-xs font-bold text-forest-700/60 mt-0.5 whitespace-nowrap">HIGH</div>
               <div className="text-[10px] text-forest-700/40">AI estimate</div>
             </div>
-            <div className="eb-card p-4 text-center border-l-4 border-yellow-400">
-              <div className="text-2xl font-black text-yellow-600">{medium.length}</div>
-              <div className="text-xs font-bold text-forest-700/60 mt-0.5">MEDIUM</div>
+            <div className="eb-card p-3 sm:p-4 text-center border-l-4 border-yellow-400">
+              <div className="text-xl sm:text-2xl font-black text-yellow-600">{medium.length}</div>
+              <div className="text-[10px] sm:text-xs font-bold text-forest-700/60 mt-0.5 whitespace-nowrap">MEDIUM</div>
               <div className="text-[10px] text-forest-700/40">AI estimate</div>
             </div>
           </div>

@@ -76,7 +76,7 @@ function LoginPageInner() {
         </div>
       </header>
 
-      <div className="relative z-10 flex-1 flex items-center justify-center px-4 py-12">
+      <div className="relative z-10 flex-1 flex items-center justify-center px-4 py-8 sm:py-12">
         <div className="w-full max-w-md eb-card p-5 sm:p-8">
           <div className="relative z-10">
             <div className="flex justify-center mb-6">
@@ -84,7 +84,7 @@ function LoginPageInner() {
                 <Smartphone className="w-7 h-7 text-forest-900" />
               </div>
             </div>
-            <h1 className="text-3xl font-black text-center text-forest-950">{step === 'phone' ? 'Login with phone' : 'Enter OTP'}</h1>
+            <h1 className="text-2xl sm:text-3xl font-black text-center text-forest-950">{step === 'phone' ? 'Login with phone' : 'Enter OTP'}</h1>
             <p className="text-sm text-forest-700/70 text-center mt-2">{step === 'phone' ? 'We will send a one-time password via SMS.' : `Sent to +91 ${phone}`}</p>
 
             <div id="recaptcha-container" />

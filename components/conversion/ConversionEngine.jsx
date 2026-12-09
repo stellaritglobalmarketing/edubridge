@@ -62,10 +62,10 @@ function CeilingEffect({ test }) {
   const pathCoach = [real[real.length-1], ...coaching].map((p, i) => `${i === 0 ? 'M' : 'L'} ${xS(p.x)} ${yS(p.y)}`).join(' ')
   const recent3 = real.slice(-3).map(p => Math.round((p.y / 100) * (test.maxScore || 200)))
   return (
-    <div className="eb-card p-7">
+    <div className="eb-card p-5 sm:p-7">
       <div className="relative z-10">
         <div className="eb-pill" style={{ background: 'rgba(220,38,38,0.12)', color: '#B91C1C', border: '1px solid rgba(220,38,38,0.3)' }}><TrendingDown className="w-3 h-3" /> Your self-study ceiling</div>
-        <h2 className="font-black text-2xl lg:text-3xl text-forest-950 mt-2">Your improvement curve is flattening</h2>
+        <h2 className="font-black text-xl sm:text-2xl lg:text-3xl text-forest-950 mt-2">Your improvement curve is flattening</h2>
         <div className="w-full overflow-x-auto mt-5">
           <svg viewBox={`0 0 ${W} ${H}`} className="w-full max-w-3xl" preserveAspectRatio="xMidYMid meet">
             <defs>
@@ -100,10 +100,10 @@ function RankRealityShock({ test }) {
     return { headline: `Your current rank band: ${rank.min?.toLocaleString('en-IN')} — ${rank.max?.toLocaleString('en-IN')}.`, lines: [`Standard cutoff for selection requires top 5% of candidates.`, `At your current trajectory you need 4–6 more months of focused preparation.`, `Exam is in ${EXAM_DAYS_FROM_NOW[examType] || 90} days.`], soft: 'Students who joined coaching at your score cleared in the next attempt; self-study peers took 2+ additional attempts on average.' }
   }, [examType, rank.min, rank.max, rank.percentile])
   return (
-    <div className="eb-card p-7 bg-gradient-to-br from-rose-50 via-cream-100 to-cream-100 border-rose-200">
+    <div className="eb-card p-5 sm:p-7 bg-gradient-to-br from-rose-50 via-cream-100 to-cream-100 border-rose-200">
       <div className="relative z-10">
         <div className="eb-pill" style={{ background: 'rgba(220,38,38,0.12)', color: '#B91C1C', border: '1px solid rgba(220,38,38,0.3)' }}><AlertTriangle className="w-3 h-3" /> What your rank actually means</div>
-        <h2 className="font-black text-2xl lg:text-3xl text-rose-700 mt-2">{text.headline}</h2>
+        <h2 className="font-black text-xl sm:text-2xl lg:text-3xl text-rose-700 mt-2">{text.headline}</h2>
         <ul className="mt-4 space-y-2">{text.lines.map((l, i) => <li key={i} className="flex gap-2 items-start text-forest-900"><span className="text-rose-500 font-extrabold">•</span>{l}</li>)}</ul>
         <div className="mt-5 p-4 rounded-xl border-2 border-gold-300 bg-gradient-to-br from-gold-50 to-cream-100">
           <p className="text-sm text-forest-900"><span className="font-extrabold text-gold-700">The data:</span> {text.soft}</p>
@@ -125,10 +125,10 @@ function TopperDNA({ test }) {
   const axisPts = you.map((p, i) => ({ x: cx + Math.cos(angle(i)) * R, y: cy + Math.sin(angle(i)) * R, label: p.label }))
   const gap = topper.reduce((s, t, i) => s + Math.max(0, t.val - you[i].val), 0)
   return (
-    <div className="eb-card p-7">
+    <div className="eb-card p-5 sm:p-7">
       <div className="relative z-10">
         <div className="eb-pill eb-pill-gold"><Award className="w-3 h-3" /> Topper DNA</div>
-        <h2 className="font-black text-2xl lg:text-3xl text-forest-950 mt-2">Toppers don’t know more. They answer differently.</h2>
+        <h2 className="font-black text-xl sm:text-2xl lg:text-3xl text-forest-950 mt-2">Toppers don’t know more. They answer differently.</h2>
         <div className="mt-5 grid lg:grid-cols-[auto_1fr] gap-6 items-start">
           <svg viewBox={`0 0 ${S} ${S}`} className="w-full max-w-[280px] mx-auto lg:mx-0 h-auto">
             {[20, 40, 60, 80, 100].map(r => <polygon key={r} points={you.map((_, i) => `${cx + Math.cos(angle(i)) * (r/100) * R},${cy + Math.sin(angle(i)) * (r/100) * R}`).join(' ')} fill="none" stroke="#E6DECF" strokeDasharray="2 4" />)}
@@ -171,10 +171,10 @@ function FailurePatternDetector({ test }) {
   const firstAccuracy = firstSection?.total ? Math.round((firstSection.correct / firstSection.total) * 100) : 67
   const dropoff = Math.max(0, firstAccuracy - lastAccuracy)
   return (
-    <div className="eb-card p-7 bg-gradient-to-br from-cream-100 via-cream-50 to-white">
+    <div className="eb-card p-5 sm:p-7 bg-gradient-to-br from-cream-100 via-cream-50 to-white">
       <div className="relative z-10">
         <div className="eb-pill" style={{ background: 'rgba(220,38,38,0.12)', color: '#B91C1C', border: '1px solid rgba(220,38,38,0.3)' }}><ScanSearch className="w-3 h-3" /> Your failure patterns</div>
-        <h2 className="font-black text-2xl lg:text-3xl text-forest-950 mt-2">These patterns are invisible to you because you are inside them.</h2>
+        <h2 className="font-black text-xl sm:text-2xl lg:text-3xl text-forest-950 mt-2">These patterns are invisible to you because you are inside them.</h2>
         <div className="mt-5 space-y-4">
           <Pattern title="The Overconfident Guesser" evidence={`You answered ${overconfidentCount} questions confidently and got them wrong across your tests. This is the most dangerous pattern — you do not know what you do not know.`} impact={`~${overconfidentCount * 2} marks`} />
           <Pattern title="The Time Rusher" evidence={`Your accuracy drops from ${firstAccuracy}% (first section) to ${lastAccuracy}% (last section). A consistent ${dropoff}-point pacing drop.`} impact={`~${Math.round(dropoff * 0.4)} marks per test`} />
@@ -205,11 +205,11 @@ function BlindSpotReport({ test }) {
   if (!eligible) return null
   const weakest = Object.entries(test.topicScores || {}).filter(([, s]) => s.total && s.correct/s.total < 0.5).map(([k]) => k)
   return (
-    <div className="eb-card-dark p-9 relative overflow-hidden">
+    <div className="eb-card-dark p-5 sm:p-9 relative overflow-hidden">
       <div className="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-gold-400/20 blur-3xl" />
       <div className="relative z-10">
         <div className="eb-pill" style={{ background: 'rgba(212,175,55,0.18)', color: '#E2BD3F', border: '1px solid rgba(212,175,55,0.4)' }}><Eye className="w-3 h-3" /> Exclusive · Blind Spot Report</div>
-        <h2 className="font-black text-3xl lg:text-4xl tracking-tight mt-2">Generated after analysing your tests. Very few students get this.</h2>
+        <h2 className="font-black text-2xl sm:text-3xl lg:text-4xl tracking-tight mt-2">Generated after analysing your tests. Very few students get this.</h2>
         <p className="text-cream-200 mt-2">This report reveals what AI can’t teach you. Read it carefully.</p>
         {!open ? (
           <button onClick={() => setOpen(true)} className="eb-btn-gold mt-5">Reveal my blind spots <ArrowRight className="w-4 h-4" /></button>
@@ -239,10 +239,10 @@ function ExaminerMind({ test }) {
   const wrong = (test.questions || []).map((q, i) => ({ ...q, idx: i, ans: (test.answers || {})[i] })).filter(r => r.ans !== undefined && Number(r.ans) !== Number(r.correctAnswer)).slice(0, 3)
   if (!wrong.length) return null
   return (
-    <div className="eb-card p-7">
+    <div className="eb-card p-5 sm:p-7">
       <div className="relative z-10">
         <div className="eb-pill eb-pill-gold"><Brain className="w-3 h-3" /> How the examiner thinks</div>
-        <h2 className="font-black text-2xl lg:text-3xl text-forest-950 mt-2">The secret thinking pattern of rank-holders</h2>
+        <h2 className="font-black text-xl sm:text-2xl lg:text-3xl text-forest-950 mt-2">The secret thinking pattern of rank-holders</h2>
         <p className="text-forest-700/70 text-sm mt-1">A 30-second deconstruction of 3 of your wrong answers — from the examiner’s perspective.</p>
         <div className="mt-5 space-y-4">
           {wrong.map((q, i) => (
@@ -272,10 +272,10 @@ function CounselorCTA({ test }) {
     setSent(true); toast.success('A counselor will call you within 24 hours.')
   }
   return (
-    <div className="eb-card-dark p-9 text-center">
+    <div className="eb-card-dark p-5 sm:p-9 text-center">
       <div className="relative z-10">
         <div className="eb-pill mx-auto" style={{ background: 'rgba(212,175,55,0.18)', color: '#E2BD3F', border: '1px solid rgba(212,175,55,0.4)', width: 'fit-content' }}><Phone className="w-3 h-3" /> Free counselling</div>
-        <h2 className="font-black text-3xl lg:text-4xl tracking-tight mt-3">Talk to a counselor who has cracked this exam.</h2>
+        <h2 className="font-black text-2xl sm:text-3xl lg:text-4xl tracking-tight mt-3">Talk to a counselor who has cracked this exam.</h2>
         <p className="text-cream-200 mt-2 max-w-2xl mx-auto">10-minute call. They’ll look at your blind spot report with you and tell you exactly what to do next. No payment. No pressure.</p>
         {sent ? (
           <p className="mt-6 text-gold-300 font-bold">✓ Request received. Expect a call in 24 hours.</p>
@@ -303,10 +303,10 @@ function InterventionTimer({ test }) {
   if (!show) return null
   return (
     <div className="fixed inset-0 z-50 bg-forest-950/85 backdrop-blur flex items-center justify-center p-4">
-      <div className="eb-card max-w-lg p-8">
+      <div className="eb-card max-w-lg p-5 sm:p-8">
         <div className="relative z-10">
           <div className="eb-pill eb-pill-gold mb-3"><Zap className="w-3 h-3" /> Intervention moment</div>
-          <h3 className="font-black text-2xl text-forest-950">You’ve spent 8 minutes on your report.</h3>
+          <h3 className="font-black text-xl sm:text-2xl text-forest-950">You’ve spent 8 minutes on your report.</h3>
           <p className="text-forest-700/80 mt-2">That’s the moment most successful students made a decision. Not tomorrow. Now.</p>
           <blockquote className="mt-4 p-4 rounded-xl bg-cream-100 border-l-4 border-gold-400 text-sm italic text-forest-800">“I sat with my report for 10 minutes. Then I called my coaching center. 6 months later I cleared Prelims with rank 1,423.”<br/><b className="text-forest-950 not-italic">— Aman, UPSC 2024</b></blockquote>
           <div className="mt-5 flex gap-2">
@@ -341,13 +341,13 @@ function CountdownPressure({ user }) {
   const ring = days < 7 ? 'animate-pulse ring-2 ring-rose-500' : days < 30 ? 'ring-2 ring-gold-400' : ''
   const yearLabel = targetYear ? ` ${targetYear}` : ''
   return (
-    <div className={`eb-card p-7 ${ring}`}>
+    <div className={`eb-card p-5 sm:p-7 ${ring}`}>
       <div className="relative z-10">
         <div className="flex items-center justify-between flex-wrap gap-3">
           <div className="eb-pill eb-pill-gold"><Calendar className="w-3 h-3" /> Exam countdown</div>
           <p className="text-[10px] tracking-widest text-forest-700/60 font-bold">{user.examType?.toUpperCase()}{yearLabel} • LIVE</p>
         </div>
-        <h3 className="font-black text-3xl text-forest-950 mt-2">{user.examType?.toUpperCase()}{yearLabel} in <span className="text-rose-600">{days}</span> days</h3>
+        <h3 className="font-black text-2xl sm:text-3xl text-forest-950 mt-2">{user.examType?.toUpperCase()}{yearLabel} in <span className="text-rose-600">{days}</span> days</h3>
         <p className="text-forest-800 mt-3">At your current test frequency of <b>{Math.max(1, Math.round(tests / Math.max(1, (Date.now() - (user.createdAt || Date.now() - 7*86400000)) / (7*86400000))))} per week</b> you will take <b>{projected}</b> more practice tests before the exam.</p>
         <p className="text-forest-800 mt-1">Students who clear {user.examType?.toUpperCase()} take an average of <b>40–60 full mock tests</b> before their clearing attempt. You are on track for <b className="text-rose-600">{tests + projected}</b>. You need to take a test every <b className="text-gold-700">{cadence} days</b> to hit 40 tests — or coaching that structures it for you.</p>
         <div className="mt-5 eb-progress"><div className="eb-progress-fill" style={{ width: `${Math.min(100, (tests / target) * 100)}%` }} /></div>
@@ -373,10 +373,10 @@ function WhatIfCalculator({ user }) {
   const probNow = Math.max(5, Math.round((baseScore - 25) / 1.6))
   const probAfter = Math.min(94, probNow + Math.round(gain * 1.4))
   return (
-    <div className="eb-card p-7">
+    <div className="eb-card p-5 sm:p-7">
       <div className="relative z-10">
         <div className="eb-pill eb-pill-gold mb-2"><Calculator className="w-3 h-3" /> What if I join coaching now?</div>
-        <h3 className="font-black text-2xl text-forest-950">Move the sliders. See your future.</h3>
+        <h3 className="font-black text-xl sm:text-2xl text-forest-950">Move the sliders. See your future.</h3>
         <div className="mt-5 grid lg:grid-cols-3 gap-4">
           <Slider label="Weeks of coaching" min={4} max={16} step={4} value={weeks} setValue={setWeeks} suffix=" wks" />
           <Slider label="Hours per day" min={2} max={8} step={2} value={hours} setValue={setHours} suffix=" hrs" />
@@ -398,7 +398,7 @@ function Slider({ label, min, max, step, value, setValue, suffix = '', prefix = 
   return (
     <div className="p-4 rounded-xl border-2 border-cream-300 bg-white/60">
       <p className="text-[10px] tracking-widest text-forest-700/60 font-bold">{label.toUpperCase()}</p>
-      <p className="text-2xl font-black text-forest-950 mt-1">{prefix}{value.toLocaleString('en-IN')}{suffix}</p>
+      <p className="text-xl sm:text-2xl font-black text-forest-950 mt-1">{prefix}{value.toLocaleString('en-IN')}{suffix}</p>
       <input type="range" min={min} max={max} step={step} value={value} onChange={e => setValue(Number(e.target.value))} className="w-full mt-2 accent-forest-700" />
     </div>
   )
@@ -408,7 +408,7 @@ function Out({ label, value, sub, tone }) {
   return (
     <div className={`rounded-xl p-4 shadow-card-soft ${cls}`}>
       <p className="text-[10px] tracking-widest font-bold opacity-80">{label.toUpperCase()}</p>
-      <p className="text-2xl font-black mt-1">{value}</p>
+      <p className="text-xl sm:text-2xl font-black mt-1">{value}</p>
       {sub && <p className="text-[10px] mt-0.5 opacity-80">{sub}</p>}
     </div>
   )
@@ -426,7 +426,7 @@ function SocialProofFeed({ examType }) {
     return () => { cancelled = true; clearInterval(t) }
   }, [examType])
   return (
-    <div className="eb-card p-6">
+    <div className="eb-card p-5 sm:p-6">
       <div className="relative z-10">
         <div className="flex items-center justify-between"><div className="eb-pill eb-pill-forest"><Radio className="w-3 h-3" /> Live feed</div><span className="flex items-center gap-1 text-[10px] font-bold text-emerald-600"><span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" /> LIVE</span></div>
         <h3 className="font-black text-xl text-forest-950 mt-2">Aspirants like you, right now</h3>
@@ -466,10 +466,10 @@ function DropTrigger() {
   const isLate = new Date().getHours() >= 22 || new Date().getHours() <= 1
   return (
     <div className="fixed inset-0 z-50 bg-forest-950/85 backdrop-blur flex items-center justify-center p-4">
-      <div className="eb-card max-w-lg p-8 relative">
+      <div className="eb-card max-w-lg p-5 sm:p-8 relative">
         <div className="relative z-10">
           <div className="eb-pill eb-pill-gold mb-3"><Flame className="w-3 h-3" /> {isLate ? 'Late night, still studying' : 'Your score dropped again'}</div>
-          <h3 className="font-black text-2xl text-forest-950">{isLate ? "It's late. You're still studying." : 'Your score dropped for the 2nd time in a row.'}</h3>
+          <h3 className="font-black text-xl sm:text-2xl text-forest-950">{isLate ? "It's late. You're still studying." : 'Your score dropped for the 2nd time in a row.'}</h3>
           <p className="text-forest-700/80 mt-2">{isLate ? 'That dedication deserves the right guidance. Here’s what structured coaching looks like for someone with your schedule.' : 'This is the moment most successful students made a decision. Not tomorrow. Now.'}</p>
           <div className="mt-5 flex gap-2">
             <Link href="/dashboard/unacademy" className="eb-btn-gold flex-1 justify-center text-sm py-3">Show me coaching options <ArrowRight className="w-4 h-4" /></Link>

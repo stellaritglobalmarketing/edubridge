@@ -57,7 +57,9 @@
   "topic": "Current Electricity",
   "source": "NEET 2023 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book Code G6"
+  "answerKeySource": "NTA final answer key, Book Code G6",
+  "image": "/papers/img/neet-2023/q3.png",
+  "imageFull": true
  },
  {
   "id": "neet-2023-4",
@@ -417,7 +419,9 @@
   "topic": "Current Electricity",
   "source": "NEET 2023 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book Code G6"
+  "answerKeySource": "NTA final answer key, Book Code G6",
+  "image": "/papers/img/neet-2023/q21.png",
+  "imageFull": true
  },
  {
   "id": "neet-2023-22",
@@ -597,7 +601,9 @@
   "topic": "Capacitors",
   "source": "NEET 2023 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book Code G6"
+  "answerKeySource": "NTA final answer key, Book Code G6",
+  "image": "/papers/img/neet-2023/q30.png",
+  "imageFull": true
  },
  {
   "id": "neet-2023-31",
@@ -763,7 +769,9 @@
   "topic": "Alternating Current",
   "source": "NEET 2023 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book Code G6"
+  "answerKeySource": "NTA final answer key, Book Code G6",
+  "image": "/papers/img/neet-2023/q38.png",
+  "imageFull": true
  },
  {
   "id": "neet-2023-39",
@@ -783,7 +791,9 @@
   "topic": "Semiconductors",
   "source": "NEET 2023 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book Code G6"
+  "answerKeySource": "NTA final answer key, Book Code G6",
+  "image": "/papers/img/neet-2023/q39.png",
+  "imageFull": true
  },
  {
   "id": "neet-2023-40",
@@ -843,7 +853,9 @@
   "topic": "Oscillations",
   "source": "NEET 2023 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book Code G6"
+  "answerKeySource": "NTA final answer key, Book Code G6",
+  "image": "/papers/img/neet-2023/q42.png",
+  "imageFull": true
  },
  {
   "id": "neet-2023-43",
@@ -883,7 +895,9 @@
   "topic": "Moving Charges and Magnetism",
   "source": "NEET 2023 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book Code G6"
+  "answerKeySource": "NTA final answer key, Book Code G6",
+  "image": "/papers/img/neet-2023/q44.png",
+  "imageFull": true
  },
  {
   "id": "neet-2023-45",
@@ -903,7 +917,9 @@
   "topic": "Ray Optics",
   "source": "NEET 2023 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book Code G6"
+  "answerKeySource": "NTA final answer key, Book Code G6",
+  "image": "/papers/img/neet-2023/q45.png",
+  "imageFull": true
  },
  {
   "id": "neet-2023-46",
@@ -963,7 +979,9 @@
   "topic": "Motion in a Straight Line",
   "source": "NEET 2023 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book Code G6"
+  "answerKeySource": "NTA final answer key, Book Code G6",
+  "image": "/papers/img/neet-2023/q48.png",
+  "imageFull": true
  },
  {
   "id": "neet-2023-49",
@@ -983,7 +1001,9 @@
   "topic": "Electrostatic Potential",
   "source": "NEET 2023 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book Code G6"
+  "answerKeySource": "NTA final answer key, Book Code G6",
+  "image": "/papers/img/neet-2023/q49.png",
+  "imageFull": true
  },
  {
   "id": "neet-2023-50",
@@ -1043,7 +1063,9 @@
   "topic": "Haloalkanes and Haloarenes",
   "source": "NEET 2023 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book Code G6"
+  "answerKeySource": "NTA final answer key, Book Code G6",
+  "image": "/papers/img/neet-2023/q52.png",
+  "imageFull": true
  },
  {
   "id": "neet-2023-53",
@@ -1063,7 +1085,9 @@
   "topic": "Haloalkanes and Haloarenes",
   "source": "NEET 2023 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book Code G6"
+  "answerKeySource": "NTA final answer key, Book Code G6",
+  "image": "/papers/img/neet-2023/q53.png",
+  "imageFull": true
  },
  {
   "id": "neet-2023-54",
@@ -1143,7 +1167,9 @@
   "topic": "Aldehydes, Ketones and Carboxylic Acids",
   "source": "NEET 2023 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book Code G6"
+  "answerKeySource": "NTA final answer key, Book Code G6",
+  "image": "/papers/img/neet-2023/q57.png",
+  "imageFull": true
  },
  {
   "id": "neet-2023-58",
@@ -1503,7 +1529,9 @@
   "topic": "Aldehydes, Ketones and Carboxylic Acids",
   "source": "NEET 2023 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book Code G6"
+  "answerKeySource": "NTA final answer key, Book Code G6",
+  "image": "/papers/img/neet-2023/q75.png",
+  "imageFull": true
  },
  {
   "id": "neet-2023-76",
@@ -1543,7 +1571,9 @@
   "topic": "States of Matter",
   "source": "NEET 2023 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book Code G6"
+  "answerKeySource": "NTA final answer key, Book Code G6",
+  "image": "/papers/img/neet-2023/q77.png",
+  "imageFull": true
  },
  {
   "id": "neet-2023-78",
@@ -1743,7 +1773,9 @@
   "topic": "Alcohols, Phenols and Ethers",
   "source": "NEET 2023 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book Code G6"
+  "answerKeySource": "NTA final answer key, Book Code G6",
+  "image": "/papers/img/neet-2023/q87.png",
+  "imageFull": true
  },
  {
   "id": "neet-2023-88",
@@ -1823,7 +1855,9 @@
   "topic": "Alcohols, Phenols and Ethers",
   "source": "NEET 2023 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book Code G6"
+  "answerKeySource": "NTA final answer key, Book Code G6",
+  "image": "/papers/img/neet-2023/q91.png",
+  "imageFull": true
  },
  {
   "id": "neet-2023-92",
@@ -1863,7 +1897,9 @@
   "topic": "Aldehydes, Ketones and Carboxylic Acids",
   "source": "NEET 2023 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book Code G6"
+  "answerKeySource": "NTA final answer key, Book Code G6",
+  "image": "/papers/img/neet-2023/q93.png",
+  "imageFull": true
  },
  {
   "id": "neet-2023-94",
@@ -1883,7 +1919,9 @@
   "topic": "Haloalkanes and Haloarenes",
   "source": "NEET 2023 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book Code G6"
+  "answerKeySource": "NTA final answer key, Book Code G6",
+  "image": "/papers/img/neet-2023/q94.png",
+  "imageFull": true
  },
  {
   "id": "neet-2023-95",
@@ -1963,7 +2001,9 @@
   "topic": "Organic Chemistry Basics",
   "source": "NEET 2023 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book Code G6"
+  "answerKeySource": "NTA final answer key, Book Code G6",
+  "image": "/papers/img/neet-2023/q98.png",
+  "imageFull": true
  },
  {
   "id": "neet-2023-99",
@@ -3707,7 +3747,9 @@
   "topic": "Principles of Inheritance",
   "source": "NEET 2023 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book Code G6"
+  "answerKeySource": "NTA final answer key, Book Code G6",
+  "image": "/papers/img/neet-2023/q185.png",
+  "imageFull": true
  },
  {
   "id": "neet-2023-186",

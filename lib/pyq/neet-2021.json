@@ -77,7 +77,9 @@
   "topic": "Capacitors",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q4.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-5",
@@ -97,7 +99,9 @@
   "topic": "Ray Optics",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q5.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-6",
@@ -117,7 +121,9 @@
   "topic": "Electric Charges and Fields",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q6.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-7",
@@ -237,7 +243,9 @@
   "topic": "Mechanical Properties of Fluids",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q12.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-13",
@@ -337,7 +345,9 @@
   "topic": "Moving Charges and Magnetism",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q17.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-18",
@@ -377,7 +387,9 @@
   "topic": "Nuclei",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q19.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-20",
@@ -397,7 +409,9 @@
   "topic": "Alternating Current",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q20.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-21",
@@ -517,7 +531,9 @@
   "topic": "Moving Charges and Magnetism",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q26.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-27",
@@ -637,7 +653,9 @@
   "topic": "Units and Measurements",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q32.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-33",
@@ -757,7 +775,9 @@
   "topic": "Semiconductors",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q38.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-39",
@@ -797,7 +817,9 @@
   "topic": "System of Particles",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q40.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-41",
@@ -817,7 +839,9 @@
   "topic": "Ray Optics",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q41.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-42",
@@ -977,7 +1001,9 @@
   "topic": "Current Electricity",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q49.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-50",
@@ -1197,7 +1223,9 @@
   "topic": "Chemical Kinetics",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q60.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-61",
@@ -1257,7 +1285,9 @@
   "topic": "States of Matter",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q63.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-64",
@@ -1637,7 +1667,9 @@
   "topic": "Organic Chemistry Basics",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q82.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-83",
@@ -1757,7 +1789,9 @@
   "topic": "Aldehydes, Ketones and Carboxylic Acids",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q88.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-89",
@@ -1817,7 +1851,9 @@
   "topic": "Amines",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q91.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-92",
@@ -1977,7 +2013,9 @@
   "topic": "Aldehydes, Ketones and Carboxylic Acids",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q99.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-100",
@@ -2077,7 +2115,9 @@
   "topic": "Anatomy of Flowering Plants",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q104.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-105",
@@ -2277,7 +2317,9 @@
   "topic": "Strategies for Enhancement in Food Production",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q114.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-115",
@@ -2317,7 +2359,9 @@
   "topic": "Anatomy of Flowering Plants",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q116.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-117",
@@ -2537,7 +2581,9 @@
   "topic": "Transport in Plants",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q127.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-128",
@@ -2597,7 +2643,9 @@
   "topic": "Cell: The Unit of Life",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q130.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-131",
@@ -2857,7 +2905,9 @@
   "topic": "Cell Cycle",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q143.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-144",
@@ -2937,7 +2987,9 @@
   "topic": "Mineral Nutrition",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q147.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-148",
@@ -2997,7 +3049,9 @@
   "topic": "Biomolecules",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q150.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-151",
@@ -3157,7 +3211,9 @@
   "topic": "Animal Kingdom",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q158.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-159",
@@ -3257,7 +3313,9 @@
   "topic": "Animal Kingdom",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q163.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-164",
@@ -3637,7 +3695,9 @@
   "topic": "Microbes in Human Welfare",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q182.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-183",
@@ -3677,7 +3737,9 @@
   "topic": "Reproductive Health",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q184.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-185",
@@ -3797,7 +3859,9 @@
   "topic": "Organisms and Populations",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q190.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-191",
@@ -3817,7 +3881,9 @@
   "topic": "Human Health and Disease",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q191.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-192",
@@ -3877,7 +3943,9 @@
   "topic": "Locomotion and Movement",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q194.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-195",
@@ -3937,7 +4005,9 @@
   "topic": "Evolution",
   "source": "NEET 2021 (official paper)",
   "verified": true,
-  "answerKeySource": "NTA final answer key, Book M4"
+  "answerKeySource": "NTA final answer key, Book M4",
+  "image": "/papers/img/neet-2021/q197.png",
+  "imageFull": true
  },
  {
   "id": "neet-2021-198",

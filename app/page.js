@@ -303,7 +303,7 @@ function CeilingFearSection() {
   return (
     <section id="ceiling" className="py-20 lg:py-24 relative">
       <div className="container mx-auto px-4">
-        <div className="eb-card p-8 lg:p-12 relative overflow-hidden">
+        <div className="eb-card p-5 sm:p-8 lg:p-12 relative overflow-hidden">
           <div className="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-gold-200/40 blur-3xl pointer-events-none" />
           <div className="relative z-10 grid lg:grid-cols-[1fr_1.1fr] gap-10 items-center">
             <div>

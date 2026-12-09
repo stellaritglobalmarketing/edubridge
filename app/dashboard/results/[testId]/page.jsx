@@ -77,26 +77,47 @@ export default function ResultsPage() {
   const handleForecastAnswer = (qIdx, opt) => setForecastAns(a => ({ ...a, [qIdx]: opt }))
 
   return (
-    <div className="space-y-7">
+    <div className="space-y-5 sm:space-y-7">
       {/* SECTION 1 — SCORE HERO */}
-      <div className="eb-card-dark p-9 lg:p-12 relative overflow-hidden">
+      <div className="eb-card-dark p-5 sm:p-9 lg:p-12 relative overflow-hidden">
         <div className="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-gold-400/20 blur-3xl" />
         <div className="absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-forest-500/30 blur-3xl" />
-        <div className="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-7">
-          <div>
+        <div className="relative z-10 flex items-center justify-between gap-4">
+          <div className="min-w-0">
             <div className="eb-pill mb-3" style={{ background: 'rgba(212,175,55,0.18)', color: '#E2BD3F', border: '1px solid rgba(212,175,55,0.4)' }}><Sparkles className="w-3 h-3" /> {examLabel}</div>
-            <h1 className="text-6xl lg:text-8xl font-black tracking-tighter leading-none"><AnimatedNumber value={test.score} /><span className="text-4xl lg:text-5xl text-cream-300"> / {maxScore}</span></h1>
-            <div className="mt-4 flex flex-wrap gap-4 text-cream-200 text-sm">
-              <span><b className="text-white">{pct}%</b> Score</span>
-              <span><b className="text-white">{accuracy}%</b> Accuracy</span>
-              <span><b className="text-white">{Math.floor((test.timeTaken||0)/60)}m {(test.timeTaken||0)%60}s</b> taken</span>
-              <span><b className="text-emerald-300">{test.rawCorrect || 0}</b> correct · <b className="text-rose-300">{test.rawWrong || 0}</b> wrong</span>
+            <p className="text-[10px] tracking-widest text-gold-300/80 font-bold mb-1">YOUR SCORE</p>
+            <h1 className="text-5xl sm:text-6xl lg:text-8xl font-black tracking-tighter leading-none"><AnimatedNumber value={test.score} /><span className="text-2xl sm:text-4xl lg:text-5xl text-cream-300/80"> / {maxScore}</span></h1>
+          </div>
+          {/* score ring */}
+          <div className="relative w-24 h-24 sm:w-32 sm:h-32 lg:w-40 lg:h-40 flex-shrink-0">
+            <svg viewBox="0 0 100 100" className="w-full h-full -rotate-90">
+              <circle cx="50" cy="50" r="42" fill="none" stroke="rgba(255,255,255,0.12)" strokeWidth="9" />
+              <circle cx="50" cy="50" r="42" fill="none" stroke="url(#scoreRing)" strokeWidth="9" strokeLinecap="round"
+                strokeDasharray={`${Math.max(2, Math.min(100, pct)) * 2.639} 263.9`} style={{ transition: 'stroke-dasharray 1s ease' }} />
+              <defs><linearGradient id="scoreRing" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stopColor="#F0D46A" /><stop offset="100%" stopColor="#B8941F" /></linearGradient></defs>
+            </svg>
+            <div className="absolute inset-0 flex flex-col items-center justify-center">
+              <span className="text-xl sm:text-3xl font-black text-white leading-none">{pct}%</span>
+              <span className="text-[9px] sm:text-[10px] tracking-widest text-cream-300 font-bold mt-1">SCORE</span>
             </div>
           </div>
         </div>
-        <div className="relative z-10 mt-7 flex gap-3 flex-wrap">
-          <button onClick={share} className="eb-btn-gold py-3 px-6 text-sm"><Share2 className="w-4 h-4" /> Share result</button>
-          <Link href="/dashboard/study-plan" className="inline-flex items-center gap-2 rounded-xl font-semibold px-6 py-3 text-sm border-2 border-white/30 text-white bg-white/5 backdrop-blur hover:bg-white/10">Get my study plan <ArrowRight className="w-4 h-4" /></Link>
+        <div className="relative z-10 mt-6 grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-3">
+          {[
+            { label: 'Accuracy', value: `${accuracy}%`, cls: 'text-white' },
+            { label: 'Time taken', value: `${Math.floor((test.timeTaken||0)/60)}m ${(test.timeTaken||0)%60}s`, cls: 'text-white' },
+            { label: 'Correct', value: test.rawCorrect || 0, cls: 'text-emerald-300' },
+            { label: 'Wrong', value: test.rawWrong || 0, cls: 'text-rose-300' },
+          ].map(s => (
+            <div key={s.label} className="rounded-xl bg-white/[0.07] border border-white/10 backdrop-blur px-3 py-2.5 sm:px-4 sm:py-3">
+              <p className={`text-lg sm:text-2xl font-black leading-tight ${s.cls}`}>{s.value}</p>
+              <p className="text-[10px] tracking-widest uppercase text-cream-300/80 font-bold mt-0.5">{s.label}</p>
+            </div>
+          ))}
+        </div>
+        <div className="relative z-10 mt-6 grid grid-cols-2 sm:flex gap-2 sm:gap-3">
+          <button onClick={share} className="eb-btn-gold py-3 px-3 sm:px-6 text-sm justify-center"><Share2 className="w-4 h-4" /> Share</button>
+          <Link href="/dashboard/study-plan" className="inline-flex items-center justify-center gap-1.5 rounded-xl font-semibold px-3 sm:px-6 py-3 text-sm border-2 border-white/30 text-white bg-white/5 backdrop-blur hover:bg-white/10 whitespace-nowrap">Study plan <ArrowRight className="w-4 h-4" /></Link>
         </div>
       </div>
 
@@ -106,9 +127,9 @@ export default function ResultsPage() {
       <RankSpectrum rank={rank} examType={test.examType} score={test.score} maxScore={maxScore} />
 
       {/* SECTION 3 — SECTION-WISE SCORECARD */}
-      <div className="eb-card p-7">
+      <div className="eb-card p-5 sm:p-7">
         <div className="relative z-10">
-          <h2 className="font-black text-2xl text-forest-950 mb-1">Section-wise scorecard</h2>
+          <h2 className="font-black text-xl sm:text-2xl text-forest-950 mb-1">Section-wise scorecard</h2>
           <p className="text-sm text-forest-700/70 mb-5">Detailed breakdown across every section of the test.</p>
           <div className="overflow-x-auto -mx-2 px-2">
             <table className="w-full text-sm">
@@ -141,9 +162,9 @@ export default function ResultsPage() {
       </div>
 
       {/* SECTION 4 — WEAK AREA HEATMAP (5 tiers) */}
-      <div className="eb-card p-7">
+      <div className="eb-card p-5 sm:p-7">
         <div className="relative z-10">
-          <h2 className="font-black text-2xl text-forest-950">Weak area heatmap</h2>
+          <h2 className="font-black text-xl sm:text-2xl text-forest-950">Weak area heatmap</h2>
           <p className="text-sm text-forest-700/70 mb-5">Topic-level performance. Sorted by worst performance first.</p>
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
             {sortedTopics.map((t) => (<TopicHeatCard key={t.topic} t={t} />))}
@@ -159,11 +180,11 @@ export default function ResultsPage() {
       </div>
 
       {/* SECTION 5 — AI PERFORMANCE ANALYSIS */}
-      <div className="eb-card-dark p-9 relative overflow-hidden">
+      <div className="eb-card-dark p-5 sm:p-9 relative overflow-hidden">
         <div className="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-gold-400/15 blur-3xl" />
         <div className="relative z-10">
           <div className="flex items-center gap-2 mb-2"><Sparkles className="w-5 h-5 text-gold-300" /><span className="text-[10px] tracking-widest text-gold-300 font-bold">AI PERFORMANCE ANALYSIS</span></div>
-          <h2 className="text-3xl lg:text-4xl font-black tracking-tight">Your personalised report</h2>
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight">Your personalised report</h2>
           {analysisLoading ? (
             <div className="mt-6 space-y-3">
               <Skeleton dark /><Skeleton dark /><Skeleton dark width="70%" />
@@ -172,7 +193,7 @@ export default function ResultsPage() {
             <div className="mt-6 grid lg:grid-cols-2 gap-6">
               <div>
                 <h3 className="text-gold-300 text-xs tracking-widest font-bold uppercase mb-2">Overall Assessment</h3>
-                <p className="text-cream-100 leading-relaxed">{analysis.overallAssessment}</p>
+                <p className="text-sm sm:text-base text-cream-100 leading-relaxed">{analysis.overallAssessment}</p>
                 <h3 className="mt-6 text-gold-300 text-xs tracking-widest font-bold uppercase mb-2">Your Strengths</h3>
                 <ul className="space-y-2">{(analysis.strongestSubjects || []).map((s, i) => (<li key={i} className="text-sm text-cream-100"><b className="text-white">{s.subject}:</b> {s.praise}</li>))}</ul>
                 <h3 className="mt-6 text-gold-300 text-xs tracking-widest font-bold uppercase mb-2">Areas to Improve</h3>
@@ -197,11 +218,11 @@ export default function ResultsPage() {
       <TrajectoryCard trajectory={trajectory} examLabel={examLabel} />
 
       {/* SECTION 6 — QUESTION BY QUESTION REVIEW */}
-      <div className="eb-card p-7">
+      <div className="eb-card p-5 sm:p-7">
         <div className="relative z-10">
           <div className="flex items-center justify-between mb-5 flex-wrap gap-3">
             <div>
-              <h2 className="font-black text-2xl text-forest-950">Question-by-question review</h2>
+              <h2 className="font-black text-xl sm:text-2xl text-forest-950">Question-by-question review</h2>
               <p className="text-sm text-forest-700/70">Bookmark important ones to revisit later.</p>
             </div>
             <div className="flex flex-wrap gap-1.5">
@@ -210,7 +231,7 @@ export default function ResultsPage() {
               ))}
             </div>
           </div>
-          <div className="space-y-4 max-h-[720px] overflow-y-auto pr-2 scrollbar-thin">
+          <div className="space-y-4 max-h-[75vh] sm:max-h-[720px] overflow-y-auto pr-1 sm:pr-2 scrollbar-thin">
             {filtered.map(r => {
               const bm = isBookmarked(test.id, r.idx)
               return (
@@ -226,8 +247,8 @@ export default function ResultsPage() {
                     </div>
                     <button onClick={() => { toggleBookmark(test.id, r.idx); setBookmarkTick(t => t + 1) }} className={`p-2 rounded-lg ${bm ? 'text-gold-600 bg-gold-50' : 'text-forest-700/40 hover:text-gold-600 hover:bg-cream-100'}`}>{bm ? <BookmarkCheck className="w-4 h-4" /> : <Bookmark className="w-4 h-4" />}</button>
                   </div>
-                  <p className="font-bold text-sm text-forest-950 leading-relaxed whitespace-pre-line">{r.question}</p>
-                  {r.image && <img src={r.image} alt="Question" className="mt-2 max-w-full rounded-lg border border-cream-300 bg-white" />}
+                  {!(r.imageFull && r.image) && <p className="font-bold text-sm text-forest-950 leading-relaxed whitespace-pre-line">{r.question}</p>}
+                  {r.image && <img src={r.image} alt={r.question || 'Question'} className="mt-2 w-full max-w-xl rounded-lg border border-cream-300 bg-white p-1.5" />}
                   {r.type === 'numerical' ? (
                     <div className="mt-3 grid sm:grid-cols-2 gap-2">
                       <div className="text-sm px-3 py-2 rounded-lg border-2 border-cream-300 bg-cream-50 text-forest-800"><b>Your answer:</b> {r.attempted ? r.studentAnswer : '—'}</div>
@@ -301,20 +322,20 @@ function RankSpectrum({ rank, examType, score, maxScore }) {
     banking: { top1k: '80+', top5k: '70+', top10k: '60+' },
   }[examType] || {}
   return (
-    <div className="eb-card p-7">
+    <div className="eb-card p-5 sm:p-7">
       <div className="relative z-10">
         <div className="flex items-center justify-between flex-wrap gap-3 mb-4">
           <div>
             <div className="eb-pill eb-pill-gold"><Trophy className="w-3 h-3" /> Expected Rank</div>
-            <h2 className="font-black text-3xl text-forest-950 mt-2">{rank.min.toLocaleString('en-IN')} — {rank.max.toLocaleString('en-IN')}</h2>
+            <h2 className="font-black text-2xl sm:text-3xl text-forest-950 mt-2">{rank.min.toLocaleString('en-IN')} — {rank.max.toLocaleString('en-IN')}</h2>
             <p className="text-sm text-forest-700/70 mt-1">out of {total.toLocaleString('en-IN')} candidates · <span className="font-bold text-gold-600">{rank.band}</span></p>
           </div>
-          <div className="text-right"><p className="text-[10px] tracking-widest text-forest-700/60 font-bold">YOUR SCORE</p><p className="font-black text-3xl text-forest-950">{score} / {maxScore}</p></div>
+          <div className="text-right"><p className="text-[10px] tracking-widest text-forest-700/60 font-bold">YOUR SCORE</p><p className="font-black text-2xl sm:text-3xl text-forest-950">{score} / {maxScore}</p></div>
         </div>
         {/* Spectrum bar */}
         <div className="mt-6">
           <div className="relative h-7 rounded-full overflow-hidden shadow-inner-soft" style={{ background: 'linear-gradient(90deg, #B91C1C 0%, #D97706 25%, #D4AF37 50%, #65A30D 75%, #1B4D35 100%)' }}>
-            <div className="absolute top-0 bottom-0" style={{ left: `calc(${pos}% - 2px)` }}>
+            <div className="absolute top-0 bottom-0" style={{ left: `calc(${Math.min(94, Math.max(6, pos))}% - 2px)` }}>
               <div className="w-1 h-full bg-white shadow-lg" />
               <div className="absolute -top-9 -translate-x-1/2 left-1/2 whitespace-nowrap bg-forest-900 text-gold-300 text-[10px] font-bold px-2 py-1 rounded shadow-card-soft">YOU</div>
               <div className="absolute -top-2 -translate-x-1/2 left-1/2 w-0 h-0 border-l-4 border-l-transparent border-r-4 border-r-transparent border-t-4 border-t-forest-900" />
@@ -325,7 +346,7 @@ function RankSpectrum({ rank, examType, score, maxScore }) {
           </div>
         </div>
         {/* Cutoff context */}
-        <div className="mt-6 grid grid-cols-3 gap-3">
+        <div className="mt-6 grid grid-cols-3 gap-2 sm:gap-3">
           <CutoffPill rank="Top 1,000" need={cutoffs.top1k || '—'} />
           <CutoffPill rank="Top 5,000" need={cutoffs.top5k || '—'} />
           <CutoffPill rank="Top 10,000" need={cutoffs.top10k || '—'} />
@@ -354,7 +375,7 @@ function TopicHeatCard({ t }) {
     <div className={`rounded-xl p-4 bg-gradient-to-br ${tier.bg} ${tier.text} shadow-card-soft`}>
       <p className="text-[9px] tracking-widest font-extrabold opacity-80">{tier.label}</p>
       <p className="font-extrabold text-sm mt-1 leading-tight">{t.topic}</p>
-      <p className="text-3xl font-black mt-2 leading-none">{t.pct}%</p>
+      <p className="text-2xl sm:text-3xl font-black mt-2 leading-none">{t.pct}%</p>
       <p className="text-[10px] mt-1 opacity-80">{t.correct} / {t.total} correct</p>
     </div>
   )
@@ -364,10 +385,10 @@ function TrajectoryCard({ trajectory, examLabel }) {
   if (!trajectory.length) return null
   if (trajectory.length === 1) {
     return (
-      <div className="eb-card p-7">
+      <div className="eb-card p-5 sm:p-7">
         <div className="relative z-10">
           <div className="eb-pill eb-pill-forest mb-2"><TrendingUp className="w-3 h-3" /> Improvement Trajectory</div>
-          <h2 className="font-black text-2xl text-forest-950">First {examLabel} test — baseline set!</h2>
+          <h2 className="font-black text-xl sm:text-2xl text-forest-950">First {examLabel} test — baseline set!</h2>
           <p className="text-forest-700/70 mt-2">Take your next test in 3 days to see your improvement graph.</p>
         </div>
       </div>
@@ -383,16 +404,16 @@ function TrajectoryCard({ trajectory, examLabel }) {
   const points = trajectory.map((p, i) => ({ x: padX + i * xStep, y: yScale(p.y), ...p }))
   const pathD = points.map((p, i) => `${i === 0 ? 'M' : 'L'} ${p.x} ${p.y}`).join(' ')
   return (
-    <div className="eb-card p-7">
+    <div className="eb-card p-5 sm:p-7">
       <div className="relative z-10">
         <div className="flex items-center justify-between flex-wrap gap-3 mb-4">
           <div>
             <div className="eb-pill eb-pill-forest mb-2"><TrendingUp className="w-3 h-3" /> Improvement Trajectory</div>
-            <h2 className="font-black text-2xl text-forest-950">Your scores over time</h2>
+            <h2 className="font-black text-xl sm:text-2xl text-forest-950">Your scores over time</h2>
           </div>
           <div className="text-right">
             <p className="text-[10px] tracking-widest text-forest-700/60 font-bold">SINCE FIRST TEST</p>
-            <p className={`text-2xl font-black ${delta >= 0 ? 'text-emerald-700' : 'text-rose-600'}`}>{delta >= 0 ? '+' : ''}{delta}%</p>
+            <p className={`text-xl sm:text-2xl font-black ${delta >= 0 ? 'text-emerald-700' : 'text-rose-600'}`}>{delta >= 0 ? '+' : ''}{delta}%</p>
           </div>
         </div>
         <div className="w-full overflow-x-auto">
@@ -412,18 +433,18 @@ function TrajectoryCard({ trajectory, examLabel }) {
 function ForecastPractice({ loading, questions, answers, onAnswer }) {
   const [idx, setIdx] = useState(0)
   if (loading) {
-    return <div className="eb-card p-7"><div className="relative z-10"><div className="flex items-center gap-2 text-forest-700/70"><Loader2 className="w-4 h-4 animate-spin" /> <span className="text-sm font-semibold">Making and checking practice questions… this can take a minute</span></div></div></div>
+    return <div className="eb-card p-5 sm:p-7"><div className="relative z-10"><div className="flex items-center gap-2 text-forest-700/70"><Loader2 className="w-4 h-4 animate-spin" /> <span className="text-sm font-semibold">Making and checking practice questions… this can take a minute</span></div></div></div>
   }
   if (!questions.length) return null
   const q = questions[idx]
   const ans = answers[idx]
   return (
-    <div className="eb-card p-7">
+    <div className="eb-card p-5 sm:p-7">
       <div className="relative z-10">
         <div className="flex items-center justify-between flex-wrap gap-3 mb-4">
           <div>
             <div className="eb-pill eb-pill-gold mb-2"><Flame className="w-3 h-3" /> Predicted Practice · AI-made</div>
-            <h2 className="font-black text-2xl text-forest-950">Practice for your weak areas</h2>
+            <h2 className="font-black text-xl sm:text-2xl text-forest-950">Practice for your weak areas</h2>
             <p className="text-sm text-forest-700/70">No timer. Answer instantly, see explanation, move on.</p>
           </div>
           <span className="eb-pill eb-pill-forest">{idx + 1} / {questions.length}</span>
@@ -470,11 +491,11 @@ function UnacademyCard({ worst, score, maxScore, pct, examType, examLabel, userI
     try { fetch('/api/conversions/log', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ userId, examType, score, maxScore, pct, weakTopic: top?.topic, courseName: c.course, when: Date.now() }) }) } catch {}
   }
   return (
-    <div className="eb-card p-7 bg-gradient-to-br from-gold-100 via-gold-50 to-cream-100 border-gold-300">
+    <div className="eb-card p-5 sm:p-7 bg-gradient-to-br from-gold-100 via-gold-50 to-cream-100 border-gold-300">
       <div className="relative z-10 grid lg:grid-cols-[1fr_auto] gap-6 items-center">
         <div>
           <div className="eb-pill eb-pill-gold mb-2"><Award className="w-3 h-3" /> Unacademy partner</div>
-          <h2 className="font-black text-2xl lg:text-3xl text-forest-950 leading-tight">
+          <h2 className="font-black text-xl sm:text-2xl lg:text-3xl text-forest-950 leading-tight">
             Your <span className="text-rose-600">{top?.topic || 'weak topic'}</span> score was <span className="text-rose-600">{top?.pct || 0}%</span>.
           </h2>
           <p className="mt-2 text-forest-800/80"><b>{c.course}</b> by <b>{c.educator}</b> covers exactly this. Students who joined after similar {examLabel} scores improved by an average of <b className="text-gold-700">23 points in 60 days</b>.</p>
@@ -485,7 +506,7 @@ function UnacademyCard({ worst, score, maxScore, pct, examType, examLabel, userI
             <li className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-700" />Doubts in &lt; 5 min</li>
           </ul>
         </div>
-        <a href={affiliate} target="_blank" rel="noopener noreferrer" onClick={logClick} className="eb-btn-gold text-base px-8 py-5 whitespace-nowrap">Start free trial <ArrowRight className="w-4 h-4" /></a>
+        <a href={affiliate} target="_blank" rel="noopener noreferrer" onClick={logClick} className="eb-btn-gold text-sm sm:text-base px-6 sm:px-8 py-4 sm:py-5 whitespace-nowrap">Start free trial <ArrowRight className="w-4 h-4" /></a>
       </div>
     </div>
   )

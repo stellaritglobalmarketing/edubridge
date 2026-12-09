@@ -17,7 +17,9 @@
   "topic": "Thermodynamics",
   "source": "NEET 2018 (official paper)",
   "verified": false,
-  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key",
+  "image": "/papers/img/neet-2018/q1.png",
+  "imageFull": true
  },
  {
   "id": "neet-2018-2",
@@ -137,7 +139,9 @@
   "topic": "Current Electricity",
   "source": "NEET 2018 (official paper)",
   "verified": false,
-  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key",
+  "image": "/papers/img/neet-2018/q7.png",
+  "imageFull": true
  },
  {
   "id": "neet-2018-8",
@@ -157,7 +161,9 @@
   "topic": "Wave Optics",
   "source": "NEET 2018 (official paper)",
   "verified": false,
-  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key",
+  "image": "/papers/img/neet-2018/q8.png",
+  "imageFull": true
  },
  {
   "id": "neet-2018-9",
@@ -237,7 +243,9 @@
   "topic": "Dual Nature of Matter",
   "source": "NEET 2018 (official paper)",
   "verified": false,
-  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key",
+  "image": "/papers/img/neet-2018/q12.png",
+  "imageFull": true
  },
  {
   "id": "neet-2018-13",
@@ -337,7 +345,9 @@
   "topic": "Semiconductor Electronics",
   "source": "NEET 2018 (official paper)",
   "verified": false,
-  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key",
+  "image": "/papers/img/neet-2018/q17.png",
+  "imageFull": true
  },
  {
   "id": "neet-2018-18",
@@ -597,7 +607,9 @@
   "topic": "Work, Energy and Power",
   "source": "NEET 2018 (official paper)",
   "verified": false,
-  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key",
+  "image": "/papers/img/neet-2018/q30.png",
+  "imageFull": true
  },
  {
   "id": "neet-2018-31",
@@ -697,7 +709,9 @@
   "topic": "Laws of Motion",
   "source": "NEET 2018 (official paper)",
   "verified": false,
-  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key",
+  "image": "/papers/img/neet-2018/q35.png",
+  "imageFull": true
  },
  {
   "id": "neet-2018-36",
@@ -777,7 +791,9 @@
   "topic": "Gravitation",
   "source": "NEET 2018 (official paper)",
   "verified": false,
-  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key",
+  "image": "/papers/img/neet-2018/q39.png",
+  "imageFull": true
  },
  {
   "id": "neet-2018-40",
@@ -1037,7 +1053,9 @@
   "topic": "Alcohols, Phenols and Ethers",
   "source": "NEET 2018 (official paper)",
   "verified": false,
-  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key",
+  "image": "/papers/img/neet-2018/q52.png",
+  "imageFull": true
  },
  {
   "id": "neet-2018-53",
@@ -1277,7 +1295,9 @@
   "topic": "Organic Chemistry – Basic Principles",
   "source": "NEET 2018 (official paper)",
   "verified": false,
-  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key",
+  "image": "/papers/img/neet-2018/q64.png",
+  "imageFull": true
  },
  {
   "id": "neet-2018-65",
@@ -1317,7 +1337,9 @@
   "topic": "Alcohols, Phenols and Ethers",
   "source": "NEET 2018 (official paper)",
   "verified": false,
-  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key",
+  "image": "/papers/img/neet-2018/q66.png",
+  "imageFull": true
  },
  {
   "id": "neet-2018-67",
@@ -1357,7 +1379,9 @@
   "topic": "Aldehydes, Ketones and Carboxylic Acids",
   "source": "NEET 2018 (official paper)",
   "verified": false,
-  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key",
+  "image": "/papers/img/neet-2018/q68.png",
+  "imageFull": true
  },
  {
   "id": "neet-2018-69",
@@ -1797,7 +1821,9 @@
   "topic": "Structure of Atom",
   "source": "NEET 2018 (official paper)",
   "verified": false,
-  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key",
+  "image": "/papers/img/neet-2018/q90.png",
+  "imageFull": true
  },
  {
   "id": "neet-2018-91",
@@ -2357,7 +2383,9 @@
   "topic": "Biological Classification",
   "source": "NEET 2018 (official paper)",
   "verified": false,
-  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key",
+  "image": "/papers/img/neet-2018/q118.png",
+  "imageFull": true
  },
  {
   "id": "neet-2018-119",
@@ -2877,7 +2905,9 @@
   "topic": "Human Reproduction",
   "source": "NEET 2018 (official paper)",
   "verified": false,
-  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key"
+  "answerKeySource": "Solved question-by-question while importing (CBSE booklet code AA); the circulated AA key does not match this booklet, so not yet checked against an official key",
+  "image": "/papers/img/neet-2018/q144.png",
+  "imageFull": true
  },
  {
   "id": "neet-2018-145",

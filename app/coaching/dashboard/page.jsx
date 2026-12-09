@@ -67,7 +67,7 @@ export default function CoachingDashboard() {
       <main className="container mx-auto px-4 py-8 space-y-7">
         <div>
           <div className="eb-pill eb-pill-gold mb-3"><Sparkles className="w-3 h-3" /> Live lead intelligence</div>
-          <h1 className="text-4xl font-black tracking-tight text-forest-950">{examType.toUpperCase()} pipeline</h1>
+          <h1 className="text-3xl sm:text-4xl font-black tracking-tight text-forest-950">{examType.toUpperCase()} pipeline</h1>
           <p className="text-forest-700/70 mt-1">Students preparing for {examType.toUpperCase()} on EduBridge, scored by coaching-readiness.</p>
         </div>
 
@@ -84,7 +84,7 @@ export default function CoachingDashboard() {
 
             {/* Funnel + Intent distribution */}
             <div className="grid lg:grid-cols-3 gap-5">
-              <div className="eb-card p-7 lg:col-span-2">
+              <div className="eb-card p-5 sm:p-7 lg:col-span-2">
                 <div className="relative z-10">
                   <h3 className="font-black text-xl text-forest-950">Conversion funnel</h3>
                   <p className="text-sm text-forest-700/70">7-day rolling. Click each stage for student list.</p>
@@ -101,7 +101,7 @@ export default function CoachingDashboard() {
                   </div>
                 </div>
               </div>
-              <div className="eb-card p-7">
+              <div className="eb-card p-5 sm:p-7">
                 <div className="relative z-10">
                   <h3 className="font-black text-xl text-forest-950">Intent distribution</h3>
                   <div className="mt-5 space-y-3">
@@ -124,7 +124,7 @@ export default function CoachingDashboard() {
 
             {/* Aggregated weak areas + daily registrations */}
             <div className="grid lg:grid-cols-2 gap-5">
-              <div className="eb-card p-7">
+              <div className="eb-card p-5 sm:p-7">
                 <div className="relative z-10">
                   <h3 className="font-black text-xl text-forest-950">Most struggled topics across {examType.toUpperCase()}</h3>
                   <p className="text-sm text-forest-700/70">These are your highest-conversion course angles.</p>
@@ -142,7 +142,7 @@ export default function CoachingDashboard() {
                   </div>
                 </div>
               </div>
-              <div className="eb-card p-7">
+              <div className="eb-card p-5 sm:p-7">
                 <div className="relative z-10">
                   <h3 className="font-black text-xl text-forest-950">Daily new registrations</h3>
                   <p className="text-sm text-forest-700/70">Last 14 days.</p>
@@ -159,7 +159,7 @@ export default function CoachingDashboard() {
             </div>
 
             {/* Lead table */}
-            <div className="eb-card p-7">
+            <div className="eb-card p-5 sm:p-7">
               <div className="relative z-10">
                 <div className="flex items-center justify-between flex-wrap gap-3 mb-5">
                   <div>

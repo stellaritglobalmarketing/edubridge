@@ -9,7 +9,7 @@ export default function ReasonSummary({ review }) {
   return (
     <div className="eb-card p-5 sm:p-7">
       <div className="relative z-10">
-        <h2 className="font-black text-2xl text-forest-950">{t('Why you lost marks')}</h2>
+        <h2 className="font-black text-xl sm:text-2xl text-forest-950">{t('Why you lost marks')}</h2>
         <p className="text-sm text-forest-700/70 mb-4">{t('These reasons are estimates based on your time and answers.')}</p>
         {!total && <p className="font-semibold text-forest-800">{t('No mistakes in this test.')}</p>}
         <div className="space-y-4">

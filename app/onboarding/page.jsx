@@ -89,7 +89,7 @@ export default function OnboardingPage() {
           <span className="font-bold tracking-tight">EduBridge India</span>
         </div>
       </header>
-      <div className="container mx-auto px-4 py-10 max-w-2xl">
+      <div className="container mx-auto px-4 py-6 sm:py-10 max-w-2xl">
         <div className="mb-6">
           <div className="flex justify-between text-xs text-slate-500 mb-2">
             <span>Question {step + 1} of {QUESTIONS.length}</span>
@@ -98,8 +98,8 @@ export default function OnboardingPage() {
           <Progress value={((step + 1) / QUESTIONS.length) * 100} />
         </div>
         <Card className="border-slate-200 shadow-sm">
-          <CardContent className="p-8">
-            <h2 className="text-2xl font-bold">{cur.q}</h2>
+          <CardContent className="p-5 sm:p-8">
+            <h2 className="text-xl sm:text-2xl font-bold">{cur.q}</h2>
             <div className="mt-6">
               {cur.type === 'text' && <Input autoFocus value={data[cur.key] || ''} onChange={e => setVal(e.target.value)} onKeyDown={e => e.key === 'Enter' && next()} placeholder={cur.placeholder} className="h-12 text-base" />}
               {cur.type === 'number' && <Input autoFocus type="number" value={data[cur.key] || ''} onChange={e => setVal(e.target.value === '' ? '' : Number(e.target.value))} onKeyDown={e => e.key === 'Enter' && next()} min={cur.min} max={cur.max} placeholder={cur.placeholder} className="h-12 text-base" />}

@@ -45,7 +45,7 @@ export default function CoachingLogin() {
       </header>
 
       <div className="relative z-10 flex items-center justify-center px-4 py-12">
-        <div className="w-full max-w-md eb-card p-8">
+        <div className="w-full max-w-md eb-card p-5 sm:p-8">
           <div className="relative z-10">
             <div className="flex justify-center mb-6">
               <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-gold-300 to-gold-500 flex items-center justify-center shadow-gold-glow"><Shield className="w-7 h-7 text-forest-900" /></div>

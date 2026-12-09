@@ -89,20 +89,20 @@ export default function DoubtSolverPage() {
       <div className="flex items-end justify-between flex-wrap gap-3">
         <div>
           <div className="eb-pill eb-pill-gold mb-2"><Sparkles className="w-3 h-3" /> AI Doubt Solver</div>
-          <h1 className="text-4xl font-black tracking-tight text-forest-950">Ask anything. Get a {examLabel}-grade answer.</h1>
+          <h1 className="text-3xl sm:text-4xl font-black tracking-tight text-forest-950">Ask anything. Get a {examLabel}-grade answer.</h1>
           <p className="text-forest-700/70 mt-1">Powered by Gemini. Topics you ask about are tracked to spot your weak areas automatically.</p>
         </div>
       </div>
 
       {/* Daily Question of the Day */}
-      <div className="eb-card-dark p-7 lg:p-9 relative overflow-hidden">
+      <div className="eb-card-dark p-5 sm:p-7 lg:p-9 relative overflow-hidden">
         <div className="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-gold-400/15 blur-3xl" />
         <div className="relative z-10">
           <div className="flex items-center justify-between flex-wrap gap-3">
             <div className="eb-pill" style={{ background: 'rgba(212,175,55,0.18)', color: '#E2BD3F', border: '1px solid rgba(212,175,55,0.4)' }}><Flame className="w-3 h-3" /> Question of the Day</div>
             <p className="text-[10px] tracking-widest text-gold-300 font-bold">{qotd?.date || 'TODAY'} · {examLabel.toUpperCase()}</p>
           </div>
-          <h2 className="font-black text-2xl text-white mt-3">One high-probability {examLabel.split(' ')[0]} question. Every morning.</h2>
+          <h2 className="font-black text-xl sm:text-2xl text-white mt-3">One high-probability {examLabel.split(' ')[0]} question. Every morning.</h2>
           {qotdLoading ? (
             <p className="mt-5 text-cream-200"><Loader2 className="w-4 h-4 inline animate-spin mr-2" /> Fetching today’s question…</p>
           ) : qotd?.question ? (
@@ -163,7 +163,7 @@ export default function DoubtSolverPage() {
       )}
 
       {/* Chat */}
-      <div className="eb-card p-7">
+      <div className="eb-card p-5 sm:p-7">
         <div className="relative z-10">
           <div className="flex items-center gap-2 mb-4">
             <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-forest-700 to-forest-950 flex items-center justify-center"><MessageCircle className="w-4 h-4 text-gold-300" /></div>
@@ -172,7 +172,7 @@ export default function DoubtSolverPage() {
               <p className="text-xs text-forest-700/60">Powered by Gemini · 24×7</p>
             </div>
           </div>
-          <div className="space-y-3 max-h-[480px] overflow-y-auto pr-1 scrollbar-thin">
+          <div className="space-y-3 max-h-[60vh] sm:max-h-[480px] overflow-y-auto pr-1 scrollbar-thin">
             {history.length === 0 && (
               <div className="text-center py-10 text-forest-700/50">
                 <Brain className="w-12 h-12 mx-auto opacity-30" />
@@ -205,8 +205,8 @@ export default function DoubtSolverPage() {
           </div>
 
           <div className="mt-4 flex gap-2">
-            <input value={draft} onChange={e => setDraft(e.target.value)} onKeyDown={e => { if (e.key === 'Enter') ask() }} placeholder={`Ask your ${examLabel.split(' ')[0]} doubt — e.g. “Explain GST”`} className="flex-1 h-12 px-4 rounded-xl border-2 border-cream-300 bg-white/80 text-sm font-semibold text-forest-900 focus:outline-none focus:border-forest-600" />
-            <button onClick={ask} disabled={thinking} className="eb-btn-primary py-2.5 px-5 disabled:opacity-40"><Send className="w-4 h-4" /> Send</button>
+            <input value={draft} onChange={e => setDraft(e.target.value)} onKeyDown={e => { if (e.key === 'Enter') ask() }} placeholder={`Ask your ${examLabel.split(' ')[0]} doubt — e.g. “Explain GST”`} className="flex-1 min-w-0 h-12 px-3 sm:px-4 rounded-xl border-2 border-cream-300 bg-white/80 text-sm font-semibold text-forest-900 focus:outline-none focus:border-forest-600" />
+            <button onClick={ask} disabled={thinking} className="eb-btn-primary py-2.5 px-4 sm:px-5 flex-shrink-0 disabled:opacity-40" aria-label="Send"><Send className="w-4 h-4" /> <span className="hidden sm:inline">Send</span></button>
           </div>
         </div>
       </div>
@@ -218,7 +218,7 @@ export default function DoubtSolverPage() {
             <p className="font-extrabold text-forest-950">Asking 5+ doubts on the same topic?</p>
             <p className="text-sm text-forest-700/70">A live teacher closes this loop in 15 minutes. AI takes you 70% of the way — coaching does the rest.</p>
           </div>
-          <a href="/dashboard/unacademy" className="eb-btn-gold py-2.5 px-5 text-sm">See coaching options <ArrowRight className="w-4 h-4" /></a>
+          <a href="/dashboard/unacademy" className="eb-btn-gold py-2.5 px-5 text-sm w-full sm:w-auto justify-center">See coaching options <ArrowRight className="w-4 h-4" /></a>
         </div>
       </div>
     </div>

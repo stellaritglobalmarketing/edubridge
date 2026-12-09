@@ -5,8 +5,9 @@ import { useLang } from '@/lib/i18n'
 import { useRouter, useParams } from 'next/navigation'
 import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle, AlertDialogTrigger } from '@/components/ui/alert-dialog'
 import { toast } from 'sonner'
-import { Clock, ChevronLeft, ChevronRight, Flag, Loader2, AlertCircle, Sparkles, CheckCircle2, Brain } from 'lucide-react'
-import { getUser, saveTest, getSeenTopics, addSeenTopics, EXAM_LABELS } from '@/lib/userStore'
+import { Clock, ChevronLeft, ChevronRight, Flag, Loader2, AlertCircle, Sparkles, CheckCircle2, Brain, PenLine } from 'lucide-react'
+import RoughPaper from '@/components/RoughPaper'
+import { getUser, getTests, saveTest, getSeenTopics, addSeenTopics, EXAM_LABELS } from '@/lib/userStore'
 
 const MOTIVATION = [
   '"Success is the sum of small efforts repeated day in and day out."',
@@ -225,6 +226,7 @@ export default function MockTestRunner() {
   const [secondsLeft, setSecondsLeft] = useState(7200)
   const [submitting, setSubmitting] = useState(false)
   const [numericalInput, setNumericalInput] = useState('')
+  const [roughOpen, setRoughOpen] = useState(false)
   const [paletteOpen, setPaletteOpen] = useState(false)
   const [loadingIndices, setLoadingIndices] = useState(() => new Set())
 
@@ -276,6 +278,7 @@ const flushTime = () => {
           recentTypes: recentTypesRef.current,
           pyqSeed: test.pyqSeed || null,
           pyqYear: test.pyqYear || null,
+          testIndex: test.testIndex || 0,
           timeSpentOnPrevious: Math.floor((Date.now() - questionStartTimeRef.current) / 1000),
           answerChanges: [],
         }),
@@ -315,7 +318,7 @@ const flushTime = () => {
         const res = await fetch('/api/test/start', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ examType, userId: u?.uid, year: new URLSearchParams(window.location.search).get('year') }),
+          body: JSON.stringify({ examType, userId: u?.uid, year: new URLSearchParams(window.location.search).get('year'), localTestCount: getTests().filter(t => t.examType === examType).length }),
         })
         if (!res.ok) throw new Error('start failed')
         const data = await res.json()
@@ -476,7 +479,7 @@ const flushTime = () => {
     return (
       <div className="-mt-8 -mx-4 min-h-[calc(100vh-4rem)] flex items-center justify-center px-4 py-10">
         <div className="w-full max-w-2xl">
-          <div className="eb-card-dark p-9 lg:p-12 relative overflow-hidden">
+          <div className="eb-card-dark p-5 sm:p-9 lg:p-12 relative overflow-hidden">
             <div className="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-gold-400/20 blur-3xl" />
             <div className="relative z-10">
               <div className="eb-pill mb-3" style={{ background: 'rgba(212,175,55,0.18)', color: '#E2BD3F', border: '1px solid rgba(212,175,55,0.4)' }}>
@@ -578,7 +581,7 @@ const flushTime = () => {
   }
 
   return (
-    <div className="-mt-8 -mx-4">
+    <div className="-mt-5 sm:-mt-8 -mx-4">
       {/* Mobile palette FAB */}
       <button
         onClick={() => setPaletteOpen(true)}
@@ -605,25 +608,30 @@ const flushTime = () => {
 
       {/* Top bar */}
       <div className="sticky top-16 z-20 backdrop-blur-xl bg-cream-100/80 border-b border-cream-300">
-        <div className="container mx-auto px-4 py-3 flex items-center gap-4 flex-wrap">
-          <div className="min-w-[140px]">
+        <div className="container mx-auto px-3 sm:px-4 py-2.5 sm:py-3 flex items-center gap-2 sm:gap-4 flex-wrap">
+          <div className="order-1 flex-1 sm:flex-none min-w-0 sm:min-w-[140px]">
             <p className="text-[10px] tracking-widest text-forest-700/60 font-bold">MOCK TEST</p>
-            <p className="font-extrabold text-sm text-forest-950">{test.examName || EXAM_LABELS[examType]}</p>
+            <p className="font-extrabold text-sm text-forest-950 truncate">{test.examName || EXAM_LABELS[examType]}</p>
           </div>
-          <div className="flex-1 flex gap-1 overflow-x-auto scrollbar-thin -mx-2 px-2">
+          <div className="order-3 sm:order-2 w-full sm:w-auto sm:flex-1 min-w-0 flex gap-1 overflow-x-auto scrollbar-thin -mx-1 px-1 pb-0.5">
             {sectionRanges.map((s, i) => (
               <button key={s.id} onClick={() => { setActiveSection(i); goToIdx(s.start) }}
-                className={`px-3 py-2 rounded-lg text-xs font-bold whitespace-nowrap transition border-2 ${i === activeSection ? 'bg-gradient-to-br from-forest-700 to-forest-950 text-gold-300 border-forest-800 shadow-card-soft' : 'bg-white/60 border-cream-300 text-forest-800 hover:border-gold-400'}`}>
+                className={`flex-shrink-0 px-3 py-1.5 sm:py-2 rounded-lg text-xs font-bold whitespace-nowrap transition border-2 ${i === activeSection ? 'bg-gradient-to-br from-forest-700 to-forest-950 text-gold-300 border-forest-800 shadow-card-soft' : 'bg-white/60 border-cream-300 text-forest-800 hover:border-gold-400'}`}>
                 {s.name}
                 {s.optional && <span className="ml-1.5 text-[9px] tracking-widest opacity-80">OPT</span>}
               </button>
             ))}
           </div>
-          <div className={`flex items-center gap-2 px-5 py-2.5 rounded-xl font-extrabold text-lg shadow-card-soft ${timeLow ? 'bg-gradient-to-br from-rose-500 to-red-600 text-white animate-pulse-soft' : 'bg-gradient-to-br from-forest-700 to-forest-900 text-gold-300'}`}>
-            <Clock className="w-5 h-5" /> {String(mm).padStart(2, '0')}:{String(ss).padStart(2, '0')}
+          <div className="order-2 sm:order-3 flex items-center gap-1.5 sm:gap-2 flex-shrink-0">
+          <div className={`flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-5 py-2 sm:py-2.5 rounded-xl font-extrabold text-sm sm:text-lg tabular-nums shadow-card-soft ${timeLow ? 'bg-gradient-to-br from-rose-500 to-red-600 text-white animate-pulse-soft' : 'bg-gradient-to-br from-forest-700 to-forest-900 text-gold-300'}`}>
+            <Clock className="w-4 h-4 sm:w-5 sm:h-5" /> {String(mm).padStart(2, '0')}:{String(ss).padStart(2, '0')}
           </div>
+          <button onClick={() => setRoughOpen(true)} className="inline-flex items-center gap-1.5 py-2 sm:py-2.5 px-2.5 sm:px-4 text-sm font-semibold rounded-xl border-2 border-cream-300 bg-white text-forest-800 hover:border-forest-500" title="Open rough paper">
+            <PenLine className="w-4 h-4" /> <span className="hidden sm:inline">Rough Paper</span>
+          </button>
+          <RoughPaper open={roughOpen} onClose={() => setRoughOpen(false)} />
           <AlertDialog>
-            <AlertDialogTrigger asChild><button className="eb-btn-gold py-2.5 px-5 text-sm">Submit Test</button></AlertDialogTrigger>
+            <AlertDialogTrigger asChild><button className="eb-btn-gold py-2 sm:py-2.5 px-3 sm:px-5 text-xs sm:text-sm whitespace-nowrap">Submit</button></AlertDialogTrigger>
             <AlertDialogContent>
               <AlertDialogHeader>
                 <AlertDialogTitle>Submit your test?</AlertDialogTitle>
@@ -638,12 +646,13 @@ const flushTime = () => {
               </AlertDialogFooter>
             </AlertDialogContent>
           </AlertDialog>
+          </div>
         </div>
       </div>
 
-      <div className="container mx-auto px-4 py-6 grid lg:grid-cols-[1fr_320px] gap-6">
+      <div className="container mx-auto px-3 sm:px-4 py-4 sm:py-6 pb-24 lg:pb-6 grid lg:grid-cols-[1fr_320px] gap-6">
         {/* Question card */}
-        <div className="eb-card p-7 lg:p-9">
+        <div className="eb-card p-4 sm:p-7 lg:p-9 min-w-0">
           <div className="relative z-10">
             <div className="flex items-center justify-between mb-5 flex-wrap gap-2">
               <div className="flex items-center gap-2 flex-wrap">
@@ -668,10 +677,20 @@ const flushTime = () => {
             ) : (
               <>
                 {/* Smart question renderer — handles Match List, Statement, and plain MCQ */}
-                {cur.isPYQ && cur.sectionId
-                  ? <p className="text-lg lg:text-xl font-semibold text-forest-950 leading-relaxed whitespace-pre-line">{renderUnderlines(cur.question)}</p>
-                  : <QuestionText text={cur.question} />}
-                {cur.image && <img src={cur.image} alt="Figure for this question" className="mt-4 max-w-full rounded-lg border border-cream-300 bg-white" />}
+                {cur.imageFull && cur.image ? (
+                  // Question cut straight from the official paper (text + diagram, exactly as printed)
+                  <figure>
+                    <img src={cur.image} alt={cur.question} className="w-full max-w-2xl rounded-lg border border-cream-300 bg-white p-2" />
+                    <figcaption className="sr-only">{cur.question}</figcaption>
+                  </figure>
+                ) : (
+                  <>
+                    {cur.isPYQ && cur.sectionId
+                      ? <p className="text-base sm:text-lg lg:text-xl font-semibold text-forest-950 leading-relaxed whitespace-pre-line break-words">{renderUnderlines(cur.question)}</p>
+                      : <QuestionText text={cur.question} />}
+                    {cur.image && <img src={cur.image} alt="Figure for this question" className="mt-4 max-w-full rounded-lg border border-cream-300 bg-white" />}
+                  </>
+                )}
 
                 {cur.type === 'numerical' ? (
                   <div className="mt-7">
@@ -693,16 +712,16 @@ const flushTime = () => {
                     />
                   </div>
                 ) : (
-                  <div className="mt-7 space-y-3">
+                  <div className="mt-5 sm:mt-7 space-y-2.5 sm:space-y-3">
                     {cur.options?.map((opt, i) => {
                       const active = answers[idx] === i
                       return (
                         <button key={i} onClick={() => setAnswer(i)}
-                          className={`w-full text-left p-4 rounded-xl border-2 transition-all flex gap-4 items-start font-medium hover:scale-[1.01] ${active ? 'border-forest-700 bg-gradient-to-br from-forest-50 to-cream-100 shadow-card-soft' : 'border-cream-300 bg-white/70 hover:border-gold-400'}`}>
+                          className={`w-full text-left p-3 sm:p-4 rounded-xl border-2 transition-all flex gap-3 sm:gap-4 items-start font-medium hover:scale-[1.01] ${active ? 'border-forest-700 bg-gradient-to-br from-forest-50 to-cream-100 shadow-card-soft' : 'border-cream-300 bg-white/70 hover:border-gold-400'}`}>
                           <div className={`w-9 h-9 rounded-xl flex items-center justify-center text-sm font-extrabold flex-shrink-0 transition ${active ? 'bg-gradient-to-br from-forest-700 to-forest-950 text-gold-300 shadow-card-soft' : 'bg-cream-200 text-forest-800'}`}>
                             {String.fromCharCode(65 + i)}
                           </div>
-                          <span className="text-forest-900 leading-relaxed pt-1">{opt}{cur.optionImages?.[i] && <img src={cur.optionImages[i]} alt={`Option ${String.fromCharCode(65 + i)}`} className="mt-2 max-h-40 rounded border border-cream-300 bg-white" />}</span>
+                          <span className="text-forest-900 leading-relaxed pt-1 min-w-0 break-words">{opt}{cur.optionImages?.[i] && <img src={cur.optionImages[i]} alt={`Option ${String.fromCharCode(65 + i)}`} className="mt-2 max-h-40 rounded border border-cream-300 bg-white" />}</span>
                         </button>
                       )
                     })}
@@ -711,11 +730,11 @@ const flushTime = () => {
               </>
             )}
 
-            <div className="mt-9 flex items-center justify-between gap-3 flex-wrap">
-              <button onClick={() => goToIdx(idx - 1)} disabled={idx === 0} className="eb-btn-outline py-2.5 px-5 text-sm disabled:opacity-40">
+            <div className="mt-7 sm:mt-9 grid grid-cols-2 sm:flex sm:items-center sm:justify-between gap-2 sm:gap-3">
+              <button onClick={() => goToIdx(idx - 1)} disabled={idx === 0} className="eb-btn-outline py-2.5 px-4 sm:px-5 text-sm disabled:opacity-40 order-2 sm:order-none">
                 <ChevronLeft className="w-4 h-4" /> Previous
               </button>
-              <div className="flex gap-2">
+              <div className="col-span-2 order-1 sm:order-none flex gap-2 justify-center">
                 <button onClick={() => setMarked(m => ({ ...m, [idx]: !m[idx] }))}
                   className={`inline-flex items-center justify-center gap-2 rounded-xl font-semibold px-5 py-2.5 text-sm transition border-2 ${marked[idx] ? 'bg-gradient-to-br from-purple-500 to-purple-700 text-white border-purple-700' : 'border-cream-400 bg-white/60 text-forest-800 hover:border-purple-400'}`}>
                   <Flag className="w-4 h-4" /> {tr(marked[idx] ? 'Marked' : 'Mark for Review')}
@@ -724,7 +743,7 @@ const flushTime = () => {
                   <button onClick={clearAnswer} className="text-sm text-forest-700/70 hover:text-rose-600 font-semibold px-3">{tr('Clear')}</button>
                 )}
               </div>
-              <button onClick={saveAndNext} className="eb-btn-primary py-2.5 px-5 text-sm">
+              <button onClick={saveAndNext} className="eb-btn-primary py-2.5 px-4 sm:px-5 text-sm order-3 sm:order-none">
                 Save & Next <ChevronRight className="w-4 h-4" />
               </button>
             </div>
