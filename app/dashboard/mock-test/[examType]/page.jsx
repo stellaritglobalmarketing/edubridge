@@ -1,4 +1,5 @@
 'use client'
+import PaperQuestion, { Inline } from '@/components/PaperQuestion'
 
 import { useEffect, useState, useCallback, useMemo, useRef } from 'react'
 import { useLang } from '@/lib/i18n'
@@ -580,20 +581,14 @@ const flushTime = () => {
     goToIdx(idx + 1)
   }
 
-  return (
-    <div className="-mt-5 sm:-mt-8 -mx-4">
-      {/* Mobile palette FAB */}
-      <button
-        onClick={() => setPaletteOpen(true)}
-        className={`lg:hidden fixed bottom-4 right-4 z-40 rounded-full px-4 py-3 shadow-2xl font-bold text-sm flex items-center gap-2 bg-gradient-to-br from-forest-700 to-forest-950 text-gold-300 ${paletteOpen ? 'hidden' : ''}`}
-      >
-        <Brain className="w-4 h-4" /> Palette <span className="text-[10px] opacity-80">Q{idx + 1}/{totalQuestions}</span>
-      </button>
-      {paletteOpen && <div className="lg:hidden fixed inset-0 bg-forest-950/60 backdrop-blur-sm z-30" onClick={() => setPaletteOpen(false)} />}
+  const answeredCount = Object.keys(answers).filter(k => answers[k] !== '').length
+  const letter = (i) => String.fromCharCode(65 + i)
 
+  return (
+    <div className="fixed inset-0 z-40 flex flex-col bg-cream-50">
       {/* Mid-test motivator */}
       {midBanner && (
-        <div className="fixed top-20 left-1/2 -translate-x-1/2 z-40 w-[92%] max-w-xl">
+        <div className="fixed top-20 left-1/2 -translate-x-1/2 z-[48] w-[92%] max-w-xl">
           <div className={`rounded-2xl p-4 shadow-2xl border-2 backdrop-blur ${midBanner.tone === 'forest' ? 'border-forest-500 bg-gradient-to-br from-forest-700 to-forest-950 text-cream-50' : midBanner.tone === 'gold' ? 'border-gold-400 bg-gradient-to-br from-gold-300 to-gold-500 text-forest-900' : 'border-rose-500 bg-gradient-to-br from-rose-500 to-rose-700 text-white'}`}>
             <div className="flex items-start gap-3">
               <div className="w-9 h-9 rounded-xl bg-white/15 flex items-center justify-center flex-shrink-0"><Flag className="w-4 h-4" /></div>
@@ -606,186 +601,198 @@ const flushTime = () => {
         </div>
       )}
 
-      {/* Top bar */}
-      <div className="sticky top-16 z-20 backdrop-blur-xl bg-cream-100/80 border-b border-cream-300">
-        <div className="container mx-auto px-3 sm:px-4 py-2.5 sm:py-3 flex items-center gap-2 sm:gap-4 flex-wrap">
-          <div className="order-1 flex-1 sm:flex-none min-w-0 sm:min-w-[140px]">
-            <p className="text-[10px] tracking-widest text-forest-700/60 font-bold">MOCK TEST</p>
-            <p className="font-extrabold text-sm text-forest-950 truncate">{test.examName || EXAM_LABELS[examType]}</p>
+      {/* ── Top bar ── */}
+      <header className="flex-shrink-0 bg-gradient-to-r from-forest-700 via-forest-800 to-forest-950 text-white shadow-card-soft">
+        <div className="max-w-7xl mx-auto px-3 sm:px-6 h-16 sm:h-[72px] grid grid-cols-[1fr_auto_1fr] items-center gap-2">
+          <div className="min-w-0">
+            <p className="font-extrabold text-sm sm:text-base leading-tight truncate">{curSection?.name}</p>
+            <div className="relative inline-flex items-center mt-0.5">
+              <select
+                value={activeSection}
+                onChange={e => { const i = Number(e.target.value); setActiveSection(i); goToIdx(sectionRanges[i].start) }}
+                className="appearance-none bg-transparent text-cream-300/80 text-[11px] sm:text-sm font-semibold pr-5 cursor-pointer focus:outline-none max-w-[42vw] truncate"
+                aria-label="Switch section"
+              >
+                {sectionRanges.map((s, i) => <option key={s.id} value={i} className="text-forest-950">{s.name}{s.optional ? ' (optional)' : ''}</option>)}
+              </select>
+              <ChevronLeft className="w-3.5 h-3.5 -rotate-90 text-cream-300/80 absolute right-0 pointer-events-none" />
+            </div>
           </div>
-          <div className="order-3 sm:order-2 w-full sm:w-auto sm:flex-1 min-w-0 flex gap-1 overflow-x-auto scrollbar-thin -mx-1 px-1 pb-0.5">
-            {sectionRanges.map((s, i) => (
-              <button key={s.id} onClick={() => { setActiveSection(i); goToIdx(s.start) }}
-                className={`flex-shrink-0 px-3 py-1.5 sm:py-2 rounded-lg text-xs font-bold whitespace-nowrap transition border-2 ${i === activeSection ? 'bg-gradient-to-br from-forest-700 to-forest-950 text-gold-300 border-forest-800 shadow-card-soft' : 'bg-white/60 border-cream-300 text-forest-800 hover:border-gold-400'}`}>
-                {s.name}
-                {s.optional && <span className="ml-1.5 text-[9px] tracking-widest opacity-80">OPT</span>}
-              </button>
-            ))}
+          <div className="text-center">
+            <p className={`font-black tabular-nums tracking-wide text-xl sm:text-2xl leading-none ${timeLow ? 'text-rose-300 animate-pulse-soft' : 'text-gold-300'}`}>
+              {String(mm).padStart(2, '0')} : {String(ss).padStart(2, '0')}
+            </p>
+            <p className="text-[10px] sm:text-xs text-cream-200/80 font-semibold tracking-wide mt-1">{test.examName || EXAM_LABELS[examType]}</p>
           </div>
-          <div className="order-2 sm:order-3 flex items-center gap-1.5 sm:gap-2 flex-shrink-0">
-          <div className={`flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-5 py-2 sm:py-2.5 rounded-xl font-extrabold text-sm sm:text-lg tabular-nums shadow-card-soft ${timeLow ? 'bg-gradient-to-br from-rose-500 to-red-600 text-white animate-pulse-soft' : 'bg-gradient-to-br from-forest-700 to-forest-900 text-gold-300'}`}>
-            <Clock className="w-4 h-4 sm:w-5 sm:h-5" /> {String(mm).padStart(2, '0')}:{String(ss).padStart(2, '0')}
+          <div className="flex items-center justify-end gap-1.5 sm:gap-2">
+            <button onClick={() => setRoughOpen(true)} className="inline-flex items-center gap-1.5 h-9 sm:h-10 px-2.5 sm:px-4 rounded-lg text-sm font-semibold border border-gold-400/40 text-cream-50 hover:bg-white/10" title="Rough paper">
+              <PenLine className="w-4 h-4" /> <span className="hidden md:inline">Rough Paper</span>
+            </button>
+            <AlertDialog>
+              <AlertDialogTrigger asChild><button className="h-9 sm:h-10 px-3 sm:px-5 rounded-lg text-sm font-extrabold bg-gradient-to-br from-gold-300 to-gold-500 text-forest-950 shadow-gold-glow hover:brightness-105">Submit</button></AlertDialogTrigger>
+              <AlertDialogContent>
+                <AlertDialogHeader>
+                  <AlertDialogTitle>Submit your test?</AlertDialogTitle>
+                  <AlertDialogDescription>
+                    You have answered {answeredCount} out of {totalQuestions} questions. {totalQuestions - answeredCount} questions are unattempted. Are you sure you want to submit?
+                  </AlertDialogDescription>
+                </AlertDialogHeader>
+                <AlertDialogFooter>
+                  <AlertDialogCancel>Keep going</AlertDialogCancel>
+                  <AlertDialogAction onClick={submit} className="bg-forest-700 hover:bg-forest-800">Yes, submit</AlertDialogAction>
+                </AlertDialogFooter>
+              </AlertDialogContent>
+            </AlertDialog>
           </div>
-          <button onClick={() => setRoughOpen(true)} className="inline-flex items-center gap-1.5 py-2 sm:py-2.5 px-2.5 sm:px-4 text-sm font-semibold rounded-xl border-2 border-cream-300 bg-white text-forest-800 hover:border-forest-500" title="Open rough paper">
-            <PenLine className="w-4 h-4" /> <span className="hidden sm:inline">Rough Paper</span>
-          </button>
-          <RoughPaper open={roughOpen} onClose={() => setRoughOpen(false)} />
-          <AlertDialog>
-            <AlertDialogTrigger asChild><button className="eb-btn-gold py-2 sm:py-2.5 px-3 sm:px-5 text-xs sm:text-sm whitespace-nowrap">Submit</button></AlertDialogTrigger>
-            <AlertDialogContent>
-              <AlertDialogHeader>
-                <AlertDialogTitle>Submit your test?</AlertDialogTitle>
-                <AlertDialogDescription>
-                  You have answered {Object.keys(answers).filter(k => answers[k] !== '').length} out of {totalQuestions} questions.{' '}
-                  {totalQuestions - Object.keys(answers).filter(k => answers[k] !== '').length} questions are unattempted. Are you sure you want to submit?
-                </AlertDialogDescription>
-              </AlertDialogHeader>
-              <AlertDialogFooter>
-                <AlertDialogCancel>Keep going</AlertDialogCancel>
-                <AlertDialogAction onClick={submit} className="bg-forest-700 hover:bg-forest-800">Yes, submit</AlertDialogAction>
-              </AlertDialogFooter>
-            </AlertDialogContent>
-          </AlertDialog>
+        </div>
+      </header>
+      <RoughPaper open={roughOpen} onClose={() => setRoughOpen(false)} />
+
+      {/* ── Question strip ── */}
+      <div className="flex-shrink-0 border-b border-cream-300 bg-cream-100">
+        <div className="max-w-7xl mx-auto px-3 sm:px-6 h-14 flex items-center gap-3">
+          <span className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-gradient-to-br from-forest-700 to-forest-950 text-gold-300 font-black flex items-center justify-center text-sm sm:text-base flex-shrink-0">{idx - (curSection?.start || 0) + 1}</span>
+          <div className="flex items-center gap-1.5 min-w-0 overflow-hidden">
+            {cur && <span className="hidden sm:inline-flex text-[11px] font-bold px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 truncate max-w-[180px] capitalize">{cur.topic || cur.subject}</span>}
+            {cur && <span className={`text-[10px] sm:text-[11px] font-bold px-2 py-0.5 rounded-full whitespace-nowrap ${cur.isPYQ ? 'bg-gold-100 text-gold-800' : 'bg-amber-50 text-amber-700'}`}>{tr(cur.isPYQ ? 'Official question' : 'Predicted Practice')}</span>}
+            {optionalCounter && <span className="text-[10px] sm:text-[11px] font-bold px-2 py-0.5 rounded-full bg-forest-50 text-forest-800 whitespace-nowrap">Attempt {optionalCounter.attempted}/{optionalCounter.cap}</span>}
+          </div>
+          <div className="ml-auto flex items-center gap-2">
+            <label className="inline-flex items-center gap-2 cursor-pointer select-none text-sm font-semibold text-forest-800">
+              <input type="checkbox" checked={!!marked[idx]} onChange={() => setMarked(m => ({ ...m, [idx]: !m[idx] }))} className="w-4 h-4 sm:w-5 sm:h-5 accent-purple-600" />
+              <span className="hidden sm:inline">{tr('Mark for Review')}</span>
+              <Flag className={`w-4 h-4 sm:hidden ${marked[idx] ? 'text-purple-600' : 'text-slate-400'}`} />
+            </label>
+            {isAnswered(answers[idx]) && (
+              <button onClick={clearAnswer} className="h-8 sm:h-9 px-2.5 sm:px-3 rounded-lg border border-cream-400 text-xs sm:text-sm font-bold text-forest-800 hover:border-rose-400 hover:text-rose-600">{tr('Clear')}</button>
+            )}
           </div>
         </div>
       </div>
 
-      <div className="container mx-auto px-3 sm:px-4 py-4 sm:py-6 pb-24 lg:pb-6 grid lg:grid-cols-[1fr_320px] gap-6">
-        {/* Question card */}
-        <div className="eb-card p-4 sm:p-7 lg:p-9 min-w-0">
-          <div className="relative z-10">
-            <div className="flex items-center justify-between mb-5 flex-wrap gap-2">
-              <div className="flex items-center gap-2 flex-wrap">
-                <span className="eb-pill eb-pill-forest">Q{idx + 1} of {totalQuestions}</span>
-                {cur && <span className="eb-pill eb-pill-cream capitalize">{cur.topic || cur.subject || ''}</span>}
-                {cur && <span className="eb-pill eb-pill-gold">{tr(cur.isPYQ ? 'Official question' : 'Predicted Practice')}</span>}
-                {cur?.type === 'numerical' && <span className="eb-pill eb-pill-gold">NUMERICAL</span>}
-                {cur?.optional && <span className="eb-pill" style={{ background: 'linear-gradient(135deg, #B8941F, #D4AF37)', color: '#143A28' }}>OPTIONAL</span>}
-              </div>
-              {optionalCounter && (
-                <span className="text-xs text-forest-700 font-bold">
-                  Attempt any {optionalCounter.cap} · <span className="text-gold-600">{optionalCounter.attempted}/{optionalCounter.cap}</span>
-                </span>
-              )}
+      {/* ── Body: question | answer ── */}
+      <main className="flex-1 min-h-0 overflow-y-auto lg:overflow-hidden">
+        <div className="max-w-7xl mx-auto h-full lg:grid lg:grid-cols-2">
+          {curIsLoading || !cur ? (
+            <div className="lg:col-span-2 h-full min-h-[50vh] flex flex-col items-center justify-center gap-3 text-center">
+              <Loader2 className="w-8 h-8 text-gold-600 animate-spin" />
+              <p className="text-sm font-semibold text-forest-700/60">Preparing your next question…</p>
             </div>
-
-            {curIsLoading || !cur ? (
-              <div className="py-16 flex flex-col items-center justify-center gap-3 text-center">
-                <Loader2 className="w-8 h-8 text-gold-600 animate-spin" />
-                <p className="text-sm font-semibold text-forest-700/70">Preparing your next question…</p>
-              </div>
-            ) : (
-              <>
-                {/* Smart question renderer — handles Match List, Statement, and plain MCQ */}
+          ) : (
+            <>
+              {/* Left: question */}
+              <section className="lg:h-full lg:overflow-y-auto px-4 sm:px-8 lg:px-10 py-5 sm:py-8 lg:border-r border-cream-300">
                 {cur.imageFull && cur.image ? (
-                  // Question cut straight from the official paper (text + diagram, exactly as printed)
                   <figure>
-                    <img src={cur.image} alt={cur.question} className="w-full max-w-2xl rounded-lg border border-cream-300 bg-white p-2" />
+                    <img src={cur.image} alt={cur.question} className="w-full max-w-2xl rounded-lg border border-slate-200 bg-white p-2" />
                     <figcaption className="sr-only">{cur.question}</figcaption>
                   </figure>
                 ) : (
-                  <>
-                    {cur.isPYQ && cur.sectionId
-                      ? <p className="text-base sm:text-lg lg:text-xl font-semibold text-forest-950 leading-relaxed whitespace-pre-line break-words">{renderUnderlines(cur.question)}</p>
-                      : <QuestionText text={cur.question} />}
-                    {cur.image && <img src={cur.image} alt="Figure for this question" className="mt-4 max-w-full rounded-lg border border-cream-300 bg-white" />}
-                  </>
+                  <article className="relative w-full min-h-[40vh] lg:min-h-full rounded-md bg-white border border-cream-300 shadow-card-soft px-4 sm:px-7 py-5 sm:py-6">
+                    <span className="absolute left-0 top-5 bottom-5 w-[3px] rounded-r bg-gradient-to-b from-gold-400 to-forest-700" aria-hidden />
+                    <div className="font-serif text-[15px] sm:text-base lg:text-[17px] text-forest-950 leading-[1.75] break-words">
+                      <PaperQuestion text={cur.question} number={idx + 1} />
+                    </div>
+                    {cur.image && <img src={cur.image} alt="Figure for this question" className="mt-5 mx-auto max-w-full rounded border border-cream-200 bg-white" />}
+                  </article>
                 )}
+              </section>
 
+              {/* Right: answer */}
+              <section className="lg:h-full lg:overflow-y-auto px-4 sm:px-8 lg:px-10 py-5 sm:py-8 border-t lg:border-t-0 border-cream-300 pb-8">
+                <p className="font-serif text-base sm:text-[17px] text-forest-950 leading-snug mb-4 sm:mb-5">
+                  {cur.type === 'numerical' ? 'Enter your answer as a number.' : 'Choose the correct answer.'}
+                </p>
                 {cur.type === 'numerical' ? (
-                  <div className="mt-7">
-                    <label className="text-xs font-bold text-forest-700/70 uppercase tracking-widest">Your answer (number)</label>
-                    <input
-                      type="text"
-                      inputMode="decimal"
-                      value={numericalInput}
-                      onChange={e => {
-                        const v = e.target.value.replace(/[^\d.\-]/g, '')
-                        if (optionalCounter && !isAnswered(answers[idx]) && v !== '' && optionalCounter.attempted >= optionalCounter.cap) {
-                          return toast.error(`You can attempt only ${optionalCounter.cap} questions in this section. Clear another answer first.`)
-                        }
-                        setNumericalInput(v)
-                        setAnswers(a => ({ ...a, [idx]: v }))
-                      }}
-                      placeholder="e.g. 42 or 3.14"
-                      className="mt-2 w-full max-w-md h-14 px-5 rounded-xl border-2 border-cream-300 bg-white/80 text-2xl font-extrabold text-forest-950 focus:outline-none focus:border-forest-600 shadow-inner-soft"
-                    />
-                  </div>
+                  <input
+                    type="text"
+                    inputMode="decimal"
+                    value={numericalInput}
+                    onChange={e => {
+                      const v = e.target.value.replace(/[^\d.\-]/g, '')
+                      if (optionalCounter && !isAnswered(answers[idx]) && v !== '' && optionalCounter.attempted >= optionalCounter.cap) {
+                        return toast.error(`You can attempt only ${optionalCounter.cap} questions in this section. Clear another answer first.`)
+                      }
+                      setNumericalInput(v)
+                      setAnswers(a => ({ ...a, [idx]: v }))
+                    }}
+                    placeholder="e.g. 42 or 3.14"
+                    className="w-full max-w-sm h-14 px-5 rounded-xl border-2 border-cream-400 bg-white text-2xl font-bold text-forest-950 focus:outline-none focus:border-forest-700"
+                  />
                 ) : (
-                  <div className="mt-5 sm:mt-7 space-y-2.5 sm:space-y-3">
+                  <div className="space-y-2.5">
                     {cur.options?.map((opt, i) => {
                       const active = answers[idx] === i
                       return (
                         <button key={i} onClick={() => setAnswer(i)}
-                          className={`w-full text-left p-3 sm:p-4 rounded-xl border-2 transition-all flex gap-3 sm:gap-4 items-start font-medium hover:scale-[1.01] ${active ? 'border-forest-700 bg-gradient-to-br from-forest-50 to-cream-100 shadow-card-soft' : 'border-cream-300 bg-white/70 hover:border-gold-400'}`}>
-                          <div className={`w-9 h-9 rounded-xl flex items-center justify-center text-sm font-extrabold flex-shrink-0 transition ${active ? 'bg-gradient-to-br from-forest-700 to-forest-950 text-gold-300 shadow-card-soft' : 'bg-cream-200 text-forest-800'}`}>
-                            {String.fromCharCode(65 + i)}
-                          </div>
-                          <span className="text-forest-900 leading-relaxed pt-1 min-w-0 break-words">{opt}{cur.optionImages?.[i] && <img src={cur.optionImages[i]} alt={`Option ${String.fromCharCode(65 + i)}`} className="mt-2 max-h-40 rounded border border-cream-300 bg-white" />}</span>
+                          className={`w-full text-left px-3.5 sm:px-4 py-3 rounded-xl border-2 transition flex gap-3 items-center ${active ? 'border-forest-700 bg-gradient-to-br from-forest-50 to-cream-100 shadow-card-soft' : 'border-cream-300 bg-white hover:border-gold-400'}`}>
+                          <span className={`w-8 h-8 rounded-full border-2 flex items-center justify-center text-sm font-bold flex-shrink-0 ${active ? 'bg-gradient-to-br from-forest-700 to-forest-950 border-forest-800 text-gold-300' : 'border-cream-400 bg-cream-100 text-forest-800'}`}>{letter(i)}</span>
+                          <span className="font-serif text-[15px] sm:text-base text-forest-950 leading-snug min-w-0 break-words">
+                            <Inline text={opt} />
+                            {cur.optionImages?.[i] && <img src={cur.optionImages[i]} alt={`Option ${letter(i)}`} className="mt-2 max-h-40 rounded border border-slate-200 bg-white" />}
+                          </span>
                         </button>
                       )
                     })}
                   </div>
                 )}
-              </>
-            )}
+              </section>
+            </>
+          )}
+        </div>
+      </main>
 
-            <div className="mt-7 sm:mt-9 grid grid-cols-2 sm:flex sm:items-center sm:justify-between gap-2 sm:gap-3">
-              <button onClick={() => goToIdx(idx - 1)} disabled={idx === 0} className="eb-btn-outline py-2.5 px-4 sm:px-5 text-sm disabled:opacity-40 order-2 sm:order-none">
-                <ChevronLeft className="w-4 h-4" /> Previous
-              </button>
-              <div className="col-span-2 order-1 sm:order-none flex gap-2 justify-center">
-                <button onClick={() => setMarked(m => ({ ...m, [idx]: !m[idx] }))}
-                  className={`inline-flex items-center justify-center gap-2 rounded-xl font-semibold px-5 py-2.5 text-sm transition border-2 ${marked[idx] ? 'bg-gradient-to-br from-purple-500 to-purple-700 text-white border-purple-700' : 'border-cream-400 bg-white/60 text-forest-800 hover:border-purple-400'}`}>
-                  <Flag className="w-4 h-4" /> {tr(marked[idx] ? 'Marked' : 'Mark for Review')}
-                </button>
-                {(answers[idx] !== undefined && answers[idx] !== '') && (
-                  <button onClick={clearAnswer} className="text-sm text-forest-700/70 hover:text-rose-600 font-semibold px-3">{tr('Clear')}</button>
-                )}
-              </div>
-              <button onClick={saveAndNext} className="eb-btn-primary py-2.5 px-4 sm:px-5 text-sm order-3 sm:order-none">
-                Save & Next <ChevronRight className="w-4 h-4" />
-              </button>
-            </div>
+      {/* ── Bottom bar ── */}
+      <footer className="flex-shrink-0 border-t border-cream-300 bg-cream-100" style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}>
+        <div className="max-w-7xl mx-auto px-3 sm:px-6 h-16 sm:h-[72px] grid grid-cols-[1fr_auto_1fr] items-center gap-2">
+          <div className="hidden sm:block text-xs text-forest-700/70 font-semibold">{answeredCount}/{totalQuestions} answered</div>
+          <button onClick={() => setPaletteOpen(true)} className="sm:col-start-2 col-span-1 inline-flex items-center gap-2 h-10 sm:h-11 px-4 sm:px-6 rounded-full bg-gradient-to-br from-forest-700 to-forest-950 text-gold-300 font-bold text-sm whitespace-nowrap shadow-card-soft hover:brightness-110">
+            <span className="grid grid-cols-3 gap-[2px]" aria-hidden>{Array.from({ length: 9 }).map((_, k) => <span key={k} className="w-[3px] h-[3px] rounded-full bg-gold-300" />)}</span>
+            Question {idx + 1} of {totalQuestions}
+          </button>
+          <div className="flex items-center justify-end gap-2">
+            <button onClick={() => goToIdx(idx - 1)} disabled={idx === 0} className="h-10 sm:h-11 px-3 sm:px-6 rounded-lg border-2 border-cream-400 bg-white font-bold text-sm text-forest-800 disabled:opacity-40 hover:border-forest-500">Back</button>
+            <button onClick={saveAndNext} className="h-10 sm:h-11 px-4 sm:px-7 rounded-lg bg-gradient-to-br from-gold-300 to-gold-500 text-forest-950 font-extrabold text-sm shadow-gold-glow hover:brightness-105">Next</button>
           </div>
         </div>
+      </footer>
 
-        {/* Palette */}
-        <div className={`eb-card p-5 h-fit lg:sticky lg:top-32 ${paletteOpen ? 'fixed inset-x-3 bottom-3 max-h-[70vh] overflow-y-auto z-40 shadow-2xl' : 'hidden lg:block'}`}>
-          <div className="relative z-10">
-            <div className="flex items-center justify-between mb-3 lg:mb-0">
+      {/* ── Question palette ── */}
+      {paletteOpen && (
+        <div className="fixed inset-0 z-[45] flex items-end sm:items-center justify-center bg-black/40" onClick={() => setPaletteOpen(false)}>
+          <div className="w-full sm:max-w-xl max-h-[80vh] overflow-y-auto bg-white rounded-t-2xl sm:rounded-2xl shadow-2xl p-5" onClick={e => e.stopPropagation()}>
+            <div className="flex items-center justify-between mb-4">
               <div>
-                <p className="text-[10px] tracking-widest text-forest-700/60 font-bold mb-1">SECTION</p>
-                <p className="text-sm font-extrabold text-forest-950 leading-tight">{curSection?.name}</p>
+                <p className="text-[10px] tracking-widest text-slate-500 font-bold">SECTION</p>
+                <p className="font-extrabold text-slate-900">{curSection?.name}</p>
               </div>
-              <button onClick={() => setPaletteOpen(false)} className="lg:hidden p-2 -mr-2 text-forest-700/60 hover:text-forest-900">
-                <span aria-hidden>✕</span>
-              </button>
+              <button onClick={() => setPaletteOpen(false)} className="w-9 h-9 rounded-lg hover:bg-slate-100 text-slate-500" aria-label="Close">✕</button>
             </div>
-            <div className="grid grid-cols-6 gap-1.5 max-h-80 overflow-y-auto pr-1 scrollbar-thin">
+            <div className="flex gap-1.5 overflow-x-auto pb-2 mb-3 -mx-1 px-1">
+              {sectionRanges.map((s, i) => (
+                <button key={s.id} onClick={() => { setActiveSection(i); goToIdx(s.start) }}
+                  className={`flex-shrink-0 px-3 py-1.5 rounded-lg text-xs font-bold whitespace-nowrap border ${i === activeSection ? 'bg-gradient-to-br from-forest-700 to-forest-950 text-gold-300 border-forest-800' : 'bg-white text-forest-800 border-cream-300'}`}>{s.name}</button>
+              ))}
+            </div>
+            <div className="grid grid-cols-6 sm:grid-cols-8 gap-2">
               {Array.from({ length: curSection.end - curSection.start }).map((_, k) => {
                 const i = curSection.start + k
-                const a = answers[i] !== undefined && answers[i] !== ''
-                const v = visited[i]
-                const m = marked[i]
-                const isCur = i === idx
-                let cls = 'bg-white border-cream-400 text-forest-700'
-                let dot = false
-                if (m && a) { cls = 'bg-gradient-to-br from-emerald-500 to-emerald-700 text-white border-emerald-700'; dot = true }
-                else if (m) cls = 'bg-gradient-to-br from-purple-500 to-purple-700 text-white border-purple-700'
-                else if (a) cls = 'bg-gradient-to-br from-emerald-500 to-emerald-700 text-white border-emerald-700'
-                else if (v) cls = 'bg-gradient-to-br from-rose-400 to-rose-600 text-white border-rose-600'
-                const ring = isCur ? 'ring-2 ring-gold-400 ring-offset-1 ring-offset-cream-100' : ''
+                const a = isAnswered(answers[i]), v = visited[i], m = marked[i], isCur = i === idx
+                let cls = 'bg-white border-slate-300 text-slate-700'
+                if (m && a) cls = 'bg-emerald-600 text-white border-emerald-600'
+                else if (m) cls = 'bg-purple-600 text-white border-purple-600'
+                else if (a) cls = 'bg-emerald-600 text-white border-emerald-600'
+                else if (v) cls = 'bg-rose-500 text-white border-rose-500'
                 return (
                   <button key={i} onClick={() => { goToIdx(i); setPaletteOpen(false) }}
-                    className={`relative h-9 rounded-md text-xs font-extrabold border-2 transition hover:scale-110 ${cls} ${ring}`}>
+                    className={`relative h-10 rounded-lg text-sm font-bold border-2 ${cls} ${isCur ? 'ring-2 ring-gold-400 ring-offset-2 ring-offset-white' : ''}`}>
                     {k + 1}
-                    {dot && <span className="absolute -top-1 -right-1 w-2 h-2 rounded-full bg-purple-500 ring-2 ring-white" />}
+                    {m && a && <span className="absolute -top-1 -right-1 w-2.5 h-2.5 rounded-full bg-purple-500 ring-2 ring-white" />}
                   </button>
                 )
               })}
             </div>
-            <div className="mt-5 pt-4 border-t border-cream-300 grid grid-cols-2 gap-2 text-[11px]">
+            <div className="mt-5 pt-4 border-t border-slate-200 grid grid-cols-2 gap-2 text-[11px]">
               <Legend className="from-emerald-500 to-emerald-700" label={`Answered ${counts.answered}`} />
               <Legend className="from-rose-400 to-rose-600" label={`Not Answered ${counts.notAnswered}`} />
               <Legend white label={`Not Visited ${counts.notVisited}`} />
@@ -793,14 +800,14 @@ const flushTime = () => {
               <Legend className="from-emerald-500 to-emerald-700" dot label={`Ans+Marked ${counts.answeredMarked}`} />
             </div>
             {timeLow && (
-              <div className="mt-5 p-3 bg-gradient-to-br from-rose-50 to-rose-100 border-2 border-rose-200 rounded-xl flex gap-2">
+              <div className="mt-4 p-3 bg-rose-50 border border-rose-200 rounded-xl flex gap-2">
                 <AlertCircle className="w-4 h-4 text-rose-700 flex-shrink-0 mt-0.5" />
                 <p className="text-xs text-rose-800 font-semibold">Less than 5 min left. Auto-submit at 0:00.</p>
               </div>
             )}
           </div>
         </div>
-      </div>
+      )}
     </div>
   )
 }
