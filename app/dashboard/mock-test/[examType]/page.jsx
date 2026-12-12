@@ -688,7 +688,7 @@ const flushTime = () => {
                     <figcaption className="sr-only">{cur.question}</figcaption>
                   </figure>
                 ) : (
-                  <article className="relative w-full min-h-[40vh] lg:min-h-full rounded-md bg-white border border-cream-300 shadow-card-soft px-4 sm:px-7 py-5 sm:py-6">
+                  <article className="relative w-full lg:min-h-full rounded-md bg-white border border-cream-300 shadow-card-soft px-4 sm:px-7 py-5 sm:py-6">
                     <span className="absolute left-0 top-5 bottom-5 w-[3px] rounded-r bg-gradient-to-b from-gold-400 to-forest-700" aria-hidden />
                     <div className="font-serif text-[15px] sm:text-base lg:text-[17px] text-forest-950 leading-[1.75] break-words">
                       <PaperQuestion text={cur.question} number={idx + 1} />
