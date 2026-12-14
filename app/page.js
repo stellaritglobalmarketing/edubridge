@@ -61,28 +61,27 @@ function Nav() {
 // ============================ HERO ============================
 function Hero() {
   return (
-    <section className="relative pt-8 pb-10 sm:pt-10 lg:pt-12 lg:pb-14">
+    <section className="relative pt-10 pb-12 sm:pt-14 lg:pt-20 lg:pb-20">
       <div className="absolute inset-0 pointer-events-none overflow-hidden" aria-hidden>
         {/* Photo: Unsplash (free licence), photo-1606326608606-aa0b62935f2b */}
-        <img src="/img/hero-omr.jpg" alt="" className="absolute inset-0 w-full h-full object-cover object-center" />
+        <img src="/img/hero-omr.jpg" alt="" className="eb-hero-zoom absolute inset-0 w-full h-full object-cover object-center" />
         <div className="absolute inset-0 bg-gradient-to-r from-white via-white/90 to-white/30 lg:via-white/85 lg:to-transparent" />
         <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-white to-transparent" />
       </div>
-      <div className="container mx-auto px-4 max-w-3xl relative">
-        <div>
-          <h1 className="font-black tracking-tight leading-[1.05] text-forest-950" style={{ fontSize: 'clamp(2rem, 3.7vw, 3.25rem)' }}>
-            Practise on the <span className="whitespace-nowrap bg-gradient-to-r from-gold-500 to-gold-700 bg-clip-text text-transparent">real paper</span>,<br /> not a guess.
+      <div className="container mx-auto px-4 relative">
+        <div className="max-w-3xl sm:pl-6 lg:pl-20">
+          <h1 className="eb-fade-up font-black tracking-tight leading-[1.05] text-forest-950" style={{ fontSize: 'clamp(2rem, 3.7vw, 3.25rem)', animationDelay: '100ms' }}>
+            Practise on the <span className="eb-shine whitespace-nowrap bg-gradient-to-r from-gold-600 via-gold-300 to-gold-700 bg-clip-text text-transparent">real paper</span>,<br /> not a guess.
           </h1>
-          <p className="mt-4 text-base sm:text-lg leading-relaxed max-w-lg font-medium text-forest-800/80">
+          <p className="eb-fade-up mt-4 text-base sm:text-lg leading-relaxed max-w-lg font-medium text-forest-800/80" style={{ animationDelay: '300ms' }}>
             Full-length NEET mock tests from a 2,500-question bank. Exam-style timer, instant score, rank estimate and a weak-area report.
           </p>
-          <div className="mt-6 flex flex-col sm:flex-row gap-3">
-            <Link href="/login" className="eb-btn-primary text-base px-6 py-3.5 justify-center">Start Free Mock Test <ArrowRight className="w-4 h-4" /></Link>
+          <div className="eb-fade-up mt-6 flex flex-col sm:flex-row gap-3" style={{ animationDelay: '500ms' }}>
+            <Link href="/login" className="group eb-btn-primary text-base px-6 py-3.5 justify-center">Start Free Mock Test <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" /></Link>
             <a href="#how" className="eb-btn-outline text-base px-6 py-3.5 justify-center">See How It Works <ChevronRight className="w-4 h-4" /></a>
           </div>
-          <div className="mt-7 pt-6 border-t border-cream-200 grid grid-cols-3 gap-3 max-w-md">
-            {[['2,500', 'NEET questions'], ['172', 'Diagram questions'], ['Free', 'To start']].map(([v, l]) => (
-              <div key={l}>
+          <div className="mt-7 pt-6 border-t border-cream-200 grid grid-cols-3 gap-3 max-w-md">            {[['2,500', 'NEET questions'], ['172', 'Diagram questions'], ['Free', 'To start']].map(([v, l], i) => (
+              <div key={l} className="eb-fade-up" style={{ animationDelay: `${700 + i * 150}ms` }}>
                 <p className="text-2xl sm:text-3xl font-black text-forest-950 leading-none">{v}</p>
                 <p className="mt-1 text-xs sm:text-sm font-semibold text-forest-700/70">{l}</p>
               </div>
@@ -291,24 +290,37 @@ function HowItWorks() {
 // ============================ FEATURES ============================
 function Features() {
   const items = [
-    { title: 'Questions on the whole syllabus', body: '2,500 questions across every Physics, Chemistry and Biology unit. Each test also has 20 diagram questions.' },
+    { title: 'Questions on the whole syllabus', body: '2,500 questions across every Physics, Chemistry and Biology unit. Every 5th question is a diagram question.' },
     { title: 'A screen like the real exam', body: 'Timer, four sections, mark-for-review and a question palette.' },
     { title: 'Your rank after every test', body: 'An estimated rank band, plus the topics where you lost the most marks.' },
     { title: 'Your wrong answers, saved', body: 'Every question you got wrong goes to a revision list so you can solve it again.' },
     { title: 'Rough paper on screen', body: 'Work out calculations without leaving the test.' },
     { title: 'Works on your phone', body: 'Take a full test on mobile, or install it like an app.' },
   ]
+  // Fade and slide in when the section scrolls into view.
+  const ref = useRef(null)
+  const [shown, setShown] = useState(false)
+  const [settled, setSettled] = useState(false)
+  useEffect(() => {
+    const el = ref.current
+    if (!el) return
+    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { setShown(true); setTimeout(() => setSettled(true), 1800); io.disconnect() } }, { threshold: 0.2 })
+    io.observe(el)
+    return () => io.disconnect()
+  }, [])
   return (
-    <section id="features" className="py-10 lg:py-14">
-      <div className="container mx-auto px-4 grid lg:grid-cols-[1fr_2fr] gap-6 lg:gap-14">
-        <div>
-          <h2 className="font-black tracking-tight text-forest-950 leading-tight" style={{ fontSize: 'clamp(1.5rem, 3vw, 2.25rem)' }}>What you get</h2>
-          <p className="mt-2 text-forest-800/75 max-w-xs">Everything here is free while we are testing.</p>
+    <section id="features" ref={ref} className="py-10 lg:py-16">
+      <div className="container mx-auto px-4 grid lg:grid-cols-[1.1fr_2fr] gap-6 lg:gap-10 lg:items-start">
+        <div className={`sm:pl-6 lg:pl-20 lg:sticky lg:top-28 self-start transition-all duration-700 ease-out motion-reduce:transition-none ${shown ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-8'}`}>
+          <p className="text-xs font-black uppercase tracking-[0.2em] text-gold-600">Features</p>
+          <h2 className="mt-1 font-black tracking-tight text-forest-950 leading-tight" style={{ fontSize: 'clamp(1.75rem, 3.2vw, 2.5rem)' }}>What you get</h2>
+          <p className="mt-3 text-forest-800/75 max-w-xs leading-relaxed">Everything a NEET student needs to practise. All of it is free while we are testing.</p>
+          <Link href="/login" className="eb-btn-primary mt-5 px-5 py-2.5 hidden lg:inline-flex">Start a test <ArrowRight className="w-4 h-4" /></Link>
         </div>
-        <ol className="grid sm:grid-cols-2 gap-x-10">
+        <ol className="grid sm:grid-cols-2 gap-3 md:gap-4">
           {items.map((f, i) => (
-            <li key={f.title} className="flex gap-4 py-5 border-t border-cream-300">
-              <span className="text-sm font-black text-gold-600 tabular-nums pt-0.5">{String(i + 1).padStart(2, '0')}</span>
+            <li key={f.title} style={{ transitionDelay: shown && !settled ? `${150 + i * 120}ms` : '0ms' }} className={`group flex gap-4 rounded-2xl border border-cream-300 bg-white p-5 transition-all duration-700 ease-out motion-reduce:transition-none hover:-translate-y-1 hover:border-gold-400 hover:shadow-card-soft ${shown ? 'opacity-100 translate-y-0 scale-100' : 'opacity-0 translate-y-8 scale-95'}`}>
+              <span className="w-9 h-9 flex-shrink-0 rounded-xl bg-forest-50 text-forest-800 text-sm font-black tabular-nums flex items-center justify-center transition group-hover:bg-forest-900 group-hover:text-gold-300 group-hover:rotate-6 group-hover:scale-110">{String(i + 1).padStart(2, '0')}</span>
               <div>
                 <h3 className="font-bold text-forest-950">{f.title}</h3>
                 <p className="mt-1 text-sm text-forest-800/75 leading-relaxed">{f.body}</p>
