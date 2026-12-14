@@ -7,7 +7,7 @@ import { FaUserDoctor, FaAtom, FaLandmark, FaScaleBalanced, FaMountainSun, FaUse
 
 // ----------------- Exams (only real, loaded papers are live) -----------------
 const LIVE_EXAMS = [
-  { code: 'NEET', name: 'Medical entrance', icon: FaUserDoctor, papers: 'NEET 2016–2025', qs: '1,880', meta: '180 Qs · 180 min · +4/−1', href: '/login?exam=neet' },
+  { code: 'NEET', name: 'Medical entrance', icon: FaUserDoctor, papers: 'NEET 2025 syllabus · Physics, Chemistry, Biology', qs: '2,500', meta: '180 Qs · 180 min · +4/−1', href: '/login?exam=neet' },
   { code: 'JEE Main', name: 'Engineering entrance', icon: FaAtom, papers: 'JEE Main 2025 · 2 shifts', qs: '150', meta: '75 Qs · 180 min · +4/−1', href: '/login?exam=jee' },
   { code: 'SSC CGL', name: 'Tier 1', icon: FaLandmark, papers: 'SSC CGL 2024 · 2 shifts', qs: '200', meta: '100 Qs · 60 min · +2/−0.5', href: '/login?exam=ssc' },
 ]
@@ -49,7 +49,6 @@ function Nav() {
           <a href="#exams" className="hover:text-forest-900">Exams</a>
           <a href="#how" className="hover:text-forest-900">How it works</a>
           <a href="#features" className="hover:text-forest-900">Features</a>
-          <Link href="/demo" className="hover:text-forest-900">For Partners</Link>
         </nav>
         <div className="flex items-center gap-1 sm:gap-2">
           <Link href="/login" className="text-sm font-semibold text-forest-800 hover:text-forest-950 px-3 py-2">Login</Link>
@@ -71,20 +70,20 @@ function Hero() {
       <div className="container mx-auto px-4 grid lg:grid-cols-2 gap-12 lg:gap-10 items-center relative">
         <div>
           <span className="inline-flex items-center gap-2 text-xs font-bold text-forest-800 bg-forest-50 border border-forest-200 rounded-full px-3 py-1.5">
-            <ShieldCheck className="w-3.5 h-3.5 text-forest-600" /> Official previous-year questions only
+            <ShieldCheck className="w-3.5 h-3.5 text-forest-600" /> Built on the NEET 2025 syllabus
           </span>
           <h1 className="mt-4 font-black tracking-tight leading-[1.05] text-forest-950" style={{ fontSize: 'clamp(2rem, 3.7vw, 3.25rem)' }}>
             Practise on the <span className="whitespace-nowrap bg-gradient-to-r from-gold-500 to-gold-700 bg-clip-text text-transparent">real paper</span>,<br /> not a guess.
           </h1>
           <p className="mt-4 text-base sm:text-lg leading-relaxed max-w-lg font-medium text-forest-800/80">
-            Full-length mock tests built from actual NEET, JEE Main and SSC CGL papers. Exam-style timer, instant score, rank estimate and a weak-area report.
+            Full-length NEET mock tests from a 2,500-question bank. Exam-style timer, instant score, rank estimate and a weak-area report.
           </p>
           <div className="mt-6 flex flex-col sm:flex-row gap-3">
             <Link href="/login" className="eb-btn-primary text-base px-6 py-3.5 justify-center">Start Free Mock Test <ArrowRight className="w-4 h-4" /></Link>
             <a href="#how" className="eb-btn-outline text-base px-6 py-3.5 justify-center">See How It Works <ChevronRight className="w-4 h-4" /></a>
           </div>
           <div className="mt-7 pt-6 border-t border-cream-200 grid grid-cols-3 gap-3 max-w-md">
-            {[['2,230', 'Official questions'], ['14', 'Full papers'], ['Free', 'To start']].map(([v, l]) => (
+            {[['2,500', 'NEET questions'], ['172', 'Diagram questions'], ['Free', 'To start']].map(([v, l]) => (
               <div key={l}>
                 <p className="text-2xl sm:text-3xl font-black text-forest-950 leading-none">{v}</p>
                 <p className="mt-1 text-xs sm:text-sm font-semibold text-forest-700/70">{l}</p>
@@ -119,7 +118,7 @@ function HeroMockup() {
           </div>
         </div>
         <div className="p-4 sm:p-5">
-          <span className="inline-block text-[10px] font-bold text-gold-700 bg-gold-50 border border-gold-200 rounded-full px-2 py-0.5">Official · NEET 2018</span>
+          <span className="inline-block text-[10px] font-bold text-gold-700 bg-gold-50 border border-gold-200 rounded-full px-2 py-0.5">NEET · Chemistry</span>
           <p className="mt-2.5 font-serif text-[15px] leading-snug text-forest-950">Which of the following molecules represents the order of hybridisation sp², sp², sp, sp from left to right atoms?</p>
           <div className="mt-3 space-y-2">
             {opts.map((o, i) => {
@@ -146,10 +145,10 @@ function HeroMockup() {
 // ============================ STATS BAR (real numbers) ============================
 function StatsBar() {
   const stats = [
-    { value: 2230, label: 'Official questions' },
-    { value: 14, label: 'Full papers' },
-    { value: 10, label: 'Years of NEET' },
-    { value: 3, label: 'Exams live' },
+    { value: 2500, label: 'NEET questions' },
+    { value: 172, label: 'Diagram questions' },
+    { value: 4, label: 'Sections' },
+    { value: 180, label: 'Questions per test' },
   ]
   return (
     <section className="relative bg-gradient-to-br from-forest-700 via-forest-800 to-forest-950">
@@ -194,9 +193,9 @@ function ExamCards() {
   return (
     <section id="exams" className="py-8 lg:py-10 relative">
       <div className="container mx-auto px-4">
-        <SectionTitle eyebrow="Exams" title="Which exam are you preparing for?" sub="Each mock test is a real past paper, with the official answer key." />
-        <div className="grid md:grid-cols-3 gap-4 md:gap-5">
-          {LIVE_EXAMS.map(e => (
+        <SectionTitle eyebrow="Exams" title="Which exam are you preparing for?" sub="NEET is live now. More exams are coming soon." />
+        <div className="grid max-w-md mx-auto gap-4 md:gap-5">
+          {LIVE_EXAMS.filter(e => e.href.endsWith('=neet')).map(e => (
             <Link key={e.code} href={e.href} className="group eb-card overflow-hidden flex flex-col hover:-translate-y-1 hover:shadow-card-hover transition-all">
               <div className="relative bg-gradient-to-br from-forest-700 via-forest-800 to-forest-950 px-5 py-5 overflow-hidden">
                 <div className="absolute -right-10 -top-10 w-36 h-36 rounded-full bg-gold-400/15 blur-2xl" aria-hidden />
@@ -212,7 +211,7 @@ function ExamCards() {
                 <p className="relative text-xs text-cream-200/70">{e.name}</p>
               </div>
               <div className="relative z-10 p-5 flex-1 flex flex-col">
-                <p className="text-sm text-forest-800"><b className="text-forest-950">{e.qs}</b> official questions</p>
+                <p className="text-sm text-forest-800"><b className="text-forest-950">{e.qs}</b> practice questions</p>
                 <p className="text-xs text-forest-700/70 font-semibold mt-1">{e.papers}</p>
                 <p className="text-xs text-forest-700/70 font-semibold mt-0.5">{e.meta}</p>
                 <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-forest-700 group-hover:text-gold-700 transition">
@@ -222,8 +221,8 @@ function ExamCards() {
             </Link>
           ))}
         </div>
-        <div className="mt-4 grid grid-cols-2 md:grid-cols-4 gap-2.5 md:gap-4">
-          {SOON_EXAMS.map(e => (
+        <div className="hidden">
+          {SOON_EXAMS.slice(0, 0).map(e => (
             <div key={e.code} className="rounded-2xl border-2 border-dashed border-cream-300 bg-cream-50/60 p-3 md:p-4 flex items-center gap-3">
               <div className="w-10 h-10 rounded-xl bg-cream-200 flex items-center justify-center flex-shrink-0"><e.icon className="w-5 h-5 text-forest-700/50" /></div>
               <div>
@@ -241,8 +240,8 @@ function ExamCards() {
 // ============================ HOW IT WORKS ============================
 function HowItWorks() {
   const steps = [
-    { n: '1', icon: GraduationCap, title: 'Pick your exam', body: 'Sign up free and choose NEET, JEE Main or SSC CGL.' },
-    { n: '2', icon: FileText, title: 'Take a real paper', body: 'A full previous-year paper with the real timer, sections and marking.' },
+    { n: '1', icon: GraduationCap, title: 'Pick your exam', body: 'Sign up free with your mobile number.' },
+    { n: '2', icon: FileText, title: 'Take a full mock test', body: '180 NEET questions with the real timer, sections and marking.' },
     { n: '3', icon: BarChart3, title: 'See where you stand', body: 'Score, rank estimate, topic-wise report and every answer explained.' },
   ]
   return (
@@ -272,7 +271,7 @@ function HowItWorks() {
 // ============================ FEATURES ============================
 function Features() {
   const items = [
-    { icon: ShieldCheck, title: 'Official questions', body: 'Every mock question comes from a real past paper. Answers match the official keys.' },
+    { icon: ShieldCheck, title: 'NEET 2025 syllabus', body: '2,500 questions across every Physics, Chemistry and Biology unit, with diagrams.' },
     { icon: Clock, title: 'Real exam screen', body: 'Timer, sections, mark-for-review and a question palette, like the actual exam.' },
     { icon: BarChart3, title: 'Rank + weak areas', body: 'An estimated rank band and a topic-wise heatmap after every test.' },
     { icon: RotateCcw, title: 'Revise your mistakes', body: 'Every question you got wrong is saved so you can solve it again.' },
@@ -319,7 +318,7 @@ function FinalCTA() {
           <div className="relative z-10 flex flex-col md:flex-row md:items-center md:justify-between gap-5 text-center md:text-left">
             <div className="max-w-xl">
               <h2 className="font-black tracking-tight text-gold-400 text-2xl sm:text-3xl lg:text-4xl leading-tight">Find your real level today.</h2>
-              <p className="mt-2 text-cream-100/90 text-sm sm:text-base">Take a full previous-year paper free. See your score, rank estimate and weak areas.</p>
+              <p className="mt-2 text-cream-100/90 text-sm sm:text-base">Take a full NEET mock test free. See your score, rank estimate and weak areas.</p>
             </div>
             <div className="flex flex-col items-center md:items-end gap-2 flex-shrink-0">
               <Link href="/login" className="eb-btn-gold text-base px-7 py-3.5 whitespace-nowrap">Take Free Mock Test <ArrowRight className="w-4 h-4" /></Link>
@@ -335,9 +334,9 @@ function FinalCTA() {
 // ============================ FOOTER ============================
 function Footer() {
   const cols = [
-    { title: 'Exams', links: [['NEET', '/login'], ['JEE Main', '/login'], ['SSC CGL', '/login'], ['UPSC · coming soon', null]] },
+    { title: 'Exams', links: [['NEET', '/login'], ['More exams · coming soon', null]] },
     { title: 'Practice', links: [['Mock tests', '/login'], ['Previous year papers', '/login'], ['AI doubt solver', '/login'], ['Study plan', '/login']] },
-    { title: 'Company', links: [['How it works', '#how'], ['For coaching partners', '/demo'], ['Partner login', '/coaching/login'], ['Contact us', 'mailto:contact@edubridge.in']] },
+    { title: 'Company', links: [['How it works', '#how'], ['Contact us', 'mailto:contact@edubridge.in']] },
   ]
   return (
     <footer className="relative overflow-hidden" style={{ background: 'linear-gradient(180deg, #0E2A1D 0%, #0A2016 100%)' }}>
@@ -355,7 +354,7 @@ function Footer() {
                 <p className="text-[10px] tracking-[0.25em] text-gold-400 font-bold leading-none mt-1">INDIA</p>
               </div>
             </div>
-            <p className="mt-4 text-sm text-cream-200/70 leading-relaxed max-w-xs">Real previous-year papers, exam-style mock tests and an honest rank prediction. Built for Indian aspirants.</p>
+            <p className="mt-4 text-sm text-cream-200/70 leading-relaxed max-w-xs">Full NEET mock tests, an exam-style screen and an honest rank prediction. Built for Indian aspirants.</p>
             <div className="mt-5 flex flex-wrap gap-2">
               <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 h-10 px-4 rounded-xl bg-emerald-500/15 border border-emerald-400/30 text-emerald-200 text-sm font-bold hover:bg-emerald-500/25 transition">
                 <MessageCircle className="w-4 h-4" /> Chat on WhatsApp
@@ -394,7 +393,7 @@ function Footer() {
 
         <div className="mt-8 pt-5 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-3 text-[11px] sm:text-xs text-cream-200/50 text-center md:text-left">
           <p>© {new Date().getFullYear()} EduBridge India. All rights reserved.</p>
-          <p>Not affiliated with NTA, UPSC, SSC or any government body.</p>
+          <p>Not affiliated with NTA or any government body.</p>
         </div>
       </div>
     </footer>

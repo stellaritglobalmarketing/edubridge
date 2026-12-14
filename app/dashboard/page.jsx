@@ -8,6 +8,7 @@ import { FaFire as Flame } from 'react-icons/fa6'
 import { getUser, getTests, EXAM_LABELS } from '@/lib/userStore'
 import { DashboardConversion } from '@/components/conversion/ConversionEngine'
 import { ReviseMistakes } from '@/components/DailyWidgets'
+import { SHOW_COACHING } from '@/lib/features'
 
 export default function StudentDashboard() {
   const [user, setUser] = useState(null)
@@ -61,11 +62,11 @@ export default function StudentDashboard() {
       <ReviseMistakes />
 
       {/* Quick actions + Unacademy */}
-      <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+      <div className={`grid sm:grid-cols-2 ${SHOW_COACHING ? 'lg:grid-cols-4' : 'lg:grid-cols-3'} gap-3 sm:gap-4`}>
         <QuickAction href="/dashboard/previous-papers" icon={FileText} title="Previous Papers" body="Last 10 years’ PYQs." />
         <QuickAction href="/dashboard/expected-questions" icon={Sparkles} title="Expected Questions" body="AI-generated likely questions." />
         <QuickAction href="/dashboard/study-plan" icon={Calendar} title="Study Plan" body="30/60/90 day plan." />
-        <Link href="/dashboard/unacademy" className="eb-card p-4 sm:p-5 ring-1 ring-gold-400/70 hover:-translate-y-0.5 hover:shadow-card-hover transition-all group">
+        {SHOW_COACHING && <Link href="/dashboard/unacademy" className="eb-card p-4 sm:p-5 ring-1 ring-gold-400/70 hover:-translate-y-0.5 hover:shadow-card-hover transition-all group">
           <div className="relative z-10 flex items-center gap-4">
             <div className="w-11 h-11 sm:w-12 sm:h-12 flex-shrink-0 rounded-xl bg-gradient-to-br from-gold-300 to-gold-500 flex items-center justify-center">
               <BookOpen className="w-5 h-5 text-forest-950" />
@@ -76,7 +77,7 @@ export default function StudentDashboard() {
             </div>
             <ArrowRight className="w-4 h-4 text-forest-700/50 group-hover:text-gold-600 group-hover:translate-x-1 transition" />
           </div>
-        </Link>
+        </Link>}
       </div>
 
       {/* Weak area heatmap + recent tests */}
@@ -131,7 +132,7 @@ export default function StudentDashboard() {
       </div>
 
       {/* Conversion engine: Countdown, What-If Calculator, Social Proof, Late-night intervention */}
-      <DashboardConversion />
+      {SHOW_COACHING && <DashboardConversion />}
     </div>
   )
 }

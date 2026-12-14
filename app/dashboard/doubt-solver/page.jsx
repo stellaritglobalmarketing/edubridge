@@ -4,6 +4,7 @@ import { toast } from 'sonner'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Sparkles, Send, Brain, Loader2, CheckCircle2, BookOpen, Tag, Flame, ArrowRight, MessageCircle } from 'lucide-react'
 import { getUser, EXAM_LABELS } from '@/lib/userStore'
+import { SHOW_COACHING } from '@/lib/features'
 
 // LocalStorage key for chat history (so detected topics persist)
 const KEY = 'edubridge_doubt_history'
@@ -212,7 +213,7 @@ export default function DoubtSolverPage() {
       </div>
 
       {/* Conversion link */}
-      <div className="eb-card p-5 bg-gradient-to-br from-gold-50 to-cream-100 border-gold-300">
+      {SHOW_COACHING && <div className="eb-card p-5 bg-gradient-to-br from-gold-50 to-cream-100 border-gold-300">
         <div className="relative z-10 flex items-center justify-between gap-4 flex-wrap">
           <div>
             <p className="font-extrabold text-forest-950">Asking 5+ doubts on the same topic?</p>
@@ -220,7 +221,7 @@ export default function DoubtSolverPage() {
           </div>
           <a href="/dashboard/unacademy" className="eb-btn-gold py-2.5 px-5 text-sm w-full sm:w-auto justify-center">See coaching options <ArrowRight className="w-4 h-4" /></a>
         </div>
-      </div>
+      </div>}
     </div>
   )
 }

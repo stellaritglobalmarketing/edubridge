@@ -5,8 +5,9 @@ import { useEffect, useState } from 'react'
 import { HiArrowRight, HiOutlineClock, HiOutlineDocumentText, HiOutlineCheckBadge, HiOutlineChartBar, HiOutlineLockClosed } from 'react-icons/hi2'
 import { FaUserDoctor, FaAtom, FaLandmark, FaScaleBalanced, FaMountainSun, FaUsers, FaIndianRupeeSign } from 'react-icons/fa6'
 import { getUser, EXAM_LABELS } from '@/lib/userStore'
+import { LIVE_EXAMS } from '@/lib/features'
 
-const LIVE = ['neet']
+const LIVE = LIVE_EXAMS
 
 const EXAM_META = {
   neet: { icon: FaUserDoctor, full: 'National Eligibility cum Entrance Test', questions: 180, duration: 180, marking: '+4 / −1', subjects: ['Physics', 'Chemistry', 'Biology'], papers: '2,500-question NEET 2025 syllabus bank' },
@@ -24,7 +25,7 @@ export default function MockTestSelect() {
   const userExam = user?.examType
 
   const live = LIVE.filter(c => EXAM_LABELS[c]).sort((a, b) => (b === userExam) - (a === userExam))
-  const soon = Object.keys(EXAM_LABELS).filter(c => !LIVE.includes(c))
+  const soon = [] // other exams stay hidden until they launch
 
   return (
     <div className="space-y-6 sm:space-y-8">

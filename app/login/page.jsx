@@ -76,16 +76,16 @@ function LoginPageInner() {
         </Link>
         <div className="relative">
           <h2 className="text-4xl xl:text-5xl font-black text-white leading-[1.08] tracking-tight">Practise on the <span className="text-gold-400">real paper</span>.</h2>
-          <p className="mt-4 text-cream-200/80 text-lg max-w-md">Full mock tests from actual NEET, JEE Main and SSC CGL papers.</p>
+          <p className="mt-4 text-cream-200/80 text-lg max-w-md">Full NEET mock tests on the NEET 2025 syllabus.</p>
           <ul className="mt-8 space-y-3.5">
-            {['2,230 official previous-year questions', 'Exam-style timer, sections and marking', 'Score, rank estimate and weak-area report'].map(t => (
+            {['2,500 NEET questions with diagrams', 'Exam-style timer, sections and marking', 'Score, rank estimate and weak-area report'].map(t => (
               <li key={t} className="flex items-center gap-3 text-cream-50 font-semibold">
                 <span className="w-7 h-7 rounded-full bg-gold-400/20 border border-gold-400/40 flex items-center justify-center flex-shrink-0"><CheckCircle2 className="w-4 h-4 text-gold-300" /></span>{t}
               </li>
             ))}
           </ul>
         </div>
-        <p className="relative text-xs text-cream-200/50">Not affiliated with NTA, SSC or any government body.</p>
+        <p className="relative text-xs text-cream-200/50">Not affiliated with NTA or any government body.</p>
       </aside>
 
       {/* Right: form */}

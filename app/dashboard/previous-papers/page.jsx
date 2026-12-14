@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { useState } from 'react'
 import { HiArrowDownTray, HiPlay, HiOutlineCheckBadge, HiOutlineExclamationTriangle, HiOutlineDocumentText } from 'react-icons/hi2'
 import { FaUserDoctor, FaAtom, FaLandmark } from 'react-icons/fa6'
+import { LIVE_EXAMS } from '@/lib/features'
 
 // Real NEET papers. PDFs live in /public/papers. `inBank` = questions + answers
 // are loaded in lib/pyq, so "Attempt" serves that exact paper.
@@ -22,7 +23,7 @@ export default function PreviousPapersPage() {
   const filtered = PAPERS.filter(p => (examFilter === 'all' || p.exam === examFilter) && (yearFilter === 'all' || p.year === Number(yearFilter)))
   const totalQs = PAPERS.reduce((n, p) => n + p.qs, 0)
 
-  const tabs = [['all', 'All', PAPERS.length], ...Object.entries(EXAMS).map(([k, v]) => [k, v.label, PAPERS.filter(p => p.exam === k).length])]
+  const tabs = [['all', 'All', PAPERS.length], ...Object.entries(EXAMS).filter(([k]) => LIVE_EXAMS.includes(k)).map(([k, v]) => [k, v.label, PAPERS.filter(p => p.exam === k).length])]
 
   return (
     <div className="space-y-5 sm:space-y-7">

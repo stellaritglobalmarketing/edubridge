@@ -8,6 +8,7 @@ import { TbBrain as Brain } from 'react-icons/tb'
 import { getUser, clearUser } from '@/lib/userStore'
 import { useLang } from '@/lib/i18n'
 import { toast } from 'sonner'
+import { SHOW_COACHING } from '@/lib/features'
 
 export default function DashboardLayout({ children }) {
   const pathname = usePathname()
@@ -42,7 +43,7 @@ export default function DashboardLayout({ children }) {
     { href: '/dashboard/previous-papers', label: 'Previous', icon: FileText },
     { href: '/dashboard/expected-questions', label: 'Expected Qs', icon: Sparkles },
     { href: '/dashboard/study-plan', label: 'Study Plan', icon: Calendar },
-    { href: '/dashboard/unacademy', label: 'Unacademy', icon: BookOpen },
+    ...(SHOW_COACHING ? [{ href: '/dashboard/unacademy', label: 'Unacademy', icon: BookOpen }] : []),
   ]
 
   const bottomNav = [

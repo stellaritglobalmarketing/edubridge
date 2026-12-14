@@ -9,6 +9,7 @@ import { Progress } from '@/components/ui/progress'
 import { toast } from 'sonner'
 import { ChevronRight, ChevronLeft, GraduationCap, CheckCircle2 } from 'lucide-react'
 import { saveUser, getUser } from '@/lib/userStore'
+import { LIVE_EXAMS } from '@/lib/features'
 
 const STATES = ['Jammu & Kashmir','Delhi','Maharashtra','Uttar Pradesh','Bihar','Tamil Nadu','Karnataka','West Bengal','Punjab','Haryana','Rajasthan','Madhya Pradesh','Gujarat','Kerala','Telangana','Andhra Pradesh','Other']
 const CLASSES = ['Class 9','Class 10','Class 11','Class 12','Graduated']
@@ -30,7 +31,7 @@ const QUESTIONS = [
   { key: 'name', q: 'What is your name?', type: 'text', placeholder: 'Aarav Sharma' },
   { key: 'state', q: 'Which state are you from?', type: 'select', opts: STATES },
   { key: 'class', q: 'Which class are you in?', type: 'options', opts: CLASSES },
-  { key: 'examType', q: 'Which exam are you preparing for?', type: 'options', opts: EXAMS.map(e=>e.l), values: EXAMS.map(e=>e.v) },
+  { key: 'examType', q: 'Which exam are you preparing for?', type: 'options', opts: EXAMS.filter(e => LIVE_EXAMS.includes(e.v)).map(e=>e.l), values: EXAMS.filter(e => LIVE_EXAMS.includes(e.v)).map(e=>e.v) },
   { key: 'studyHoursPerDay', q: 'How many hours do you study per day?', type: 'number', placeholder: '4', min: 0, max: 24, label: 'study hours' },
   { key: 'preparationMonths', q: 'How many months have you been preparing?', type: 'number', placeholder: '6', min: 0, max: 120, label: 'months' },
   { key: 'previousAttempt', q: 'Have you attempted this exam before?', type: 'options', opts: ['Yes','No'], values: [true,false] },

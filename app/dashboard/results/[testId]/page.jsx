@@ -10,6 +10,7 @@ import { REASONS, buildReview, classifyReview } from '@/lib/failureReason'
 import ReasonSummary from '@/components/ReasonSummary'
 import { useLang } from '@/lib/i18n'
 import { ConversionEngine } from '@/components/conversion/ConversionEngine'
+import { SHOW_COACHING } from '@/lib/features'
 
 export default function ResultsPage() {
   const { testId } = useParams() || {}
@@ -280,10 +281,10 @@ export default function ResultsPage() {
       <ForecastPractice loading={forecastLoading} questions={forecast} answers={forecastAns} onAnswer={handleForecastAnswer} />
 
       {/* SECTION 9 — UNACADEMY CONVERSION */}
-      <UnacademyCard worst={worst3} score={test.score} maxScore={maxScore} pct={pct} examType={test.examType} examLabel={examLabel} userId={getUser()?.uid} />
+      {SHOW_COACHING && <UnacademyCard worst={worst3} score={test.score} maxScore={maxScore} pct={pct} examType={test.examType} examLabel={examLabel} userId={getUser()?.uid} />}
 
       {/* CONVERSION ENGINE: Ceiling Effect, Rank Reality Shock, Topper DNA, Failure Patterns, Blind Spot, Examiner Mind, Counselor CTA, 8-min Intervention */}
-      <ConversionEngine test={test} />
+      {SHOW_COACHING && <ConversionEngine test={test} />}
     </div>
   )
 }
