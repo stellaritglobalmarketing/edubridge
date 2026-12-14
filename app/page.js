@@ -346,14 +346,27 @@ function SectionTitle({ eyebrow, title, sub }) {
 // ============================ FINAL CTA ============================
 function FinalCTA() {
   return (
-    <section className="pb-10 lg:pb-14">
+    <section className="pb-12 lg:pb-16">
       <div className="container mx-auto px-4">
-        <div className="border-t-2 border-forest-900 pt-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-          <div>
-            <h2 className="font-black text-forest-950 text-xl sm:text-2xl">Try one full NEET mock test.</h2>
-            <p className="mt-1 text-forest-800/75 text-sm sm:text-base">180 questions, 3 hours. Sign up with your mobile number.</p>
+        <div className="sm:mx-6 lg:mx-20 relative overflow-hidden rounded-3xl border border-forest-100 bg-gradient-to-br from-forest-50 via-white to-gold-50 px-6 py-8 sm:px-10 sm:py-10">
+          <FileText className="absolute -right-6 -bottom-8 w-48 h-48 text-forest-900/[0.04] rotate-12 pointer-events-none" aria-hidden />
+          <div className="relative flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+            <div className="flex items-start gap-4">
+              <div className="hidden sm:flex w-14 h-14 flex-shrink-0 rounded-2xl bg-gradient-to-br from-forest-700 to-forest-950 items-center justify-center shadow-card-soft">
+                <FileText className="w-6 h-6 text-gold-300" />
+              </div>
+              <div>
+                <h2 className="font-black tracking-tight text-forest-950 text-2xl sm:text-3xl">Try one full NEET mock test.</h2>
+                <p className="mt-1.5 text-forest-800/75 text-sm sm:text-base">Sign up with your mobile number and start in under a minute.</p>
+                <div className="mt-3 flex flex-wrap gap-2">
+                  {['180 questions', '3 hours', '+4 / −1 marking', 'Free'].map(t => (
+                    <span key={t} className="rounded-full bg-white border border-forest-100 px-3 py-1 text-xs font-bold text-forest-800">{t}</span>
+                  ))}
+                </div>
+              </div>
+            </div>
+            <Link href="/login" className="group eb-btn-primary px-7 py-3.5 text-base whitespace-nowrap self-start md:self-auto">Start a test <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" /></Link>
           </div>
-          <Link href="/login" className="eb-btn-primary px-6 py-3 whitespace-nowrap self-start sm:self-auto">Start a test <ArrowRight className="w-4 h-4" /></Link>
         </div>
       </div>
     </section>
