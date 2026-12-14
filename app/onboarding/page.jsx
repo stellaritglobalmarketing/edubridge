@@ -81,56 +81,71 @@ export default function OnboardingPage() {
     router.push('/dashboard')
   }
 
+  const pct = Math.round(((step + 1) / QUESTIONS.length) * 100)
   return (
-    <div className="min-h-screen bg-cream-100">
-      <header className="border-b border-cream-300 bg-cream-50">
-        <div className="container mx-auto px-4 h-16 flex items-center gap-2">
-          <div className="w-9 h-9 rounded-lg bg-gradient-to-br from-forest-700 to-forest-950 flex items-center justify-center"><GraduationCap className="w-5 h-5 text-white" /></div>
-          <span className="font-bold tracking-tight">EduBridge India</span>
+    <div className="min-h-screen bg-white">
+      <header className="border-b border-cream-200 bg-white/85 backdrop-blur-xl sticky top-0 z-10">
+        <div className="container mx-auto px-4 h-16 flex items-center justify-between gap-3">
+          <div className="flex items-center gap-2.5">
+            <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-forest-700 to-forest-950 flex items-center justify-center"><GraduationCap className="w-4 h-4 text-gold-300" /></div>
+            <div>
+              <p className="font-extrabold text-forest-950 leading-none">EduBridge</p>
+              <p className="text-[9px] tracking-[0.25em] text-gold-500 font-bold leading-none mt-1">INDIA</p>
+            </div>
+          </div>
+          <span className="text-xs font-bold text-forest-700/70 bg-cream-50 border border-cream-300 rounded-full px-3 py-1">Setting up your profile</span>
+        </div>
+        <div className="h-1 bg-cream-200">
+          <div className="h-full bg-gradient-to-r from-gold-400 to-forest-700 transition-all duration-500" style={{ width: `${pct}%` }} />
         </div>
       </header>
-      <div className="container mx-auto px-4 py-6 sm:py-10 max-w-2xl">
-        <div className="mb-6">
-          <div className="flex justify-between text-xs text-slate-500 mb-2">
-            <span>Question {step + 1} of {QUESTIONS.length}</span>
-            <span>{Math.round(((step + 1) / QUESTIONS.length) * 100)}%</span>
-          </div>
-          <Progress value={((step + 1) / QUESTIONS.length) * 100} />
+
+      <div className="container mx-auto px-4 py-8 sm:py-14 max-w-xl">
+        <div className="flex items-center justify-between">
+          <span className="text-xs font-black uppercase tracking-[0.18em] text-gold-600">Step {step + 1} of {QUESTIONS.length}</span>
+          <span className="text-xs font-bold text-forest-700/60">{pct}% done</span>
         </div>
-        <Card className="border-slate-200 shadow-sm">
-          <CardContent className="p-5 sm:p-8">
-            <h2 className="text-xl sm:text-2xl font-bold">{cur.q}</h2>
-            <div className="mt-6">
-              {cur.type === 'text' && <Input autoFocus value={data[cur.key] || ''} onChange={e => setVal(e.target.value)} onKeyDown={e => e.key === 'Enter' && next()} placeholder={cur.placeholder} className="h-12 text-base" />}
-              {cur.type === 'number' && <Input autoFocus type="number" value={data[cur.key] || ''} onChange={e => setVal(e.target.value === '' ? '' : Number(e.target.value))} onKeyDown={e => e.key === 'Enter' && next()} min={cur.min} max={cur.max} placeholder={cur.placeholder} className="h-12 text-base" />}
-              {cur.type === 'select' && (
-                <select value={data[cur.key] || ''} onChange={e => setVal(e.target.value)} className="w-full h-12 px-3 border border-slate-300 rounded-md bg-white text-base">
-                  <option value="">Select…</option>
-                  {cur.opts.map(o => <option key={o} value={o}>{o}</option>)}
-                </select>
-              )}
-              {cur.type === 'options' && (
-                <div className="grid sm:grid-cols-2 gap-3">
-                  {cur.opts.map((o, i) => {
-                    const val = cur.values ? cur.values[i] : o
-                    const active = data[cur.key] === val
-                    return (
-                      <button key={o} onClick={() => setVal(val)} className={`px-4 py-3 rounded-lg border text-left text-sm font-medium transition ${active ? 'bg-forest-800 text-white border-forest-800' : 'bg-white border-cream-300 hover:border-forest-500'}`}>
-                        {active && <CheckCircle2 className="inline w-4 h-4 mr-1" />}{o}
-                      </button>
-                    )
-                  })}
-                </div>
-              )}
+        <div className="mt-3 flex gap-1" aria-hidden>
+          {QUESTIONS.map((_, i) => <span key={i} className={`h-1.5 flex-1 rounded-full transition ${i <= step ? 'bg-forest-700' : 'bg-cream-200'}`} />)}
+        </div>
+
+        <h2 key={step} className="mt-7 sm:mt-9 text-2xl sm:text-3xl font-black tracking-tight text-forest-950 eb-fade-up">{cur.q}</h2>
+
+        <div className="mt-6">
+          {cur.type === 'text' && <input autoFocus value={data[cur.key] || ''} onChange={e => setVal(e.target.value)} onKeyDown={e => e.key === 'Enter' && next()} placeholder={cur.placeholder} className="w-full h-14 px-4 rounded-xl border-2 border-cream-300 bg-white text-lg font-semibold text-forest-950 placeholder:text-forest-700/30 focus:outline-none focus:border-forest-600 transition" />}
+          {cur.type === 'number' && <input autoFocus type="number" value={data[cur.key] || ''} onChange={e => setVal(e.target.value === '' ? '' : Number(e.target.value))} onKeyDown={e => e.key === 'Enter' && next()} min={cur.min} max={cur.max} placeholder={cur.placeholder} className="w-full h-14 px-4 rounded-xl border-2 border-cream-300 bg-white text-lg font-semibold text-forest-950 placeholder:text-forest-700/30 focus:outline-none focus:border-forest-600 transition" />}
+          {cur.type === 'select' && (
+            <select value={data[cur.key] || ''} onChange={e => setVal(e.target.value)} className="w-full h-14 px-4 rounded-xl border-2 border-cream-300 bg-white text-base font-semibold text-forest-950 focus:outline-none focus:border-forest-600">
+              <option value="">Select…</option>
+              {cur.opts.map(o => <option key={o} value={o}>{o}</option>)}
+            </select>
+          )}
+          {cur.type === 'options' && (
+            <div className="grid sm:grid-cols-2 gap-2.5">
+              {cur.opts.map((o, i) => {
+                const val = cur.values ? cur.values[i] : o
+                const active = data[cur.key] === val
+                return (
+                  <button key={o} onClick={() => setVal(val)}
+                    className={`px-4 py-3.5 rounded-xl border-2 text-left text-sm sm:text-[15px] font-semibold transition flex items-center gap-3 ${active ? 'border-forest-700 bg-forest-50 text-forest-950 shadow-card-soft' : 'border-cream-300 bg-white text-forest-900 hover:border-gold-400'}`}>
+                    <span className={`w-5 h-5 rounded-full border-2 flex items-center justify-center flex-shrink-0 ${active ? 'border-forest-700 bg-forest-700' : 'border-cream-400'}`}>
+                      {active && <CheckCircle2 className="w-4 h-4 text-gold-300" />}
+                    </span>
+                    {o}
+                  </button>
+                )
+              })}
             </div>
-            <div className="mt-8 flex justify-between">
-              <Button variant="ghost" onClick={back} disabled={step === 0}><ChevronLeft className="w-4 h-4 mr-1" /> Back</Button>
-              <Button onClick={next} className="bg-forest-800 hover:bg-forest-900">
-                {step === QUESTIONS.length - 1 ? 'Finish' : 'Next'} <ChevronRight className="w-4 h-4 ml-1" />
-              </Button>
-            </div>
-          </CardContent>
-        </Card>
+          )}
+        </div>
+
+        <div className="mt-8 flex items-center justify-between gap-3">
+          <button onClick={back} disabled={step === 0} className="h-12 px-4 rounded-xl text-sm font-bold text-forest-700 hover:bg-cream-100 disabled:opacity-30 disabled:hover:bg-transparent inline-flex items-center gap-1"><ChevronLeft className="w-4 h-4" /> Back</button>
+          <button onClick={next} className={`${step === QUESTIONS.length - 1 ? 'eb-btn-gold' : 'eb-btn-primary'} h-12 px-7 inline-flex items-center gap-1.5`}>
+            {step === QUESTIONS.length - 1 ? 'Finish' : 'Continue'} <ChevronRight className="w-4 h-4" />
+          </button>
+        </div>
+        {cur.type !== 'options' && cur.type !== 'select' && <p className="mt-4 text-xs text-forest-700/50 text-right hidden sm:block">Press <kbd className="px-1.5 py-0.5 rounded border border-cream-300 bg-cream-50 font-sans">Enter ↵</kbd> to continue</p>}
       </div>
     </div>
   )

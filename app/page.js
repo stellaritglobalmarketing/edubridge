@@ -2,51 +2,32 @@
 
 import Link from 'next/link'
 import { useEffect, useRef, useState } from 'react'
-import { GraduationCap, MessageCircle, Trophy, BookOpen, Sparkles, ArrowRight, CheckCircle2, Brain, Award, Library, Users, Compass, BarChart3, ChevronRight, Quote, Flame, Radio, Clock } from 'lucide-react'
+import { GraduationCap, MessageCircle, ArrowRight, CheckCircle2, ChevronRight, Clock, FileText, BarChart3, RotateCcw, PenLine, Smartphone, ShieldCheck, Lock } from 'lucide-react'
+import { FaUserDoctor, FaAtom, FaLandmark, FaScaleBalanced, FaMountainSun, FaUsers, FaIndianRupeeSign } from 'react-icons/fa6'
 
-// ----------------- Exam catalog for cards section -----------------
-const EXAMS = [
-  { code: 'UPSC',    name: 'Civil Services',  icon: Award,    students: '12,847', gain: '+28 marks',      href: '/login?exam=upsc' },
-  { code: 'NEET',    name: 'Medical',         icon: Library,  students: '8,432',  gain: '+34 marks',      href: '/login?exam=neet' },
-  { code: 'JEE',     name: 'Engineering',     icon: Compass,  students: '4,219',  gain: '+19 percentile', href: '/login?exam=jee' },
-  { code: 'JKPSC',   name: 'KAS / CCE',       icon: Trophy,   students: '3,847',  gain: '+22 marks',      href: '/login?exam=jkpsc' },
-  { code: 'JKSSB',   name: 'State Services',  icon: Users,    students: '2,134',  gain: '+16 marks',      href: '/login?exam=jkssb' },
-  { code: 'SSC',     name: 'CGL / CHSL',      icon: Brain,    students: '5,678',  gain: '+19 marks',      href: '/login?exam=ssc' },
-  { code: 'Banking', name: 'IBPS / SBI',      icon: BarChart3,students: '4,321',  gain: '+21 marks',      href: '/login?exam=banking' },
+// ----------------- Exams (only real, loaded papers are live) -----------------
+const LIVE_EXAMS = [
+  { code: 'NEET', name: 'Medical entrance', icon: FaUserDoctor, papers: 'NEET 2016–2025', qs: '1,880', meta: '180 Qs · 180 min · +4/−1', href: '/login?exam=neet' },
+  { code: 'JEE Main', name: 'Engineering entrance', icon: FaAtom, papers: 'JEE Main 2025 · 2 shifts', qs: '150', meta: '75 Qs · 180 min · +4/−1', href: '/login?exam=jee' },
+  { code: 'SSC CGL', name: 'Tier 1', icon: FaLandmark, papers: 'SSC CGL 2024 · 2 shifts', qs: '200', meta: '100 Qs · 60 min · +2/−0.5', href: '/login?exam=ssc' },
+]
+const SOON_EXAMS = [
+  { code: 'UPSC', icon: FaScaleBalanced }, { code: 'JKPSC', icon: FaMountainSun },
+  { code: 'JKSSB', icon: FaUsers }, { code: 'Banking', icon: FaIndianRupeeSign },
 ]
 
 const WHATSAPP_LINK = 'https://wa.me/14155238886?text=Hi%20EduBridge'
 
-const TICKER = [
-  'Aarav from Delhi scored 156 in UPSC mock just now.',
-  'Saima from Srinagar unlocked her Blind Spot Report.',
-  'Student from Patna joined Unacademy UPSC batch after scoring 89/200 on EduBridge.',
-  'Rohan from Mumbai improved by 31 marks in 4 weeks.',
-  'Priya from Chennai predicted rank: 1,420.',
-  'Faisal from Jammu completed his full-length NEET mock — 642/720.',
-  'Nidhi from Lucknow cleared the Mid-Test Motivator pace check.',
-  'Vikram from Bengaluru took the Topper Gap Analysis.',
-  'Anjali from Indore scored 124 in JEE Main mock.',
-  'Karan from Pune started his 90-day study plan.',
-  'Student from Hyderabad joined Unacademy NEET batch after 5 mocks.',
-  'Meera from Kolkata answered Question of the Day correctly.',
-  'Tariq from Bhopal scored 91/100 in JKPSC mock.',
-  'Pooja from Surat clicked through to Unacademy SSC course.',
-  'Imran from Ahmedabad enrolled in IBPS PO Cracker batch.',
-]
-
 export default function LandingPage() {
   return (
-    <div className="min-h-screen relative overflow-x-hidden bg-cream-100 eb-dotgrid">
+    <div className="min-h-screen relative overflow-x-clip bg-white">
       <Nav />
       <Hero />
       <StatsBar />
-      <HowItWorks />
       <ExamCards />
-      <CeilingFearSection />
-      <Testimonials />
+      <HowItWorks />
+      <Features />
       <FinalCTA />
-      <SocialTicker />
       <Footer />
     </div>
   )
@@ -55,22 +36,22 @@ export default function LandingPage() {
 // ============================ NAV ============================
 function Nav() {
   return (
-    <header className="sticky top-0 z-50 backdrop-blur-xl bg-cream-100/75 border-b border-cream-300">
+    <header className="sticky top-0 z-50 backdrop-blur-xl bg-white/85 border-b border-cream-300">
       <div className="container mx-auto flex items-center justify-between h-16 px-4">
         <Link href="/" className="flex items-center gap-2.5 group">
           <Logo />
           <div>
-            <p className="font-extrabold text-lg tracking-tight leading-none" style={{ color: '#1a1a1a' }}>EduBridge</p>
+            <p className="font-extrabold text-lg tracking-tight leading-none text-forest-950">EduBridge</p>
             <p className="text-[10px] tracking-widest text-gold-500 font-semibold leading-none mt-0.5">INDIA</p>
           </div>
         </Link>
         <nav className="hidden md:flex items-center gap-8 text-sm font-semibold text-forest-700/80">
           <a href="#exams" className="hover:text-forest-900">Exams</a>
           <a href="#how" className="hover:text-forest-900">How it works</a>
-          <a href="#ceiling" className="hover:text-forest-900">Why coaching matters</a>
+          <a href="#features" className="hover:text-forest-900">Features</a>
           <Link href="/demo" className="hover:text-forest-900">For Partners</Link>
         </nav>
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-1 sm:gap-2">
           <Link href="/login" className="text-sm font-semibold text-forest-800 hover:text-forest-950 px-3 py-2">Login</Link>
           <Link href="/login" className="eb-btn-primary text-sm py-2 px-4">Start Free</Link>
         </div>
@@ -82,35 +63,33 @@ function Nav() {
 // ============================ HERO ============================
 function Hero() {
   return (
-    <section className="relative pt-12 pb-20 lg:pt-20 lg:pb-28">
+    <section className="relative pt-8 pb-10 sm:pt-10 lg:pt-12 lg:pb-14">
       <div className="absolute inset-0 pointer-events-none overflow-hidden">
-        <div className="absolute -top-32 -left-32 w-[480px] h-[480px] rounded-full bg-forest-200/40 blur-3xl" />
-        <div className="absolute top-1/3 -right-32 w-[420px] h-[420px] rounded-full bg-gold-200/40 blur-3xl" />
+        <div className="absolute -top-32 -left-32 w-[480px] h-[480px] rounded-full bg-forest-100/60 blur-3xl" />
+        <div className="absolute top-1/3 -right-32 w-[420px] h-[420px] rounded-full bg-gold-100/70 blur-3xl" />
       </div>
-      <div className="container mx-auto px-4 grid lg:grid-cols-[1.1fr_1fr] gap-12 lg:gap-16 items-center relative">
+      <div className="container mx-auto px-4 grid lg:grid-cols-2 gap-12 lg:gap-10 items-center relative">
         <div>
-          <h1 className="font-black tracking-tight leading-[1.02]" style={{ color: '#1a1a1a', fontSize: 'clamp(2.75rem, 6.4vw, 4.5rem)' }}>
-            India’s Smartest <br className="hidden lg:block" />
-            <span className="relative inline-block">
-              <span className="relative z-10">Exam Prep Platform.</span>
-                          </span>
+          <span className="inline-flex items-center gap-2 text-xs font-bold text-forest-800 bg-forest-50 border border-forest-200 rounded-full px-3 py-1.5">
+            <ShieldCheck className="w-3.5 h-3.5 text-forest-600" /> Official previous-year questions only
+          </span>
+          <h1 className="mt-4 font-black tracking-tight leading-[1.05] text-forest-950" style={{ fontSize: 'clamp(2rem, 3.7vw, 3.25rem)' }}>
+            Practise on the <span className="whitespace-nowrap bg-gradient-to-r from-gold-500 to-gold-700 bg-clip-text text-transparent">real paper</span>,<br /> not a guess.
           </h1>
-          <p className="mt-6 text-lg lg:text-xl leading-relaxed max-w-xl font-semibold" style={{ color: '#1B4D35' }}>
-            AI-generated mock tests. Real rank prediction. The coaching push you need.
+          <p className="mt-4 text-base sm:text-lg leading-relaxed max-w-lg font-medium text-forest-800/80">
+            Full-length mock tests built from actual NEET, JEE Main and SSC CGL papers. Exam-style timer, instant score, rank estimate and a weak-area report.
           </p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <Link href="/login" className="eb-btn-primary text-base px-7 py-4 relative overflow-hidden">
-              Start Free Mock Test <ArrowRight className="w-4 h-4" />
-                          </Link>
-            <a href="#how" className="eb-btn-outline text-base px-7 py-4">See How It Works <ChevronRight className="w-4 h-4" /></a>
+          <div className="mt-6 flex flex-col sm:flex-row gap-3">
+            <Link href="/login" className="eb-btn-primary text-base px-6 py-3.5 justify-center">Start Free Mock Test <ArrowRight className="w-4 h-4" /></Link>
+            <a href="#how" className="eb-btn-outline text-base px-6 py-3.5 justify-center">See How It Works <ChevronRight className="w-4 h-4" /></a>
           </div>
-          <div className="mt-10 flex items-center gap-4 text-xs text-forest-700/60 font-semibold">
-            <div className="flex -space-x-2">
-              {['from-forest-600 to-forest-800','from-gold-300 to-gold-500','from-emerald-500 to-emerald-700','from-rose-400 to-rose-600'].map((c, i) => (
-                <div key={i} className={`w-7 h-7 rounded-full bg-gradient-to-br ${c} ring-2 ring-cream-100`} />
-              ))}
-            </div>
-            <span>Trusted by <b className="text-forest-900">4.1 Lakh+</b> exam aspirants across India</span>
+          <div className="mt-7 pt-6 border-t border-cream-200 grid grid-cols-3 gap-3 max-w-md">
+            {[['2,230', 'Official questions'], ['14', 'Full papers'], ['Free', 'To start']].map(([v, l]) => (
+              <div key={l}>
+                <p className="text-2xl sm:text-3xl font-black text-forest-950 leading-none">{v}</p>
+                <p className="mt-1 text-xs sm:text-sm font-semibold text-forest-700/70">{l}</p>
+              </div>
+            ))}
           </div>
         </div>
         <HeroMockup />
@@ -120,54 +99,43 @@ function Hero() {
 }
 
 function HeroMockup() {
-  // Floating live mock test mini-UI (no screenshot — real rendered card)
-  // Timer ticks down from 1:23:47 to give a "real test in progress" feel
-  const [sec, setSec] = useState(5027) // 1:23:47
-  useEffect(() => { const t = setInterval(() => setSec(s => s > 0 ? s - 1 : 5027), 1000); return () => clearInterval(t) }, [])
+  const [sec, setSec] = useState(8873) // 2:27:53
+  useEffect(() => { const t = setInterval(() => setSec(s => (s > 0 ? s - 1 : 8873)), 1000); return () => clearInterval(t) }, [])
   const hh = Math.floor(sec / 3600), mm = Math.floor((sec % 3600) / 60), ss = sec % 60
+  const opts = ['CH₂=CH–CH=CH₂', 'CH₂=CH–C≡CH', 'HC≡C–C≡CH', 'CH₃–CH=CH–CH₃']
   return (
     <div className="relative flex justify-center">
-
-      {/* Floating MOCK TEST mini UI */}
-      <div className="w-full max-w-[380px]" style={{ boxShadow: '0 12px 32px rgba(20,58,40,0.15)', borderRadius: 16 }}>
-        <div className="rounded-2xl overflow-hidden bg-white/90 backdrop-blur-md border border-cream-300">
-          {/* mock topbar */}
-          <div className="px-4 py-3 flex items-center justify-between bg-gradient-to-br from-forest-800 to-forest-950">
-            <div>
-              <p className="text-[9px] tracking-widest text-gold-300 font-bold">MOCK TEST · UPSC</p>
-              <p className="text-[11px] text-cream-200 font-semibold">Q 23 of 100 · Polity</p>
-            </div>
-            <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-gold-300/15 border border-gold-300/30 text-gold-300 font-extrabold text-sm">
-              <Clock className="w-3.5 h-3.5" />{String(hh).padStart(2,'0')}:{String(mm).padStart(2,'0')}:{String(ss).padStart(2,'0')}
-            </div>
+      <div className="absolute inset-x-6 inset-y-8 rounded-full bg-gradient-to-br from-forest-200/60 to-gold-200/70 blur-3xl" aria-hidden />
+      <div className="absolute w-full max-w-[440px] h-[92%] top-[4%] rounded-2xl bg-gold-100 border border-gold-200 rotate-[6deg] translate-x-5" aria-hidden />
+      <div className="absolute w-full max-w-[440px] h-[96%] top-[2%] rounded-2xl bg-forest-50 border border-forest-200 rotate-[3deg] translate-x-2.5" aria-hidden />
+      <div className="relative w-full max-w-[440px] rounded-2xl overflow-hidden bg-white border border-cream-300" style={{ boxShadow: '0 24px 48px -12px rgba(20,58,40,0.25)' }}>
+        <div className="px-4 py-3 flex items-center justify-between bg-gradient-to-r from-forest-700 via-forest-800 to-forest-950">
+          <div>
+            <p className="text-[10px] tracking-widest text-gold-300 font-bold">MOCK TEST · NEET</p>
+            <p className="text-[11px] text-cream-200 font-semibold">Chemistry · Q 63 of 180</p>
           </div>
-          {/* mock question */}
-          <div className="p-4">
-            <p className="text-sm font-extrabold leading-snug" style={{ color: '#1a1a1a' }}>Which of the following is NOT a Fundamental Right under Article 19 of the Indian Constitution?</p>
-            <div className="mt-3 space-y-2">
-              {[
-                { l: 'Freedom of Speech',     active: false },
-                { l: 'Right to Property',     active: true  },
-                { l: 'Freedom of Assembly',   active: false },
-                { l: 'Freedom of Movement',   active: false },
-              ].map((o, i) => (
-                <div key={i} className={`flex items-center gap-2 px-2.5 py-2 rounded-lg border ${o.active ? 'border-forest-700 bg-gradient-to-br from-forest-50 to-cream-100' : 'border-cream-300 bg-white/80'}`}>
-                  <span className={`w-6 h-6 rounded-md flex items-center justify-center text-[10px] font-extrabold ${o.active ? 'bg-gradient-to-br from-forest-700 to-forest-950 text-gold-300' : 'bg-cream-200 text-forest-800'}`}>{String.fromCharCode(65 + i)}</span>
-                  <span className="text-[12px] font-semibold" style={{ color: '#1a1a1a' }}>{o.l}</span>
-                  {o.active && <CheckCircle2 className="w-3.5 h-3.5 text-forest-700 ml-auto" />}
+          <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-gold-300/15 border border-gold-300/30 text-gold-300 font-extrabold text-sm tabular-nums">
+            <Clock className="w-3.5 h-3.5" />{String(hh).padStart(2, '0')}:{String(mm).padStart(2, '0')}:{String(ss).padStart(2, '0')}
+          </div>
+        </div>
+        <div className="p-4 sm:p-5">
+          <span className="inline-block text-[10px] font-bold text-gold-700 bg-gold-50 border border-gold-200 rounded-full px-2 py-0.5">Official · NEET 2018</span>
+          <p className="mt-2.5 font-serif text-[15px] leading-snug text-forest-950">Which of the following molecules represents the order of hybridisation sp², sp², sp, sp from left to right atoms?</p>
+          <div className="mt-3 space-y-2">
+            {opts.map((o, i) => {
+              const active = i === 1
+              return (
+                <div key={i} className={`flex items-center gap-2.5 px-3 py-2 rounded-xl border-2 ${active ? 'border-forest-700 bg-forest-50' : 'border-cream-300 bg-white'}`}>
+                  <span className={`w-6 h-6 rounded-full flex items-center justify-center text-[11px] font-extrabold ${active ? 'bg-gradient-to-br from-forest-700 to-forest-950 text-gold-300' : 'bg-cream-100 text-forest-800 border border-cream-300'}`}>{String.fromCharCode(65 + i)}</span>
+                  <span className="font-serif text-[13px] text-forest-950">{o}</span>
+                  {active && <CheckCircle2 className="w-4 h-4 text-forest-700 ml-auto" />}
                 </div>
-              ))}
-            </div>
-            <div className="mt-3 grid grid-cols-2 gap-2">
-              <div className="rounded-lg p-2 bg-cream-100 border border-cream-300">
-                <p className="text-[8px] tracking-widest font-bold text-forest-700/60">CONFIDENCE</p>
-                <p className="text-xs font-extrabold text-forest-900 mt-0.5">Sure</p>
-              </div>
-              <div className="rounded-lg p-2 bg-gradient-to-br from-gold-100 to-gold-200 border border-gold-300">
-                <p className="text-[8px] tracking-widest font-bold text-gold-700">PREDICTED RANK</p>
-                <p className="text-xs font-extrabold text-forest-900 mt-0.5">5,200 – 8,400</p>
-              </div>
-            </div>
+              )
+            })}
+          </div>
+          <div className="mt-4 flex items-center justify-between">
+            <span className="text-[11px] font-semibold text-forest-700/60">62 / 180 answered</span>
+            <span className="h-8 px-4 rounded-lg bg-gradient-to-br from-gold-300 to-gold-500 text-forest-950 text-xs font-extrabold flex items-center">Next</span>
           </div>
         </div>
       </div>
@@ -175,19 +143,18 @@ function HeroMockup() {
   )
 }
 
-// ============================ STATS BAR ============================
+// ============================ STATS BAR (real numbers) ============================
 function StatsBar() {
   const stats = [
-    { value: 4.1, suffix: ' Lakh+', label: 'Students' },
-    { value: 8,   suffix: '',        label: 'Exams Covered' },
-    { value: 50,  suffix: ',000+',  label: 'Questions' },
-    { value: 94,  suffix: '%',       label: 'Say Results Improved' },
+    { value: 2230, label: 'Official questions' },
+    { value: 14, label: 'Full papers' },
+    { value: 10, label: 'Years of NEET' },
+    { value: 3, label: 'Exams live' },
   ]
   return (
     <section className="relative bg-gradient-to-br from-forest-700 via-forest-800 to-forest-950">
-      <div className="absolute inset-0 opacity-30" style={{ backgroundImage: "url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.08 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>\")" }} />
-      <div className="container mx-auto px-4 py-12 lg:py-16 relative">
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-8 lg:gap-12">
+      <div className="container mx-auto px-4 py-7 lg:py-9 relative">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-8 lg:gap-12 text-center lg:text-left">
           {stats.map((s, i) => <StatItem key={i} {...s} />)}
         </div>
       </div>
@@ -195,7 +162,7 @@ function StatsBar() {
   )
 }
 
-function StatItem({ value, suffix, label }) {
+function StatItem({ value, label }) {
   const ref = useRef(null)
   const [shown, setShown] = useState(0)
   useEffect(() => {
@@ -205,8 +172,7 @@ function StatItem({ value, suffix, label }) {
         const start = Date.now(); const dur = 1400
         const tick = () => {
           const t = Math.min(1, (Date.now() - start) / dur)
-          const eased = 1 - Math.pow(1 - t, 3)
-          setShown(Number((value * eased).toFixed(value < 10 ? 1 : 0)))
+          setShown(Math.round(value * (1 - Math.pow(1 - t, 3))))
           if (t < 1) requestAnimationFrame(tick)
         }
         tick(); obs.disconnect()
@@ -217,45 +183,84 @@ function StatItem({ value, suffix, label }) {
   }, [value])
   return (
     <div ref={ref}>
-      <p className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-gold-400 whitespace-nowrap">{shown}<span className="text-gold-300">{suffix}</span></p>
-      <p className="mt-2 text-cream-200 text-sm font-semibold tracking-wide">{label}</p>
+      <p className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight text-gold-400 tabular-nums">{shown.toLocaleString('en-IN')}</p>
+      <p className="mt-1.5 text-cream-200 text-sm font-semibold">{label}</p>
     </div>
+  )
+}
+
+// ============================ EXAMS ============================
+function ExamCards() {
+  return (
+    <section id="exams" className="py-8 lg:py-10 relative">
+      <div className="container mx-auto px-4">
+        <SectionTitle eyebrow="Exams" title="Which exam are you preparing for?" sub="Each mock test is a real past paper, with the official answer key." />
+        <div className="grid md:grid-cols-3 gap-4 md:gap-5">
+          {LIVE_EXAMS.map(e => (
+            <Link key={e.code} href={e.href} className="group eb-card overflow-hidden flex flex-col hover:-translate-y-1 hover:shadow-card-hover transition-all">
+              <div className="relative bg-gradient-to-br from-forest-700 via-forest-800 to-forest-950 px-5 py-5 overflow-hidden">
+                <div className="absolute -right-10 -top-10 w-36 h-36 rounded-full bg-gold-400/15 blur-2xl" aria-hidden />
+                <div className="relative flex items-start justify-between">
+                  <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-gold-200 via-gold-300 to-gold-500 flex items-center justify-center shadow-gold-glow">
+                    <e.icon className="w-6 h-6 text-forest-900" />
+                  </div>
+                  <span className="inline-flex items-center gap-1 text-[10px] font-bold tracking-wide px-2 py-0.5 rounded-full bg-white/10 text-cream-100 border border-white/15">
+                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" /> LIVE
+                  </span>
+                </div>
+                <h3 className="relative mt-3 text-2xl font-black text-white">{e.code}</h3>
+                <p className="relative text-xs text-cream-200/70">{e.name}</p>
+              </div>
+              <div className="relative z-10 p-5 flex-1 flex flex-col">
+                <p className="text-sm text-forest-800"><b className="text-forest-950">{e.qs}</b> official questions</p>
+                <p className="text-xs text-forest-700/70 font-semibold mt-1">{e.papers}</p>
+                <p className="text-xs text-forest-700/70 font-semibold mt-0.5">{e.meta}</p>
+                <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-forest-700 group-hover:text-gold-700 transition">
+                  Take free mock test <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition" />
+                </span>
+              </div>
+            </Link>
+          ))}
+        </div>
+        <div className="mt-4 grid grid-cols-2 md:grid-cols-4 gap-2.5 md:gap-4">
+          {SOON_EXAMS.map(e => (
+            <div key={e.code} className="rounded-2xl border-2 border-dashed border-cream-300 bg-cream-50/60 p-3 md:p-4 flex items-center gap-3">
+              <div className="w-10 h-10 rounded-xl bg-cream-200 flex items-center justify-center flex-shrink-0"><e.icon className="w-5 h-5 text-forest-700/50" /></div>
+              <div>
+                <p className="font-extrabold text-sm text-forest-900/80">{e.code}</p>
+                <p className="flex items-center gap-1 text-[11px] text-forest-700/50 font-semibold"><Lock className="w-3 h-3" /> Coming soon</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
   )
 }
 
 // ============================ HOW IT WORKS ============================
 function HowItWorks() {
   const steps = [
-    { n: '01', icon: MessageCircle, title: 'Message Our WhatsApp Bot', body: '2-minute onboarding. Tell us your exam, target year, and budget.' },
-    { n: '02', icon: Brain,         title: 'Take Your First AI Mock Test', body: 'Live-generated by Gemini. NTA-style interface. Section-wise feedback.' },
-    { n: '03', icon: Trophy,        title: 'Get Your Expected Rank',     body: 'Detailed weak-area heatmap, predicted rank, and personalised study plan.' },
+    { n: '1', icon: GraduationCap, title: 'Pick your exam', body: 'Sign up free and choose NEET, JEE Main or SSC CGL.' },
+    { n: '2', icon: FileText, title: 'Take a real paper', body: 'A full previous-year paper with the real timer, sections and marking.' },
+    { n: '3', icon: BarChart3, title: 'See where you stand', body: 'Score, rank estimate, topic-wise report and every answer explained.' },
   ]
   return (
-    <section id="how" className="py-20 lg:py-24 relative">
+    <section id="how" className="py-8 lg:py-10 bg-cream-50/70 border-y border-cream-200">
       <div className="container mx-auto px-4">
-        <div className="text-center mb-14 max-w-2xl mx-auto">
-          <h2 className="font-black tracking-tight" style={{ color: '#1a1a1a', fontSize: 'clamp(2.25rem, 4vw, 3rem)' }}>How EduBridge works</h2>
-        </div>
-        <div className="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-5 relative">
-          {steps.map((s, i) => (
-            <div key={s.n} className="relative">
-              <div className="eb-card p-4 md:p-7 lg:p-8 h-full">
-                <div className="relative z-10">
-                  <div className="flex items-center justify-between">
-                    <span className="text-3xl md:text-5xl font-bold text-gold-500 leading-none">{s.n}</span>
-                    <div className="w-9 h-9 md:w-12 md:h-12 rounded-lg bg-forest-800 flex items-center justify-center">
-                      <s.icon className="w-5 h-5 text-gold-300" />
-                    </div>
-                  </div>
-                  <h3 className="mt-3 md:mt-5 font-bold text-base md:text-xl" style={{ color: '#1a1a1a' }}>{s.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed" style={{ color: '#1B4D35', opacity: 0.78 }}>{s.body}</p>
-                </div>
+        <SectionTitle eyebrow="How it works" title="Three steps to your real level" />
+        <div className="relative grid md:grid-cols-3 gap-3 md:gap-4">
+          <div className="hidden md:block absolute top-7 left-[16%] right-[16%] h-0.5 bg-gradient-to-r from-gold-300 via-forest-300 to-gold-300" aria-hidden />
+          {steps.map(s => (
+            <div key={s.n} className="relative flex md:flex-col md:items-center md:text-center items-start gap-3.5 rounded-2xl md:rounded-none bg-white md:bg-transparent border md:border-0 border-cream-300 p-4 md:p-0">
+              <div className="relative w-14 h-14 rounded-2xl bg-gradient-to-br from-forest-700 to-forest-950 flex items-center justify-center flex-shrink-0 shadow-card-soft ring-4 ring-cream-50">
+                <s.icon className="w-6 h-6 text-gold-300" />
+                <span className="absolute -top-2 -right-2 w-6 h-6 rounded-full bg-gold-400 text-forest-950 text-xs font-black flex items-center justify-center ring-2 ring-white">{s.n}</span>
               </div>
-              {i < steps.length - 1 && (
-                <div className="hidden md:flex absolute -right-3 top-1/2 -translate-y-1/2 z-10 items-center justify-center w-6 h-6 rounded-full bg-cream-100 border border-gold-300">
-                  <ChevronRight className="w-4 h-4 text-gold-500" />
-                </div>
-              )}
+              <div className="md:mt-3 md:max-w-[280px]">
+                <h3 className="font-black text-base md:text-lg text-forest-950">{s.title}</h3>
+                <p className="mt-0.5 text-sm leading-snug text-forest-800/75">{s.body}</p>
+              </div>
             </div>
           ))}
         </div>
@@ -264,170 +269,42 @@ function HowItWorks() {
   )
 }
 
-// ============================ EXAM CARDS ============================
-function ExamCards() {
-  return (
-    <section id="exams" className="py-20 lg:py-24 relative">
-      <div className="container mx-auto px-4">
-        <div className="text-center mb-14 max-w-2xl mx-auto">
-          <h2 className="font-black tracking-tight" style={{ color: '#1a1a1a', fontSize: 'clamp(2.25rem, 4vw, 3rem)' }}>Which Exam Are You Preparing For?</h2>
-          <p className="mt-3 text-forest-800/75 text-base">Click any card to take a free, full-length mock test — generated live by Gemini.</p>
-        </div>
-        <div className="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 md:gap-5">
-          {EXAMS.map((e, i) => (
-            <Link key={e.code} href={e.href} style={{ animationDelay: `${i * 80}ms` }} className="eb-fade-up eb-card p-4 md:p-6 group transition-all duration-300 hover:-translate-y-1 hover:shadow-card-hover hover:border-gold-400 border-2 border-cream-300/80">
-              <div className="relative z-10">
-                <div className="flex items-start justify-between">
-                  <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-forest-700 to-forest-900 group-hover:from-gold-300 group-hover:to-gold-500 transition flex items-center justify-center">
-                    <e.icon className="w-5 h-5 text-gold-300 group-hover:text-forest-900 transition" />
-                  </div>
-                  <span className="text-[10px] tracking-widest font-bold text-gold-600 bg-gold-50 border border-gold-200 rounded-full px-2 py-1">{e.gain}</span>
-                </div>
-                <h3 className="mt-4 text-xl md:text-3xl font-bold tracking-tight" style={{ color: '#1a1a1a' }}>{e.code}</h3>
-                <p className="text-sm font-semibold mt-0.5" style={{ color: '#1B4D35', opacity: 0.7 }}>{e.name}</p>
-                <p className="mt-4 text-sm text-forest-800/80">Students preparing: <b className="text-forest-950">{e.students}</b></p>
-                <div className="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-forest-700 group-hover:text-gold-700 transition">
-                  Take Free Mock Test <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition" />
-                </div>
-              </div>
-            </Link>
-          ))}
-        </div>
-      </div>
-    </section>
-  )
-}
-
-// ============================ CONVERSION FEAR (CEILING) ============================
-function CeilingFearSection() {
-  return (
-    <section id="ceiling" className="py-20 lg:py-24 relative">
-      <div className="container mx-auto px-4">
-        <div className="eb-card p-5 sm:p-8 lg:p-12 relative overflow-hidden">
-          <div className="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-gold-200/40 blur-3xl pointer-events-none" />
-          <div className="relative z-10 grid lg:grid-cols-[1fr_1.1fr] gap-10 items-center">
-            <div>
-              <h2 className="font-black tracking-tight" style={{ color: '#1a1a1a', fontSize: 'clamp(2rem, 3.6vw, 2.75rem)' }}>Self-Study Has a Ceiling. Here Is Where Most Students Hit It.</h2>
-              <div className="mt-5 space-y-3 text-base lg:text-lg leading-relaxed" style={{ color: '#1B4D35' }}>
-                <p>The average self-study student improves <b className="text-rose-600">8 marks</b> in 3 months.</p>
-                <p>The average coached student improves <b className="text-gold-700">31 marks</b> in the same period.</p>
-                <p className="text-forest-800/80">Our platform shows you exactly where you are — and what closes the gap.</p>
-              </div>
-              <div className="mt-7 flex flex-wrap gap-3">
-                <Link href="/login" className="eb-btn-primary text-base px-7 py-3.5">Find my ceiling <ArrowRight className="w-4 h-4" /></Link>
-                <Link href="/coaching/login" className="eb-btn-outline text-base px-7 py-3.5">For Coaching Partners</Link>
-              </div>
-            </div>
-
-            <CeilingGraph />
-          </div>
-        </div>
-      </div>
-    </section>
-  )
-}
-
-function CeilingGraph() {
-  // Two curves: self-study plateaus, coached rises. Gold fill between.
-  const W = 560, H = 320, padX = 50, padY = 36
-  const points = 12
-  const x = (i) => padX + (i / (points - 1)) * (W - padX * 2)
-  const y = (v) => H - padY - (v / 100) * (H - padY * 2)
-  const self = Array.from({ length: points }, (_, i) => {
-    // Logistic plateau around 52
-    const v = 32 + 22 * (1 - Math.exp(-i * 0.55))
-    return { x: x(i), y: y(v), v }
-  })
-  const coached = Array.from({ length: points }, (_, i) => {
-    const v = 32 + 4.6 * i // linear climb
-    return { x: x(i), y: y(Math.min(96, v)), v: Math.min(96, v) }
-  })
-  const pathSelf = self.map((p, i) => `${i === 0 ? 'M' : 'L'} ${p.x} ${p.y}`).join(' ')
-  const pathCoached = coached.map((p, i) => `${i === 0 ? 'M' : 'L'} ${p.x} ${p.y}`).join(' ')
-  // Gap polygon (between the two lines)
-  const fill = `M ${self[0].x} ${self[0].y} ` + coached.map(p => `L ${p.x} ${p.y}`).join(' ') + ' ' + self.slice().reverse().map(p => `L ${p.x} ${p.y}`).join(' ') + ' Z'
-  return (
-    <div className="rounded-2xl border-2 border-cream-300 bg-white/70 p-4 backdrop-blur">
-      <svg viewBox={`0 0 ${W} ${H}`} className="w-full h-auto" preserveAspectRatio="xMidYMid meet">
-        <defs>
-          <linearGradient id="gapGold" x1="0" x2="0" y1="0" y2="1">
-            <stop offset="0" stopColor="#D4AF37" stopOpacity="0.5" />
-            <stop offset="1" stopColor="#D4AF37" stopOpacity="0.15" />
-          </linearGradient>
-          <linearGradient id="coachLine" x1="0" x2="1">
-            <stop offset="0" stopColor="#B8941F" />
-            <stop offset="1" stopColor="#D4AF37" />
-          </linearGradient>
-        </defs>
-        <g stroke="#E6DECF" strokeDasharray="3 5">
-          {[0, 25, 50, 75, 100].map(v => <line key={v} x1={padX} x2={W - padX} y1={y(v)} y2={y(v)} />)}
-        </g>
-        <g fontSize="10" fill="#1B4D35" opacity="0.5">
-          {[0, 50, 100].map(v => <text key={v} x={padX - 8} y={y(v) + 3} textAnchor="end">{v}</text>)}
-        </g>
-        {/* Gap fill */}
-        <path d={fill} fill="url(#gapGold)" />
-        {/* Self-study */}
-        <path d={pathSelf} stroke="#B91C1C" strokeWidth="3" fill="none" />
-        {/* Coached */}
-        <path d={pathCoached} stroke="url(#coachLine)" strokeWidth="3" fill="none" />
-        {/* Points */}
-        {self.map((p, i) => <circle key={`s${i}`} cx={p.x} cy={p.y} r="3.5" fill="#B91C1C" />)}
-        {coached.map((p, i) => <circle key={`c${i}`} cx={p.x} cy={p.y} r="3.5" fill="#D4AF37" />)}
-        {/* Labels */}
-        <text x={coached[coached.length - 1].x - 6} y={coached[coached.length - 1].y - 10} fontSize="11" fill="#735907" fontWeight="700" textAnchor="end">WITH COACHING</text>
-        <text x={self[self.length - 1].x - 6} y={self[self.length - 1].y + 18} fontSize="11" fill="#B91C1C" fontWeight="700" textAnchor="end">SELF-STUDY CEILING</text>
-        <text x={padX} y={H - 8} fontSize="10" fill="#1B4D35" opacity="0.55">Months from start →</text>
-      </svg>
-      <div className="mt-3 flex flex-wrap gap-3 text-xs font-semibold" style={{ color: '#1B4D35' }}>
-        <span className="flex items-center gap-1.5"><span className="w-3 h-3 rounded bg-rose-600" /> Self-study (flattens at 52)</span>
-        <span className="flex items-center gap-1.5"><span className="w-3 h-3 rounded bg-gradient-to-br from-gold-400 to-gold-500" /> Coached (keeps climbing)</span>
-        <span className="flex items-center gap-1.5"><span className="w-3 h-3 rounded bg-gold-300/60" /> The gap (~31 marks)</span>
-      </div>
-    </div>
-  )
-}
-
-// ============================ TESTIMONIALS ============================
-function Testimonials() {
+// ============================ FEATURES ============================
+function Features() {
   const items = [
-    { name: 'Aman R.',   exam: 'UPSC 2024 · Rank 1,423',  delta: '+38 marks', quote: 'I sat with my report for 10 minutes. Then I called my coaching center. 6 months later I cleared Prelims.' },
-    { name: 'Saima B.',  exam: 'NEET 2024 · 632/720',     delta: '+44 marks', quote: 'The Blind Spot Report showed me exactly which questions I was over-confident on. Game changer.' },
-    { name: 'Vikram J.', exam: 'JEE Main · 99.2 percentile', delta: '+27 marks', quote: 'Topper DNA radar shocked me. I was attempting 94/100 — toppers attempted 78. Strategy > knowledge.' },
+    { icon: ShieldCheck, title: 'Official questions', body: 'Every mock question comes from a real past paper. Answers match the official keys.' },
+    { icon: Clock, title: 'Real exam screen', body: 'Timer, sections, mark-for-review and a question palette, like the actual exam.' },
+    { icon: BarChart3, title: 'Rank + weak areas', body: 'An estimated rank band and a topic-wise heatmap after every test.' },
+    { icon: RotateCcw, title: 'Revise your mistakes', body: 'Every question you got wrong is saved so you can solve it again.' },
+    { icon: PenLine, title: 'Rough paper', body: 'A built-in scratch pad for calculations, right on the test screen.' },
+    { icon: Smartphone, title: 'Made for mobile', body: 'Take a full test on your phone. Install it like an app.' },
   ]
   return (
-    <section className="py-20 lg:py-24">
+    <section id="features" className="py-8 lg:py-10">
       <div className="container mx-auto px-4">
-        <div className="text-center mb-12 max-w-2xl mx-auto">
-          <h2 className="font-black tracking-tight" style={{ color: '#1a1a1a', fontSize: 'clamp(2.25rem, 4vw, 3rem)' }}>What aspirants tell us.</h2>
-        </div>
-        <div className="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-5">
-          {items.map((t, i) => <TestimonialCard key={i} t={t} />)}
+        <SectionTitle eyebrow="Features" title="Everything you need on test day" />
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-5">
+          {items.map(f => (
+            <div key={f.title} className="group rounded-2xl border border-cream-300 bg-white p-5 md:p-6 hover:border-gold-400 hover:shadow-card-soft transition">
+              <div className="w-11 h-11 rounded-xl bg-gold-50 border border-gold-200 flex items-center justify-center group-hover:bg-gradient-to-br group-hover:from-gold-300 group-hover:to-gold-500 transition">
+                <f.icon className="w-5 h-5 text-gold-700 group-hover:text-forest-950 transition" />
+              </div>
+              <h3 className="mt-4 font-black text-lg text-forest-950">{f.title}</h3>
+              <p className="mt-1 text-sm text-forest-800/75 leading-relaxed">{f.body}</p>
+            </div>
+          ))}
         </div>
       </div>
     </section>
   )
 }
 
-function TestimonialCard({ t }) {
-  const [open, setOpen] = useState(false)
-  const long = t.quote.length > 90
+function SectionTitle({ eyebrow, title, sub }) {
   return (
-    <div className="eb-card p-4 md:p-6 flex flex-col h-full min-w-0">
-      <Quote className="w-6 h-6 md:w-8 md:h-8 text-gold-400 mb-2 md:mb-3 flex-shrink-0" strokeWidth={1.75} />
-      <p className={`text-sm md:text-base leading-relaxed text-forest-950 break-words ${open ? '' : 'line-clamp-4 md:line-clamp-none'}`}>“{t.quote}”</p>
-      {long && (
-        <button type="button" onClick={() => setOpen(o => !o)} className="md:hidden self-start mt-1 text-xs font-bold text-forest-700 underline underline-offset-2">
-          {open ? 'Read less' : 'Read more'}
-        </button>
-      )}
-      <div className="mt-auto pt-4">
-        <div className="pt-3 border-t border-cream-300">
-          <p className="font-bold text-sm md:text-base text-forest-950 truncate">{t.name}</p>
-          <p className="text-[11px] md:text-xs text-forest-700/70 font-medium leading-snug">{t.exam}</p>
-          <span className="inline-block mt-2 text-[11px] md:text-xs font-bold text-gold-700 bg-gold-50 border border-gold-200 rounded-md px-2 py-0.5">{t.delta}</span>
-        </div>
-      </div>
+    <div className="text-center mb-5 md:mb-7 max-w-2xl mx-auto">
+      <p className="text-xs font-black uppercase tracking-[0.2em] text-gold-600">{eyebrow}</p>
+      <h2 className="mt-1 font-black tracking-tight text-forest-950" style={{ fontSize: 'clamp(1.5rem, 3vw, 2.25rem)' }}>{title}</h2>
+      {sub && <p className="mt-3 text-forest-800/75 text-base">{sub}</p>}
     </div>
   )
 }
@@ -435,45 +312,20 @@ function TestimonialCard({ t }) {
 // ============================ FINAL CTA ============================
 function FinalCTA() {
   return (
-    <section className="relative py-20 lg:py-28">
+    <section className="relative pt-2 pb-8 lg:pb-10">
       <div className="container mx-auto px-4">
-        <div className="rounded-3xl px-6 py-16 lg:px-12 lg:py-24 text-center relative overflow-hidden" style={{ background: 'linear-gradient(135deg, #235F42 0%, #1B4D35 45%, #0E2A1D 100%)' }}>
-          <div className="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-gold-400/15 blur-3xl pointer-events-none" />
-          <div className="absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-gold-300/10 blur-3xl pointer-events-none" />
-          <div className="relative z-10 max-w-2xl mx-auto">
-            <h2 className="font-black tracking-tight text-gold-400" style={{ fontSize: 'clamp(2.5rem, 5vw, 4rem)' }}>Your Rank Is Waiting. Find It Now.</h2>
-            <p className="mt-5 text-cream-50 text-base lg:text-lg font-semibold">Free mock test. Real AI analysis. No signup fees. Takes 2 hours.</p>
-            <div className="mt-9 flex justify-center">
-              <Link href="/login" className="eb-btn-gold text-base px-8 py-4">Take Your Free Mock Test <ArrowRight className="w-4 h-4" /></Link>
+        <div className="rounded-3xl px-6 py-7 sm:px-10 sm:py-9 relative overflow-hidden" style={{ background: 'linear-gradient(135deg, #235F42 0%, #1B4D35 45%, #0E2A1D 100%)' }}>
+          <div className="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-gold-400/15 blur-3xl pointer-events-none" />
+          <div className="relative z-10 flex flex-col md:flex-row md:items-center md:justify-between gap-5 text-center md:text-left">
+            <div className="max-w-xl">
+              <h2 className="font-black tracking-tight text-gold-400 text-2xl sm:text-3xl lg:text-4xl leading-tight">Find your real level today.</h2>
+              <p className="mt-2 text-cream-100/90 text-sm sm:text-base">Take a full previous-year paper free. See your score, rank estimate and weak areas.</p>
             </div>
-            <p className="mt-5 text-xs text-cream-200/70">No credit card. No coaching upsell in the test itself. Just your real rank.</p>
+            <div className="flex flex-col items-center md:items-end gap-2 flex-shrink-0">
+              <Link href="/login" className="eb-btn-gold text-base px-7 py-3.5 whitespace-nowrap">Take Free Mock Test <ArrowRight className="w-4 h-4" /></Link>
+              <p className="text-xs text-cream-200/70">No credit card. Works on any phone.</p>
+            </div>
           </div>
-        </div>
-      </div>
-    </section>
-  )
-}
-
-// ============================ SOCIAL TICKER ============================
-function SocialTicker() {
-  const list = [...TICKER, ...TICKER] // doubled for seamless loop
-  return (
-    <section className="relative" style={{ background: 'linear-gradient(135deg, #1B4D35, #0E2A1D)' }}>
-      <div className="absolute inset-y-0 left-0 w-24 z-10 pointer-events-none" style={{ background: 'linear-gradient(90deg, #1B4D35, transparent)' }} />
-      <div className="absolute inset-y-0 right-0 w-24 z-10 pointer-events-none" style={{ background: 'linear-gradient(270deg, #0E2A1D, transparent)' }} />
-      <div className="container mx-auto px-4 py-4">
-        <div className="flex items-center gap-3 text-xs text-gold-400 font-bold tracking-widest uppercase">
-          <Radio className="w-3.5 h-3.5" /> Live activity feed
-          <span className="flex items-center gap-1 text-emerald-300"><span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" /> LIVE</span>
-        </div>
-      </div>
-      <div className="overflow-hidden">
-        <div className="eb-ticker-track flex gap-12 whitespace-nowrap pb-5">
-          {list.map((t, i) => (
-            <div key={i} className="text-gold-300 text-sm font-semibold flex items-center gap-2 flex-shrink-0">
-              <span className="w-1.5 h-1.5 rounded-full bg-gold-400" />{t}
-            </div>
-          ))}
         </div>
       </div>
     </section>
@@ -482,34 +334,67 @@ function SocialTicker() {
 
 // ============================ FOOTER ============================
 function Footer() {
+  const cols = [
+    { title: 'Exams', links: [['NEET', '/login'], ['JEE Main', '/login'], ['SSC CGL', '/login'], ['UPSC · coming soon', null]] },
+    { title: 'Practice', links: [['Mock tests', '/login'], ['Previous year papers', '/login'], ['AI doubt solver', '/login'], ['Study plan', '/login']] },
+    { title: 'Company', links: [['How it works', '#how'], ['For coaching partners', '/demo'], ['Partner login', '/coaching/login'], ['Contact us', 'mailto:contact@edubridge.in']] },
+  ]
   return (
-    <footer className="relative" style={{ background: '#0E2A1D' }}>
-      <div className="container mx-auto px-4 py-12 grid lg:grid-cols-3 gap-8 items-start">
-        <div className="flex items-center gap-2.5">
-          <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-forest-600 to-forest-800 flex items-center justify-center shadow-card-soft">
-            <GraduationCap className="w-5 h-5 text-gold-300" />
+    <footer className="relative overflow-hidden" style={{ background: 'linear-gradient(180deg, #0E2A1D 0%, #0A2016 100%)' }}>
+      <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-[700px] h-[300px] rounded-full bg-gold-400/[0.06] blur-3xl pointer-events-none" />
+      <div className="relative container mx-auto px-4 pt-10 lg:pt-12 pb-6">
+        <div className="grid grid-cols-2 lg:grid-cols-12 gap-x-6 gap-y-8">
+          {/* Brand */}
+          <div className="col-span-2 lg:col-span-4">
+            <div className="flex items-center gap-2.5">
+              <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-gold-300 to-gold-500 flex items-center justify-center shadow-gold-glow">
+                <GraduationCap className="w-5 h-5 text-forest-950" />
+              </div>
+              <div>
+                <p className="font-black text-lg text-cream-50 leading-none">EduBridge</p>
+                <p className="text-[10px] tracking-[0.25em] text-gold-400 font-bold leading-none mt-1">INDIA</p>
+              </div>
+            </div>
+            <p className="mt-4 text-sm text-cream-200/70 leading-relaxed max-w-xs">Real previous-year papers, exam-style mock tests and an honest rank prediction. Built for Indian aspirants.</p>
+            <div className="mt-5 flex flex-wrap gap-2">
+              <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 h-10 px-4 rounded-xl bg-emerald-500/15 border border-emerald-400/30 text-emerald-200 text-sm font-bold hover:bg-emerald-500/25 transition">
+                <MessageCircle className="w-4 h-4" /> Chat on WhatsApp
+              </a>
+              <a href="mailto:contact@edubridge.in" className="inline-flex items-center gap-2 h-10 px-4 rounded-xl bg-white/5 border border-white/10 text-cream-100 text-sm font-bold hover:bg-white/10 transition">
+                contact@edubridge.in
+              </a>
+            </div>
           </div>
-          <div>
-            <p className="font-extrabold text-cream-50 leading-none">EduBridge</p>
-            <p className="text-[10px] tracking-widest text-gold-400 font-semibold leading-none mt-0.5">INDIA</p>
+
+          {/* Link columns */}
+          {cols.map(c => (
+            <div key={c.title} className="lg:col-span-2">
+              <p className="text-xs font-black uppercase tracking-widest text-gold-400">{c.title}</p>
+              <ul className="mt-4 space-y-2.5">
+                {c.links.map(([label, href]) => (
+                  <li key={label}>
+                    {href
+                      ? <a href={href} className="text-sm text-cream-200/80 hover:text-gold-300 transition">{label}</a>
+                      : <span className="text-sm text-cream-200/40">{label}</span>}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+
+          {/* CTA */}
+          <div className="col-span-2 lg:col-span-2">
+            <p className="text-xs font-black uppercase tracking-widest text-gold-400">Start free</p>
+            <p className="mt-4 text-sm text-cream-200/80">Find your real rank in one mock test.</p>
+            <Link href="/login" className="mt-4 inline-flex items-center gap-2 h-10 px-4 rounded-xl bg-gradient-to-br from-gold-300 to-gold-500 text-forest-950 text-sm font-extrabold shadow-gold-glow hover:brightness-105 transition">
+              Take a mock test <ArrowRight className="w-4 h-4" />
+            </Link>
           </div>
         </div>
-        <nav className="flex flex-wrap gap-x-8 gap-y-3 justify-center text-sm font-semibold text-cream-200">
-          <a href="#exams" className="hover:text-gold-300">Exams</a>
-          <a href="#how" className="hover:text-gold-300">How it works</a>
-          <Link href="/demo" className="hover:text-gold-300">For Coaching Partners</Link>
-          <Link href="/coaching/login" className="hover:text-gold-300">Partner Login</Link>
-          <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="hover:text-gold-300">WhatsApp</a>
-          <a href="mailto:contact@edubridge.in" className="hover:text-gold-300">Contact</a>
-        </nav>
-        <div className="text-sm text-cream-200 lg:text-right space-y-1">
-          <p className="flex items-center gap-2 lg:justify-end"><MessageCircle className="w-4 h-4 text-gold-400" /> WhatsApp: REPLACE_WITH_CONTACT_DETAILS</p>
-          <p className="flex items-center gap-2 lg:justify-end"><BookOpen className="w-4 h-4 text-gold-400" /> contact@edubridge.in</p>
-        </div>
-      </div>
-      <div className="border-t border-forest-700/50">
-        <div className="container mx-auto px-4 py-4 text-[11px] text-cream-200/60 text-center font-semibold">
-          EduBridge India. AI-powered exam preparation. Not affiliated with NTA, UPSC, or any government body.
+
+        <div className="mt-8 pt-5 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-3 text-[11px] sm:text-xs text-cream-200/50 text-center md:text-left">
+          <p>© {new Date().getFullYear()} EduBridge India. All rights reserved.</p>
+          <p>Not affiliated with NTA, UPSC, SSC or any government body.</p>
         </div>
       </div>
     </footer>
@@ -520,7 +405,6 @@ function Logo() {
   return (
     <div className="w-10 h-10 relative rounded-xl bg-gradient-to-br from-forest-700 via-forest-800 to-forest-950 flex items-center justify-center shadow-card-soft">
       <GraduationCap className="w-5 h-5 text-gold-300" />
-      <span className="absolute -bottom-1 -right-1 w-3 h-3 rounded-full bg-gold-400 border-2 border-cream-100" />
     </div>
   )
 }

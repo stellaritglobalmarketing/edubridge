@@ -22,7 +22,9 @@ export async function OPTIONS() { return cors(new NextResponse(null, { status: 2
 const CLASSES = ['Class 9', 'Class 10', 'Class 11', 'Class 12', 'Graduated']
 const EXAMS = ['upsc', 'neet', 'jee', 'jkpsc', 'jkssb', 'banking', 'ssc']
 // Only exams that have real papers loaded.
-const TEST_EXAMS = ['neet', 'jee', 'ssc']
+// Only NEET has a question bank right now. JEE/SSC stay closed until their papers are added
+// (otherwise every question is generated live by AI, which is slow and unreliable).
+const TEST_EXAMS = ['neet']
 const EXAM_LABELS = { upsc: 'UPSC', neet: 'NEET', jee: 'JEE', jkpsc: 'JKPSC', jkssb: 'JKSSB', banking: 'Banking', ssc: 'SSC' }
 
 const memorySessionStore = new Map()
@@ -448,12 +450,8 @@ async function handleRoute(request, { params }) {
         if (pyq) return ok({ question: { ...pyq, ...(await reviewedOverride(pyq.pyqId || pyq.id)), _sectionId: sectionId }, sectionId, questionNumber, totalInSection })
       }
 
-      if (!TEST_EXAMS.includes(examType)) return err('This test is closed until real papers are added.', 403)
-      const question = await generateSingleQuestion({
-        examType, sectionId, questionNumber, totalInSection, seenTopics, recentTypes,
-      })
-
-      return ok({ question, sectionId, questionNumber, totalInSection })
+      // Test questions come only from the JSON question bank, never from AI.
+      return err('No question available in the question bank for this section.', 404)
     }
 
     // ---- LEGACY: bulk generation, kept for backward compatibility ----
@@ -461,6 +459,7 @@ async function handleRoute(request, { params }) {
     // /test/start + /test/question above). Left here in case any other
     // feature still depends on getting a whole section in one call.
     if (route === '/test/generate' && method === 'POST') {
+      return err('Bulk AI test generation is disabled. Tests use the question bank.', 410)
       const { examType = 'upsc', userId = null, seenTopics = [] } = await request.json()
       if (!TEST_EXAMS.includes(examType)) return err('This test is closed until real papers are added.', 403)
       const cfg = getExam(examType)
@@ -773,6 +772,22 @@ async function handleRoute(request, { params }) {
       const examType = (url.searchParams.get('examType') || 'upsc').toLowerCase()
       const seedDay = new Date().toISOString().slice(0, 10)
       const bank = { upsc: { question: 'Which committee recommended GST in India?', options: ['Kelkar Committee','Raja Chelliah Committee','Vijay Kelkar Committee on FRBM','L.K. Jha Committee'], correctAnswer: 0, explanation: 'The Kelkar Committee (2003) is widely credited with the conceptual blueprint of GST in India.', topic: 'Economy' }, neet: { question: 'Which hormone is secreted by alpha cells of the islets of Langerhans?', options: ['Insulin','Glucagon','Somatostatin','Gastrin'], correctAnswer: 1, explanation: 'Alpha cells secrete glucagon; beta cells secrete insulin.', topic: 'Human Physiology' }, jee: { question: 'The escape velocity from the surface of Earth is approximately:', options: ['7.9 km/s','11.2 km/s','15.0 km/s','22.4 km/s'], correctAnswer: 1, explanation: 'Escape velocity v = sqrt(2gR) ≈ 11.2 km/s.', topic: 'Gravitation' }, jkpsc: { question: 'The Treaty of Amritsar (1846) was signed between:', options: ['British and Sikhs','British and Dogras','British and Mughals','Sikhs and Dogras'], correctAnswer: 1, explanation: 'Signed between East India Company and Maharaja Gulab Singh.', topic: 'J&K History' }, jkssb: { question: 'The largest district by area in J&K is:', options: ['Kishtwar','Doda','Kupwara','Anantnag'], correctAnswer: 0, explanation: 'Kishtwar is the largest district by area in J&K.', topic: 'Geography' }, ssc: { question: 'If 2x + 3y = 12 and 3x + 2y = 13, then x + y =', options: ['3','4','5','6'], correctAnswer: 2, explanation: 'Adding both: 5x + 5y = 25 ⇒ x + y = 5.', topic: 'Algebra' }, banking: { question: 'CRR is the percentage of:', options: ['Total deposits with RBI','Demand deposits with RBI','Net Demand and Time Liabilities (NDTL) with RBI','Time deposits with RBI'], correctAnswer: 2, explanation: 'CRR is the portion of NDTL that banks must maintain as cash with the RBI.', topic: 'Banking' } }
+      // Real exam question of the day: same for everyone on a date, from the official bank
+      const pool = examType === 'neet'
+        ? (await import('@/lib/pyqBank')).PYQ_BANK
+        : (await import('@/lib/paperBank')).allPaperQuestions(examType)
+      const usable = pool
+        .filter(q => q.type !== 'numerical' && !q.imageFull && Array.isArray(q.options) && q.options.length === 4 && q.explanation !== undefined)
+      if (usable.length) {
+        let h = 0
+        for (const c of seedDay + examType) h = (h * 31 + c.charCodeAt(0)) >>> 0
+        const q = usable[h % usable.length]
+        const M = { jan: 'Jan', feb: 'Feb', mar: 'Mar', apr: 'Apr', may: 'May', jun: 'Jun', jul: 'Jul', aug: 'Aug', sep: 'Sep', oct: 'Oct', nov: 'Nov', dec: 'Dec' }
+        const pk = (q.paperKey || '').match(/^(jee|ssc)-(\d{4})-(\d{2})([a-z]{3})-(?:s|t)(\d)$/)
+        const label = pk ?  `${pk[1] === 'jee' ? 'JEE Main' : 'SSC CGL'} ${pk[2]} · ${+pk[3]} ${M[pk[4]]} · Shift ${pk[5]}` : (q.sourceLabel || 'Official paper')
+        const realExplanation = /^correct answer\s*:/i.test(q.explanation || '') ? '' : (q.explanation || '')
+        return ok({ date: seedDay, examType, question: { question: q.question, options: q.options, correctAnswer: q.correctAnswer, explanation: realExplanation, topic: q.topic || q.subject || '', image: q.image || null, source: label } })
+      }
       return ok({ date: seedDay, examType, question: bank[examType] || bank.upsc })
     }
 

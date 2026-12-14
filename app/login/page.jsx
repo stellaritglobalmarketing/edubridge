@@ -4,7 +4,7 @@ import { Suspense, useEffect, useState } from 'react'
 import { useRouter, useSearchParams } from 'next/navigation'
 import Link from 'next/link'
 import { toast } from 'sonner'
-import { GraduationCap, ArrowLeft, Smartphone, Loader2, Sparkles, RotateCw } from 'lucide-react'
+import { GraduationCap, ArrowLeft, ArrowRight, Smartphone, Loader2, Sparkles, RotateCw, ShieldCheck, CheckCircle2 } from 'lucide-react'
 import { saveUser, getUser } from '@/lib/userStore'
 
 function LoginPageInner() {
@@ -62,47 +62,73 @@ function LoginPageInner() {
   }
 
   return (
-    <div className="min-h-screen relative overflow-hidden">
-      <div className="eb-blob bg-forest-200/40 w-[500px] h-[500px] -top-32 -left-32" />
-      <div className="eb-blob bg-gold-200/40 w-[400px] h-[400px] -bottom-32 -right-32" />
+    <div className="min-h-screen bg-white lg:grid lg:grid-cols-[1fr_1.1fr]">
+      {/* Left: brand panel (desktop) */}
+      <aside className="hidden lg:flex relative overflow-hidden flex-col justify-between p-10 xl:p-14 bg-gradient-to-br from-forest-700 via-forest-800 to-forest-950">
+        <div className="absolute -top-32 -right-24 w-96 h-96 rounded-full bg-gold-400/15 blur-3xl" aria-hidden />
+        <div className="absolute -bottom-40 -left-24 w-96 h-96 rounded-full bg-forest-500/25 blur-3xl" aria-hidden />
+        <Link href="/" className="relative flex items-center gap-2.5">
+          <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-gold-300 to-gold-500 flex items-center justify-center shadow-gold-glow"><GraduationCap className="w-5 h-5 text-forest-950" /></div>
+          <div>
+            <p className="font-black text-lg text-white leading-none">EduBridge</p>
+            <p className="text-[10px] tracking-[0.25em] text-gold-400 font-bold leading-none mt-1">INDIA</p>
+          </div>
+        </Link>
+        <div className="relative">
+          <h2 className="text-4xl xl:text-5xl font-black text-white leading-[1.08] tracking-tight">Practise on the <span className="text-gold-400">real paper</span>.</h2>
+          <p className="mt-4 text-cream-200/80 text-lg max-w-md">Full mock tests from actual NEET, JEE Main and SSC CGL papers.</p>
+          <ul className="mt-8 space-y-3.5">
+            {['2,230 official previous-year questions', 'Exam-style timer, sections and marking', 'Score, rank estimate and weak-area report'].map(t => (
+              <li key={t} className="flex items-center gap-3 text-cream-50 font-semibold">
+                <span className="w-7 h-7 rounded-full bg-gold-400/20 border border-gold-400/40 flex items-center justify-center flex-shrink-0"><CheckCircle2 className="w-4 h-4 text-gold-300" /></span>{t}
+              </li>
+            ))}
+          </ul>
+        </div>
+        <p className="relative text-xs text-cream-200/50">Not affiliated with NTA, SSC or any government body.</p>
+      </aside>
 
-      <header className="relative z-10 border-b border-cream-300 backdrop-blur-xl bg-cream-100/70">
-        <div className="container mx-auto px-4 h-16 flex items-center justify-between">
-          <Link href="/" className="flex items-center gap-2.5">
+      {/* Right: form */}
+      <main className="min-h-screen flex flex-col">
+        <header className="h-16 px-5 sm:px-8 flex items-center justify-between border-b lg:border-b-0 border-cream-200">
+          <Link href="/" className="flex lg:hidden items-center gap-2.5">
             <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-forest-700 to-forest-950 flex items-center justify-center"><GraduationCap className="w-4 h-4 text-gold-300" /></div>
             <span className="font-extrabold tracking-tight text-forest-900">EduBridge India</span>
           </Link>
-          <Link href="/" className="text-sm text-forest-700/70 flex items-center gap-1 hover:text-forest-900 font-semibold"><ArrowLeft className="w-4 h-4" /> Back</Link>
-        </div>
-      </header>
+          <Link href="/" className="ml-auto text-sm text-forest-700/70 flex items-center gap-1 hover:text-forest-900 font-semibold"><ArrowLeft className="w-4 h-4" /> Back to home</Link>
+        </header>
 
-      <div className="relative z-10 flex-1 flex items-center justify-center px-4 py-8 sm:py-12">
-        <div className="w-full max-w-md eb-card p-5 sm:p-8">
-          <div className="relative z-10">
-            <div className="flex justify-center mb-6">
-              <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-gold-200 to-gold-400 flex items-center justify-center shadow-gold-glow">
-                <Smartphone className="w-7 h-7 text-forest-900" />
-              </div>
+        <div className="flex-1 flex items-center justify-center px-5 py-8 sm:py-12">
+          <div className="w-full max-w-sm">
+            <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-gold-200 to-gold-400 flex items-center justify-center shadow-gold-glow">
+              {step === 'phone' ? <Smartphone className="w-6 h-6 text-forest-900" /> : <ShieldCheck className="w-6 h-6 text-forest-900" />}
             </div>
-            <h1 className="text-2xl sm:text-3xl font-black text-center text-forest-950">{step === 'phone' ? 'Login with phone' : 'Enter OTP'}</h1>
-            <p className="text-sm text-forest-700/70 text-center mt-2">{step === 'phone' ? 'We will send a one-time password via SMS.' : `Sent to +91 ${phone}`}</p>
+            <h1 className="mt-5 text-2xl sm:text-3xl font-black text-forest-950">{step === 'phone' ? 'Welcome! Log in' : 'Enter the OTP'}</h1>
+            <p className="text-sm text-forest-700/70 mt-1.5">{step === 'phone' ? 'Use your mobile number. We will send a one-time password by SMS.' : <>We sent a 6-digit code to <b className="text-forest-900">+91 {phone}</b></>}</p>
+
+            {/* step dots */}
+            <div className="flex items-center gap-1.5 mt-5" aria-hidden>
+              <span className="h-1.5 w-8 rounded-full bg-forest-700" />
+              <span className={`h-1.5 w-8 rounded-full ${step === 'otp' ? 'bg-forest-700' : 'bg-cream-300'}`} />
+            </div>
 
             <div id="recaptcha-container" />
 
             {step === 'phone' ? (
-              <div className="mt-8 space-y-4">
-                <div className="flex gap-2">
-                  <div className="flex items-center px-3 rounded-xl border-2 border-cream-300 bg-cream-50 text-sm font-bold text-forest-800">+91</div>
-                  <input value={phone} onChange={e => setPhone(e.target.value.replace(/\D/g,'').slice(0,10))} onKeyDown={e => e.key === 'Enter' && !loading && sendOtp()} placeholder="98765 43210" inputMode="numeric" className="flex-1 min-w-0 w-full h-12 px-4 rounded-xl border-2 border-cream-300 bg-white/80 text-base font-semibold text-forest-900 focus:outline-none focus:border-forest-600 transition" />
+              <div className="mt-6 space-y-4">
+                <label className="block text-xs font-bold uppercase tracking-wider text-forest-700/70">Mobile number</label>
+                <div className="flex h-12 rounded-xl border-2 border-cream-300 bg-white focus-within:border-forest-600 transition overflow-hidden -mt-2">
+                  <span className="flex items-center px-3.5 bg-cream-50 border-r border-cream-300 text-sm font-bold text-forest-800">🇮🇳 +91</span>
+                  <input value={phone} onChange={e => setPhone(e.target.value.replace(/\D/g,'').slice(0,10))} onKeyDown={e => e.key === 'Enter' && !loading && sendOtp()} placeholder="98765 43210" inputMode="numeric" autoFocus className="flex-1 min-w-0 px-4 text-base font-semibold text-forest-900 bg-transparent focus:outline-none" />
                 </div>
-                <button onClick={sendOtp} disabled={loading} className="eb-btn-primary w-full disabled:opacity-50 disabled:cursor-not-allowed py-3.5">
-                  {loading ? <Loader2 className="w-4 h-4 animate-spin" /> : 'Send OTP'}
+                <button onClick={sendOtp} disabled={loading} className="eb-btn-primary w-full disabled:opacity-50 disabled:cursor-not-allowed py-3.5 justify-center">
+                  {loading ? <Loader2 className="w-4 h-4 animate-spin" /> : <>Send OTP <ArrowRight className="w-4 h-4" /></>}
                 </button>
               </div>
             ) : (
-              <div className="mt-8 space-y-4">
-                <input value={otp} onChange={e => setOtp(e.target.value.replace(/\D/g,'').slice(0,6))} onKeyDown={e => e.key === 'Enter' && !loading && verifyOtp()} autoFocus placeholder="• • • • • •" inputMode="numeric" className="w-full text-center text-3xl tracking-[0.5em] h-16 font-extrabold rounded-xl border-2 border-cream-300 bg-white/80 text-forest-900 focus:outline-none focus:border-gold-400 transition" />
-                <button onClick={verifyOtp} disabled={loading} className="eb-btn-primary w-full disabled:opacity-50 py-3.5">
+              <div className="mt-6 space-y-4">
+                <input value={otp} onChange={e => setOtp(e.target.value.replace(/\D/g,'').slice(0,6))} onKeyDown={e => e.key === 'Enter' && !loading && verifyOtp()} autoFocus placeholder="• • • • • •" inputMode="numeric" className="w-full text-center text-2xl sm:text-3xl tracking-[0.5em] h-14 sm:h-16 font-extrabold rounded-xl border-2 border-cream-300 bg-white text-forest-900 focus:outline-none focus:border-gold-400 transition" />
+                <button onClick={verifyOtp} disabled={loading} className="eb-btn-primary w-full disabled:opacity-50 py-3.5 justify-center">
                   {loading ? <Loader2 className="w-4 h-4 animate-spin" /> : 'Verify & Continue'}
                 </button>
                 <div className="flex items-center justify-between gap-3 text-sm">
@@ -111,14 +137,14 @@ function LoginPageInner() {
                     <RotateCw className="w-3.5 h-3.5" />{resendIn > 0 ? `Resend in ${resendIn}s` : 'Resend OTP'}
                   </button>
                 </div>
-                <p className="text-xs text-forest-700/60 text-center">Did not receive OTP? Check if number is correct or try resending.</p>
               </div>
             )}
 
-            <p className="mt-7 text-xs text-forest-700/50 text-center"><Sparkles className="w-3 h-3 inline mr-1" />Demo mode: any 6-digit OTP works.</p>
+            <p className="mt-6 text-xs text-forest-700/50 flex items-center gap-1.5"><Sparkles className="w-3 h-3" />Demo mode: any 6-digit OTP works.</p>
+            <p className="mt-2 text-xs text-forest-700/50">By continuing you agree to receive an SMS for login.</p>
           </div>
         </div>
-      </div>
+      </main>
     </div>
   )
 }

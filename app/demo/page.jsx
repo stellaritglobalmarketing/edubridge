@@ -6,12 +6,12 @@ import { toast } from 'sonner'
 import { GraduationCap, ArrowLeft, Users, Flame, TrendingUp, Target, MousePointer2, Trophy, Sparkles, CheckCircle2, Building2, Phone, Mail, ArrowRight, Crown } from 'lucide-react'
 
 const STATS = [
-  { label: 'Total Students',              value: '3,247',     icon: Users },
-  { label: 'Tests Taken Today',           value: '847',       icon: Flame },
-  { label: 'Avg Score Improvement',       value: '+31',       sub: 'marks',  icon: TrendingUp },
-  { label: 'Questions in Bank',           value: '50,000+',   icon: Target },
-  { label: 'High Intent Leads (week)',    value: '127',       icon: MousePointer2, highlight: true },
-  { label: 'Coaching Conversions (month)',value: '43',        icon: Trophy, highlight: true },
+  { label: 'Official questions',  value: '2,230', icon: Target },
+  { label: 'Full past papers',    value: '14',    icon: Flame },
+  { label: 'Exams live',          value: '3',     sub: 'NEET · JEE · SSC', icon: Trophy },
+  { label: 'Years of NEET',       value: '10',    icon: TrendingUp },
+  { label: 'Lead profile fields', value: '7',     sub: 'score, weak areas…', icon: MousePointer2, highlight: true },
+  { label: 'Upfront cost',        value: '₹0',    sub: 'on pay-per-enrollment', icon: Users, highlight: true },
 ]
 
 const VALUE_CARDS = [
@@ -22,11 +22,11 @@ const VALUE_CARDS = [
 ]
 
 const LEADS = [
-  { name: 'Aarav Sharma',    state: 'Delhi',      exam: 'UPSC', score: 86, target: 120, tests: 7,  weak: ['Environment','Economy'],     intent: 92, clicks: 3 },
-  { name: 'Saima Bhat',      state: 'Srinagar',   exam: 'UPSC', score: 74, target: 110, tests: 5,  weak: ['Modern History','Polity'],   intent: 88, clicks: 2 },
-  { name: 'Rohan Mehta',     state: 'Mumbai',     exam: 'UPSC', score: 92, target: 130, tests: 9,  weak: ['Geography','Science & Tech'],intent: 84, clicks: 4 },
-  { name: 'Priya Iyer',      state: 'Chennai',    exam: 'UPSC', score: 68, target: 105, tests: 4,  weak: ['Polity','Current Affairs'],  intent: 81, clicks: 1 },
-  { name: 'Faisal Ahmad',    state: 'Jammu',      exam: 'UPSC', score: 79, target: 115, tests: 6,  weak: ['Environment'],               intent: 77, clicks: 2 },
+  { name: 'Student A', state: 'Delhi',    exam: 'NEET', score: 512, target: 620, tests: 7, weak: ['Genetics', 'Thermodynamics'],   intent: 92, clicks: 3 },
+  { name: 'Student B', state: 'Srinagar', exam: 'NEET', score: 468, target: 600, tests: 5, weak: ['Organic Chemistry', 'Optics'],   intent: 88, clicks: 2 },
+  { name: 'Student C', state: 'Mumbai',   exam: 'JEE',  score: 142, target: 200, tests: 9, weak: ['Calculus', 'Electrostatics'],    intent: 84, clicks: 4 },
+  { name: 'Student D', state: 'Chennai',  exam: 'SSC',  score: 118, target: 160, tests: 4, weak: ['Reasoning', 'English'],          intent: 81, clicks: 1 },
+  { name: 'Student E', state: 'Jammu',    exam: 'JEE',  score: 128, target: 190, tests: 6, weak: ['Mechanics'],                     intent: 77, clicks: 2 },
 ]
 
 const FUNNEL = [
@@ -47,9 +47,9 @@ const EXAMS = ['UPSC','NEET','JEE','JKPSC','JKSSB','SSC','Banking']
 
 export default function DemoPage() {
   return (
-    <div className="min-h-screen bg-cream-100 eb-dotgrid">
+    <div className="min-h-screen bg-white">
       {/* Nav */}
-      <header className="sticky top-0 z-50 backdrop-blur-xl bg-cream-100/80 border-b border-cream-300">
+      <header className="sticky top-0 z-50 backdrop-blur-xl bg-white/85 border-b border-cream-300">
         <div className="container mx-auto px-4 h-16 flex items-center justify-between">
           <Link href="/" className="flex items-center gap-2.5">
             <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-forest-700 to-forest-950 flex items-center justify-center"><GraduationCap className="w-4 h-4 text-gold-300" /></div>
@@ -66,18 +66,18 @@ export default function DemoPage() {
       </header>
 
       {/* Hero */}
-      <section className="py-14 lg:py-20">
+      <section className="pt-8 pb-7 lg:pt-12 lg:pb-9">
         <div className="container mx-auto px-4 max-w-4xl text-center">
-          <div className="eb-pill eb-pill-gold mx-auto mb-4"><Sparkles className="w-3.5 h-3.5" /> For coaching partners</div>
-          <h1 className="font-black tracking-tight leading-tight" style={{ color: '#1a1a1a', fontSize: 'clamp(2.25rem, 5vw, 3.75rem)' }}>The most qualified exam-prep leads in India.</h1>
-          <p className="mt-5 text-lg lg:text-xl font-semibold" style={{ color: '#1B4D35' }}>EduBridge runs AI mock tests for 3,000+ aspirants. We hand you their <b>full profile</b> at the exact moment they realise they need coaching.</p>
+          <div className="eb-pill eb-pill-gold mx-auto mb-3"><Sparkles className="w-3.5 h-3.5" /> For coaching partners</div>
+          <h1 className="font-black tracking-tight leading-tight" style={{ color: '#1a1a1a', fontSize: 'clamp(1.9rem, 3.8vw, 3rem)' }}>Exam-prep leads who are ready to enrol.</h1>
+          <p className="mt-3 text-base lg:text-lg font-medium max-w-2xl mx-auto" style={{ color: '#1B4D35' }}>EduBridge runs real previous-year mock tests for exam aspirants. We hand you their <b>full profile</b> at the exact moment they realise they need coaching.</p>
         </div>
       </section>
 
       {/* Stats strip */}
       <section>
         <div className="container mx-auto px-4">
-          <div className="rounded-3xl p-6 lg:p-8 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 lg:gap-6 relative overflow-hidden" style={{ background: 'linear-gradient(135deg, #1B4D35, #143A28 60%, #0E2A1D)' }}>
+          <div className="rounded-3xl p-5 lg:p-6 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 lg:gap-6 relative overflow-hidden" style={{ background: 'linear-gradient(135deg, #1B4D35, #143A28 60%, #0E2A1D)' }}>
             <div className="absolute inset-0 opacity-25 pointer-events-none" style={{ backgroundImage: "url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.08 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>\")" }} />
             {STATS.map((s, i) => (
               <div key={i} className="relative">
@@ -92,9 +92,9 @@ export default function DemoPage() {
       </section>
 
       {/* Value cards */}
-      <section className="py-16 lg:py-20">
+      <section className="py-10 lg:py-12">
         <div className="container mx-auto px-4">
-          <h2 className="text-center font-black tracking-tight mb-10" style={{ color: '#1a1a1a', fontSize: 'clamp(1.75rem, 3.6vw, 2.75rem)' }}>Why coaching institutes choose EduBridge</h2>
+          <h2 className="text-center font-black tracking-tight mb-6" style={{ color: '#1a1a1a', fontSize: 'clamp(1.5rem, 3vw, 2.25rem)' }}>Why coaching institutes choose EduBridge</h2>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {VALUE_CARDS.map((v, i) => (
               <div key={i} className="eb-card p-6">
@@ -110,43 +110,84 @@ export default function DemoPage() {
       </section>
 
       {/* Dashboard preview */}
-      <section className="pb-16 lg:pb-20">
+      <section className="pb-10 lg:pb-12">
         <div className="container mx-auto px-4">
-          <div className="text-center mb-8">
-            <div className="eb-pill eb-pill-forest mx-auto mb-3"><Building2 className="w-3.5 h-3.5" /> Live dashboard preview</div>
-            <h2 className="font-black tracking-tight" style={{ color: '#1a1a1a', fontSize: 'clamp(1.75rem, 3.6vw, 2.5rem)' }}>This is what you see, in real time.</h2>
+          <div className="text-center mb-5">
+            <div className="eb-pill eb-pill-forest mx-auto mb-3"><Building2 className="w-3.5 h-3.5" /> Dashboard preview · sample data</div>
+            <h2 className="font-black tracking-tight" style={{ color: '#1a1a1a', fontSize: 'clamp(1.5rem, 3vw, 2.25rem)' }}>This is what you see, in real time.</h2>
           </div>
-          <div className="eb-card p-6 lg:p-8">
-            <div className="relative z-10">
-              <div className="grid grid-cols-2 lg:grid-cols-5 gap-3 mb-5">
-                {[{l:'Students',v:'3,247'},{l:'High intent',v:'127',h:true},{l:'Avg score',v:'94 vs 108'},{l:'Course clicks',v:'312'},{l:'Conv. rate',v:'4.2%'}].map((k,i) => (
-                  <div key={i} className={`rounded-xl p-4 border-2 ${k.h ? 'border-gold-300 bg-gradient-to-br from-gold-50 to-gold-100' : 'border-cream-300 bg-white/70'}`}>
-                    <p className="text-[10px] tracking-widest font-bold text-forest-700/60">{k.l.toUpperCase()}</p>
-                    <p className="text-2xl font-black mt-1" style={{ color: '#1a1a1a' }}>{k.v}</p>
+          <div className="rounded-2xl overflow-hidden border border-cream-300 bg-white shadow-card-soft">
+            {/* window bar */}
+            <div className="flex items-center gap-3 px-4 h-11 bg-gradient-to-r from-forest-800 to-forest-950">
+              <span className="flex gap-1.5"><i className="w-3 h-3 rounded-full bg-rose-400" /><i className="w-3 h-3 rounded-full bg-amber-300" /><i className="w-3 h-3 rounded-full bg-emerald-400" /></span>
+              <span className="text-xs font-bold text-cream-200/80 truncate">Partner dashboard · Your Institute</span>
+              <span className="ml-auto text-[10px] font-black tracking-wider px-2 py-0.5 rounded-full bg-gold-400 text-forest-950">SAMPLE DATA</span>
+            </div>
+
+            <div className="p-4 sm:p-6 lg:p-7">
+              <div className="grid grid-cols-2 lg:grid-cols-5 gap-2.5 sm:gap-3">
+                {[{ l: 'Students', v: '3,247', d: '+12% this week' }, { l: 'High intent', v: '127', d: 'ready to call', h: true }, { l: 'Avg score', v: '94', d: 'target 108' }, { l: 'Course clicks', v: '312', d: 'last 30 days' }, { l: 'Conv. rate', v: '4.2%', d: 'click → enrol' }].map((k, i) => (
+                  <div key={i} className={`rounded-xl px-4 py-3 border ${k.h ? 'border-gold-300 bg-gradient-to-br from-gold-50 to-gold-100' : 'border-cream-300 bg-cream-50/50'} ${i === 4 ? 'col-span-2 lg:col-span-1' : ''}`}>
+                    <p className="text-[10px] tracking-widest font-bold text-forest-700/60 uppercase">{k.l}</p>
+                    <p className="text-2xl font-black text-forest-950 mt-0.5 leading-tight">{k.v}</p>
+                    <p className={`text-[11px] font-semibold ${k.h ? 'text-gold-700' : 'text-forest-700/50'}`}>{k.d}</p>
                   </div>
                 ))}
               </div>
-              <p className="text-[10px] tracking-widest font-bold text-forest-700/60 mb-2">QUALIFIED LEADS · LIVE SAMPLE</p>
-              <div className="overflow-x-auto -mx-2 px-2">
+
+              <div className="mt-6 flex items-center justify-between gap-3">
+                <p className="text-sm font-black text-forest-950">Qualified leads</p>
+                <span className="text-[10px] font-bold tracking-wider text-forest-700/50 uppercase">Sample · not real students</span>
+              </div>
+
+              {/* desktop table */}
+              <div className="hidden md:block mt-3 rounded-xl border border-cream-200 overflow-hidden">
                 <table className="w-full text-sm">
-                  <thead>
-                    <tr className="text-left text-[10px] tracking-widest text-forest-700/60 font-bold border-b border-cream-300">
-                      <th className="py-2">STUDENT</th><th>EXAM</th><th>SCORE / TARGET</th><th>WEAK AREAS</th><th>TESTS</th><th className="text-right">INTENT</th>
+                  <thead className="bg-cream-50">
+                    <tr className="text-left text-[10px] tracking-widest text-forest-700/60 font-bold uppercase">
+                      <th className="py-2.5 px-4">Student</th><th className="px-2">Exam</th><th className="px-2">Score / target</th><th className="px-2">Weak areas</th><th className="px-2 text-center">Tests</th><th className="px-4 w-44">Intent</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-cream-200">
                     {LEADS.map(l => (
-                      <tr key={l.name} className="font-semibold hover:bg-cream-50">
-                        <td className="py-3 text-forest-900">{l.name}<p className="text-xs text-forest-700/50">{l.state}</p></td>
-                        <td><span className="eb-pill eb-pill-cream text-[10px]">{l.exam}</span></td>
-                        <td className="text-forest-900">{l.score} <span className="text-forest-700/60">/ {l.target}</span></td>
-                        <td className="text-rose-600 text-xs">{l.weak.join(', ')}</td>
-                        <td className="text-forest-800">{l.tests}</td>
-                        <td className="text-right"><span className={`eb-pill ${l.intent >= 85 ? 'bg-rose-600 text-white' : 'bg-amber-500 text-forest-900'}`} style={{ border: 0 }}>{l.intent}</span></td>
+                      <tr key={l.name} className="hover:bg-cream-50/60 transition">
+                        <td className="py-3 px-4">
+                          <div className="flex items-center gap-3">
+                            <span className="w-9 h-9 rounded-full bg-gradient-to-br from-forest-600 to-forest-800 text-gold-200 text-xs font-black flex items-center justify-center">{l.name.split(' ').pop()}</span>
+                            <span><b className="block text-forest-950">{l.name}</b><span className="text-xs text-forest-700/50">{l.state}</span></span>
+                          </div>
+                        </td>
+                        <td className="px-2"><span className="text-[11px] font-bold px-2 py-0.5 rounded-md bg-forest-50 text-forest-800 border border-forest-200">{l.exam}</span></td>
+                        <td className="px-2 font-bold text-forest-950">{l.score} <span className="text-forest-700/50 font-semibold">/ {l.target}</span></td>
+                        <td className="px-2"><div className="flex flex-wrap gap-1">{l.weak.map(w => <span key={w} className="text-[11px] font-semibold px-1.5 py-0.5 rounded bg-rose-50 text-rose-700 border border-rose-100">{w}</span>)}</div></td>
+                        <td className="px-2 text-center font-bold text-forest-800">{l.tests}</td>
+                        <td className="px-4">
+                          <div className="flex items-center gap-2">
+                            <div className="flex-1 h-2 rounded-full bg-cream-200 overflow-hidden"><div className={`h-full rounded-full ${l.intent >= 85 ? 'bg-gradient-to-r from-gold-400 to-rose-500' : 'bg-gradient-to-r from-gold-300 to-gold-500'}`} style={{ width: `${l.intent}%` }} /></div>
+                            <span className="w-7 text-right text-xs font-black text-forest-950">{l.intent}</span>
+                          </div>
+                        </td>
                       </tr>
                     ))}
                   </tbody>
                 </table>
+              </div>
+
+              {/* mobile cards */}
+              <div className="md:hidden mt-3 space-y-2">
+                {LEADS.map(l => (
+                  <div key={l.name} className="rounded-xl border border-cream-200 p-3">
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="font-bold text-forest-950 text-sm">{l.name} <span className="text-xs font-semibold text-forest-700/50">· {l.state}</span></span>
+                      <span className="text-[11px] font-bold px-2 py-0.5 rounded-md bg-forest-50 text-forest-800 border border-forest-200">{l.exam}</span>
+                    </div>
+                    <div className="mt-1.5 flex items-center gap-3 text-xs text-forest-800">
+                      <span><b>{l.score}</b>/{l.target}</span><span>{l.tests} tests</span>
+                      <span className="ml-auto font-black">Intent {l.intent}</span>
+                    </div>
+                    <p className="mt-1 text-[11px] text-rose-700">{l.weak.join(', ')}</p>
+                  </div>
+                ))}
               </div>
             </div>
           </div>
@@ -154,13 +195,13 @@ export default function DemoPage() {
       </section>
 
       {/* Conversion funnel */}
-      <section className="pb-16 lg:pb-20">
+      <section className="pb-10 lg:pb-12">
         <div className="container mx-auto px-4">
-          <div className="text-center mb-8">
-            <div className="eb-pill eb-pill-gold mx-auto mb-3"><TrendingUp className="w-3.5 h-3.5" /> 30-day conversion funnel</div>
-            <h2 className="font-black tracking-tight" style={{ color: '#1a1a1a', fontSize: 'clamp(1.75rem, 3.6vw, 2.5rem)' }}>From registration to enrollment.</h2>
+          <div className="text-center mb-5">
+            <div className="eb-pill eb-pill-gold mx-auto mb-3"><TrendingUp className="w-3.5 h-3.5" /> Example conversion funnel · illustrative</div>
+            <h2 className="font-black tracking-tight" style={{ color: '#1a1a1a', fontSize: 'clamp(1.5rem, 3vw, 2.25rem)' }}>From registration to enrollment.</h2>
           </div>
-          <div className="eb-card p-6 lg:p-10">
+          <div className="eb-card p-5 lg:p-7">
             <div className="relative z-10 space-y-3">
               {FUNNEL.map((f, i) => {
                 const w = (f.value / FUNNEL[0].value) * 100
@@ -183,10 +224,10 @@ export default function DemoPage() {
       </section>
 
       {/* Partnership tiers */}
-      <section className="pb-16 lg:pb-24">
+      <section className="pb-10 lg:pb-12">
         <div className="container mx-auto px-4">
-          <div className="text-center mb-10">
-            <h2 className="font-black tracking-tight" style={{ color: '#1a1a1a', fontSize: 'clamp(1.75rem, 3.6vw, 2.75rem)' }}>Three ways to partner.</h2>
+          <div className="text-center mb-6">
+            <h2 className="font-black tracking-tight" style={{ color: '#1a1a1a', fontSize: 'clamp(1.5rem, 3vw, 2.25rem)' }}>Three ways to partner.</h2>
             <p className="mt-3 text-forest-800/75 max-w-xl mx-auto">Pick the one that fits your CAC math. Switch any time.</p>
           </div>
           <div className="grid lg:grid-cols-3 gap-5 lg:gap-6">
@@ -211,7 +252,7 @@ export default function DemoPage() {
       {/* Partnership form */}
       <PartnershipForm />
 
-      <footer className="py-10 text-center text-xs text-forest-700/60 font-semibold">
+      <footer className="py-6 text-center text-xs text-forest-700/60 font-semibold">
         EduBridge India · Partner sales: <a className="text-gold-600 underline" href="mailto:partners@edubridge.in">partners@edubridge.in</a>
       </footer>
     </div>
@@ -242,13 +283,27 @@ function PartnershipForm() {
   }
 
   return (
-    <section className="pb-20">
-      <div className="container mx-auto px-4 max-w-2xl">
-        <div className="eb-card-dark p-5 sm:p-7 lg:p-10 relative overflow-hidden">
+    <section id="partner-form" className="pb-10 lg:pb-12">
+      <div className="container mx-auto px-4 max-w-6xl grid lg:grid-cols-[0.8fr_1.2fr] gap-6 lg:gap-10 items-start">
+        <div className="lg:sticky lg:top-24">
+          <p className="text-xs font-black uppercase tracking-[0.2em] text-gold-600">Get started</p>
+          <h2 className="mt-2 font-black tracking-tight text-forest-950" style={{ fontSize: 'clamp(1.75rem, 3vw, 2.5rem)' }}>Partner with EduBridge</h2>
+          <p className="mt-2 text-forest-800/75">Fill the form. It takes under a minute.</p>
+          <ol className="mt-6 space-y-4">
+            {[['Share your details', 'Institute, contact and the exams you teach.'], ['We call you', 'Our team reaches out within 24 hours to understand your needs.'], ['Go live', 'Pick a plan and start receiving qualified student leads.']].map(([t, b], i) => (
+              <li key={t} className="flex gap-3.5">
+                <span className="w-8 h-8 rounded-full bg-gradient-to-br from-forest-700 to-forest-950 text-gold-300 text-sm font-black flex items-center justify-center flex-shrink-0">{i + 1}</span>
+                <span><b className="block text-forest-950">{t}</b><span className="text-sm text-forest-800/70">{b}</span></span>
+              </li>
+            ))}
+          </ol>
+          <p className="mt-6 text-sm text-forest-800/70">Prefer email? <a className="font-bold text-gold-700 underline" href="mailto:partners@edubridge.in">partners@edubridge.in</a></p>
+        </div>
+        <div className="eb-card-dark p-5 sm:p-7 lg:p-9 relative overflow-hidden">
           <div className="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-gold-400/15 blur-3xl pointer-events-none" />
           <div className="relative z-10">
             <div className="eb-pill mb-3" style={{ background: 'rgba(212,175,55,0.18)', color: '#E2BD3F', border: '1px solid rgba(212,175,55,0.4)' }}><Building2 className="w-3.5 h-3.5" /> Partnership request</div>
-            <h2 className="font-black tracking-tight text-white" style={{ fontSize: 'clamp(1.75rem, 3.4vw, 2.5rem)' }}>Tell us about your institute.</h2>
+            <h3 className="font-black tracking-tight text-white text-2xl sm:text-3xl">Tell us about your institute.</h3>
             <p className="text-cream-200 mt-2">Our partnership team will reach out within 24 hours.</p>
 
             {sent ? (
@@ -259,10 +314,10 @@ function PartnershipForm() {
               </div>
             ) : (
               <div className="mt-7 grid sm:grid-cols-2 gap-4">
-                <Field label="Institute name" value={form.instituteName} onChange={v => setForm(f => ({ ...f, instituteName: v }))} placeholder="Unacademy" />
-                <Field label="Contact person" value={form.contactName} onChange={v => setForm(f => ({ ...f, contactName: v }))} placeholder="Roman Saini" />
+                <Field label="Institute name" value={form.instituteName} onChange={v => setForm(f => ({ ...f, instituteName: v }))} placeholder="e.g. Bright Future Academy" />
+                <Field label="Contact person" value={form.contactName} onChange={v => setForm(f => ({ ...f, contactName: v }))} placeholder="Your full name" />
                 <Field label="Phone (10 digits)" value={form.phone} onChange={v => setForm(f => ({ ...f, phone: v.replace(/\D/g,'').slice(0,10) }))} placeholder="9876543210" icon={Phone} inputMode="numeric" />
-                <Field label="Email" value={form.email} onChange={v => setForm(f => ({ ...f, email: v }))} placeholder="partner@unacademy.com" icon={Mail} type="email" />
+                <Field label="Email" value={form.email} onChange={v => setForm(f => ({ ...f, email: v }))} placeholder="you@institute.com" icon={Mail} type="email" />
                 <div className="sm:col-span-2">
                   <p className="text-[10px] tracking-widest font-bold text-gold-300 mb-2">EXAMS YOU COVER</p>
                   <div className="flex flex-wrap gap-2">
@@ -281,7 +336,7 @@ function PartnershipForm() {
                     })}
                   </div>
                 </div>
-                <button onClick={submit} disabled={submitting} className="eb-btn-gold sm:col-span-2 py-4 disabled:opacity-50">{submitting ? 'Submitting…' : 'Request partnership'}<ArrowRight className="w-4 h-4" /></button>
+                <button onClick={submit} disabled={submitting} className="eb-btn-gold sm:col-span-2 py-4 justify-center disabled:opacity-50">{submitting ? 'Submitting…' : 'Request partnership'}<ArrowRight className="w-4 h-4" /></button>
               </div>
             )}
           </div>

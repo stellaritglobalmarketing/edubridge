@@ -2,9 +2,12 @@
 
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
-import { Brain, Trophy, Target, Calendar, BookOpen, Sparkles, FileText, TrendingUp, ArrowRight, Flame, Award } from 'lucide-react'
+import { TbBrain as Brain, TbTargetArrow as Target } from 'react-icons/tb'
+import { HiOutlineTrophy as Trophy, HiOutlineCalendarDays as Calendar, HiOutlineBookOpen as BookOpen, HiOutlineSparkles as Sparkles, HiOutlineDocumentText as FileText, HiOutlineArrowTrendingUp as TrendingUp, HiArrowRight as ArrowRight, HiOutlineCheckBadge as Award } from 'react-icons/hi2'
+import { FaFire as Flame } from 'react-icons/fa6'
 import { getUser, getTests, EXAM_LABELS } from '@/lib/userStore'
 import { DashboardConversion } from '@/components/conversion/ConversionEngine'
+import { ReviseMistakes } from '@/components/DailyWidgets'
 
 export default function StudentDashboard() {
   const [user, setUser] = useState(null)
@@ -23,48 +26,57 @@ export default function StudentDashboard() {
       : [{ topic: 'Section A', score: 65 },{ topic: 'Section B', score: 50 },{ topic: 'Section C', score: 72 },{ topic: 'Section D', score: 41 }])
 
   return (
-    <div className="space-y-5 sm:space-y-7">
-      <div className="flex items-end justify-between flex-wrap gap-3">
-        <div>
-                    <p className="text-sm text-forest-700/70 font-medium">Welcome back</p>
-          <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-forest-950">Hi {user.name?.split(' ')[0] || 'Student'}</h1>
-          <p className="text-forest-700/70 mt-1">Your <span className="font-semibold text-forest-900">{examLabel}</span> prep snapshot.</p>
-        </div>
-      </div>
+    <div className="space-y-5 sm:space-y-6">
+      {/* Welcome hero with stats */}
+      <section className="eb-card-dark relative overflow-hidden p-5 sm:p-8">
+        <div className="absolute -top-28 -right-24 w-80 h-80 rounded-full bg-gold-400/15 blur-3xl" aria-hidden />
+        <div className="absolute -bottom-32 -left-20 w-72 h-72 rounded-full bg-forest-500/20 blur-3xl" aria-hidden />
+        <div className="relative z-10">
+          <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-5">
+            <div className="flex items-center gap-4 min-w-0">
+              <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-gradient-to-br from-gold-300 to-gold-500 text-forest-950 flex items-center justify-center text-2xl sm:text-3xl font-black shadow-gold-glow flex-shrink-0">
+                {(user.name || 'S').trim().charAt(0).toUpperCase()}
+              </div>
+              <div className="min-w-0">
+                <p className="text-sm text-cream-200/80 font-medium">{greeting()} 👋</p>
+                <h1 className="text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight text-white truncate">Hi {user.name?.split(' ')[0] || 'Student'}</h1>
+                <p className="text-cream-200/90 text-sm sm:text-base mt-0.5">Your <span className="font-bold text-gold-300">{examLabel}</span> prep snapshot</p>
+              </div>
+            </div>
+            <div className="flex flex-col sm:flex-row gap-2.5 sm:items-center">
+              <Link href={`/dashboard/mock-test/${user.examType || 'upsc'}`} className="eb-btn-gold inline-flex justify-center">Start Mock Test <ArrowRight className="w-4 h-4" /></Link>
+              <Link href="/dashboard/analysis" className="inline-flex items-center justify-center gap-2 h-11 px-5 rounded-xl border border-gold-400/40 text-gold-200 font-bold text-sm hover:bg-white/5 transition">View analysis</Link>
+            </div>
+          </div>
 
-      {/* Stat cards */}
-      <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 lg:gap-4">
-        <StatCard icon={Target} label="Exam" value={examLabel.split(' ')[0]} sub={examLabel !== examLabel.split(' ')[0] ? examLabel : (user.targetYear ? `Target ${user.targetYear}` : '')} />
-        <StatCard icon={Flame} label="Days preparing" value={daysPreparing || '—'} sub={`${user.studyHoursPerDay || 0} hrs/day`} />
-        <StatCard icon={TrendingUp} label="Last score" value={lastTest ? `${lastTest.score}/${lastTest.totalQuestions}` : '—'} sub={lastTest ? new Date(lastTest.completedAt).toLocaleDateString() : 'Take a mock test'} />
-        <StatCard icon={Trophy} highlight label="Expected rank" value={lastTest?.expectedRank ? `${(lastTest.expectedRank.min/1000).toFixed(0)}k–${(lastTest.expectedRank.max/1000).toFixed(0)}k` : '—'} sub={lastTest?.expectedRank ? `of ${(lastTest.expectedRank.total/100000).toFixed(1)}L` : 'Predict yours'} />
-      </div>
-
-      {/* Hero CTA + Unacademy */}
-      <div className="grid lg:grid-cols-3 gap-5">
-        <div className="lg:col-span-2 eb-card-dark p-5 sm:p-8 relative overflow-hidden">
-          <div className="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-gold-400/15 blur-3xl" />
-          <div className="relative z-10">
-            <div className="eb-pill mb-3" style={{ background: 'rgba(212,175,55,0.18)', color: '#E2BD3F', border: '1px solid rgba(212,175,55,0.4)' }}><Award className="w-3 h-3" /> Recommended</div>
-            <h2 className="text-2xl sm:text-3xl font-black text-balance">Take a full-length {examLabel} mock test</h2>
-            <p className="mt-2 text-cream-200">Adaptive difficulty · Section-wise feedback · Instant rank prediction.</p>
-            <Link href={`/dashboard/mock-test/${user.examType || 'upsc'}`} className="eb-btn-gold mt-5 sm:mt-6 inline-flex w-full sm:w-auto justify-center">Start Mock Test <ArrowRight className="w-4 h-4" /></Link>
+          <div className="mt-6 grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3">
+            <HeroStat icon={Target} label="Exam" value={examLabel.split(' ')[0]} sub={examLabel !== examLabel.split(' ')[0] ? examLabel : (user.targetYear ? `Target ${user.targetYear}` : '')} />
+            <HeroStat icon={Flame} label="Days preparing" value={daysPreparing || '—'} sub={`${user.studyHoursPerDay || 0} hrs/day`} />
+            <HeroStat icon={TrendingUp} label="Last score" value={lastTest ? `${lastTest.score}/${lastTest.totalQuestions}` : '—'} sub={lastTest ? new Date(lastTest.completedAt).toLocaleDateString() : 'Take a mock test'} />
+            <HeroStat icon={Trophy} gold label="Expected rank" value={lastTest?.expectedRank ? `${(lastTest.expectedRank.min/1000).toFixed(0)}k–${(lastTest.expectedRank.max/1000).toFixed(0)}k` : '—'} sub={lastTest?.expectedRank ? `of ${(lastTest.expectedRank.total/100000).toFixed(1)}L` : 'Predict yours'} />
           </div>
         </div>
-        <div className="eb-card p-5 sm:p-6">
-          <div className="relative z-10">
-            <div className="eb-pill eb-pill-gold mb-3"><BookOpen className="w-3 h-3" /> Unacademy</div>
-            <h3 className="text-xl font-black text-forest-950">First-week free access</h3>
-            <p className="text-sm text-forest-700/70 mt-2">Personalised {examLabel} batch based on your weak areas.</p>
-            <Link href="/dashboard/unacademy" className="eb-btn-outline mt-4 w-full text-sm py-2.5">See recommendations</Link>
-          </div>
-        </div>
-      </div>
+      </section>
 
-      <div className="grid sm:grid-cols-3 gap-3 sm:gap-4">
+      <ReviseMistakes />
+
+      {/* Quick actions + Unacademy */}
+      <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
         <QuickAction href="/dashboard/previous-papers" icon={FileText} title="Previous Papers" body="Last 10 years’ PYQs." />
         <QuickAction href="/dashboard/expected-questions" icon={Sparkles} title="Expected Questions" body="AI-generated likely questions." />
-        <QuickAction href="/dashboard/study-plan" icon={Calendar} title="Study Plan" body="30/60/90 day Gemini plan." />
+        <QuickAction href="/dashboard/study-plan" icon={Calendar} title="Study Plan" body="30/60/90 day plan." />
+        <Link href="/dashboard/unacademy" className="eb-card p-4 sm:p-5 ring-1 ring-gold-400/70 hover:-translate-y-0.5 hover:shadow-card-hover transition-all group">
+          <div className="relative z-10 flex items-center gap-4">
+            <div className="w-11 h-11 sm:w-12 sm:h-12 flex-shrink-0 rounded-xl bg-gradient-to-br from-gold-300 to-gold-500 flex items-center justify-center">
+              <BookOpen className="w-5 h-5 text-forest-950" />
+            </div>
+            <div className="flex-1 min-w-0">
+              <p className="font-extrabold text-forest-950">Unacademy <span className="ml-1 align-middle text-[10px] font-bold px-1.5 py-0.5 rounded bg-gold-200 text-forest-900">FREE</span></p>
+              <p className="text-xs text-forest-700/60 mt-0.5">First week free for {examLabel}.</p>
+            </div>
+            <ArrowRight className="w-4 h-4 text-forest-700/50 group-hover:text-gold-600 group-hover:translate-x-1 transition" />
+          </div>
+        </Link>
       </div>
 
       {/* Weak area heatmap + recent tests */}
@@ -124,19 +136,20 @@ export default function StudentDashboard() {
   )
 }
 
-function StatCard({ icon: I, label, value, sub, highlight }) {
+function greeting() {
+  const h = new Date().getHours()
+  return h < 12 ? 'Good morning' : h < 17 ? 'Good afternoon' : 'Good evening'
+}
+
+function HeroStat({ icon: I, label, value, sub, gold }) {
   return (
-    <div className={`eb-card p-4 lg:p-5 ${highlight ? 'ring-1 ring-gold-400' : ''}`}>
-      <div className="relative z-10 flex items-start gap-3">
-        <div className={`w-9 h-9 rounded-lg flex-shrink-0 flex items-center justify-center ${highlight ? 'bg-gold-400' : 'bg-forest-800'}`}>
-          <I className={`w-4 h-4 ${highlight ? 'text-forest-900' : 'text-gold-300'}`} />
-        </div>
-        <div className="min-w-0">
-          <p className="text-[11px] uppercase tracking-wider text-forest-700/60 font-semibold">{label}</p>
-          <p className="text-xl lg:text-2xl font-bold mt-0.5 text-forest-950 truncate">{value}</p>
-          {sub && <p className="text-xs text-forest-700/60 mt-0.5 truncate">{sub}</p>}
-        </div>
+    <div className={`rounded-xl p-3 sm:p-4 backdrop-blur-sm border ${gold ? 'bg-gold-400/15 border-gold-400/50' : 'bg-white/[0.06] border-white/10'}`}>
+      <div className="flex items-center gap-2">
+        <I className={`w-4 h-4 flex-shrink-0 ${gold ? 'text-gold-300' : 'text-gold-300/80'}`} />
+        <p className="text-[10px] sm:text-[11px] uppercase tracking-wider text-cream-200/70 font-semibold truncate">{label}</p>
       </div>
+      <p className="text-lg sm:text-2xl font-black mt-1.5 text-white truncate">{value}</p>
+      {sub && <p className="text-[11px] sm:text-xs text-cream-200/60 mt-0.5 truncate">{sub}</p>}
     </div>
   )
 }

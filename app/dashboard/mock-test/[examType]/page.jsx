@@ -6,7 +6,7 @@ import { useLang } from '@/lib/i18n'
 import { useRouter, useParams } from 'next/navigation'
 import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle, AlertDialogTrigger } from '@/components/ui/alert-dialog'
 import { toast } from 'sonner'
-import { Clock, ChevronLeft, ChevronRight, Flag, Loader2, AlertCircle, Sparkles, CheckCircle2, Brain, PenLine } from 'lucide-react'
+import { Clock, ChevronLeft, ChevronRight, Flag, Loader2, AlertCircle, Sparkles, CheckCircle2, Brain, PenLine, Lock } from 'lucide-react'
 import RoughPaper from '@/components/RoughPaper'
 import { getUser, getTests, saveTest, getSeenTopics, addSeenTopics, EXAM_LABELS } from '@/lib/userStore'
 
@@ -321,6 +321,7 @@ const flushTime = () => {
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ examType, userId: u?.uid, year: new URLSearchParams(window.location.search).get('year'), localTestCount: getTests().filter(t => t.examType === examType).length }),
         })
+        if (res.status === 403) { clearInterval(stepTimer); if (!cancelled) setPhase('closed'); return }
         if (!res.ok) throw new Error('start failed')
         const data = await res.json()
         if (cancelled) return
@@ -444,6 +445,27 @@ const flushTime = () => {
   }, [secondsLeft, phase, submit])
 
   // ── LOADING ────────────────────────────────────────────────────────────────
+  // No question bank for this exam yet
+  if (phase === 'closed') {
+    return (
+      <div className="min-h-[60vh] flex items-center justify-center px-4">
+        <div className="w-full max-w-md text-center eb-card p-7 sm:p-9">
+          <div className="relative z-10">
+            <div className="w-16 h-16 mx-auto rounded-2xl bg-cream-200 flex items-center justify-center">
+              <Lock className="w-7 h-7 text-forest-700/60" />
+            </div>
+            <h1 className="mt-5 text-2xl sm:text-3xl font-black tracking-tight text-forest-950">{EXAM_LABELS[examType] || 'This exam'} tests are coming soon</h1>
+            <p className="mt-2 text-forest-700/70">We are adding its question bank. Right now you can take a full NEET mock test.</p>
+            <div className="mt-6 flex flex-col gap-2.5">
+              <button onClick={() => router.push('/dashboard/mock-test/neet')} className="eb-btn-gold justify-center py-3.5">Take NEET mock test</button>
+              <button onClick={() => router.push('/dashboard/mock-test')} className="eb-btn-outline justify-center py-3">See all mock tests</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    )
+  }
+
   if (phase === 'loading') {
     return (
       <div className="-mt-8 -mx-4 min-h-[calc(100vh-4rem)] flex items-center justify-center px-4">
@@ -456,7 +478,7 @@ const flushTime = () => {
           <h1 className="mt-8 text-3xl lg:text-4xl font-black tracking-tight text-forest-950">
             Setting up your <span className="text-gold-600">{EXAM_LABELS[examType]}</span> mock
           </h1>
-          <p className="mt-2 text-forest-700/70">Fresh questions generated as you go · No two tests are ever the same.</p>
+          <p className="mt-2 text-forest-700/70">Questions from the EduBridge question bank · Exam-style timer and marking.</p>
           <div className="mt-8 space-y-2 text-left max-w-md mx-auto">
             {LOADING_STEPS.map((s, i) => (
               <div key={i} className={`flex items-center gap-3 p-3 rounded-xl border transition-all duration-300 ${i <= loadStep ? 'bg-white/80 border-gold-300 shadow-card-soft' : 'bg-cream-100/40 border-cream-300'}`}>
@@ -654,7 +676,7 @@ const flushTime = () => {
           <span className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-gradient-to-br from-forest-700 to-forest-950 text-gold-300 font-black flex items-center justify-center text-sm sm:text-base flex-shrink-0">{idx - (curSection?.start || 0) + 1}</span>
           <div className="flex items-center gap-1.5 min-w-0 overflow-hidden">
             {cur && <span className="hidden sm:inline-flex text-[11px] font-bold px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 truncate max-w-[180px] capitalize">{cur.topic || cur.subject}</span>}
-            {cur && <span className={`text-[10px] sm:text-[11px] font-bold px-2 py-0.5 rounded-full whitespace-nowrap ${cur.isPYQ ? 'bg-gold-100 text-gold-800' : 'bg-amber-50 text-amber-700'}`}>{tr(cur.isPYQ ? 'Official question' : 'Predicted Practice')}</span>}
+            {cur && <span className={`text-[10px] sm:text-[11px] font-bold px-2 py-0.5 rounded-full whitespace-nowrap ${cur.isPYQ ? 'bg-gold-100 text-gold-800' : cur.bankLabel ? 'bg-forest-50 text-forest-800' : 'bg-amber-50 text-amber-700'}`}>{cur.isPYQ ? tr('Official question') : (cur.bankLabel || tr('Predicted Practice'))}</span>}
             {optionalCounter && <span className="text-[10px] sm:text-[11px] font-bold px-2 py-0.5 rounded-full bg-forest-50 text-forest-800 whitespace-nowrap">Attempt {optionalCounter.attempted}/{optionalCounter.cap}</span>}
           </div>
           <div className="ml-auto flex items-center gap-2">

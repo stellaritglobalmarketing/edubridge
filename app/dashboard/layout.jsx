@@ -3,7 +3,8 @@
 import Link from 'next/link'
 import { usePathname, useRouter } from 'next/navigation'
 import { useEffect, useState } from 'react'
-import { GraduationCap, LayoutDashboard, BookOpen, FileText, Brain, Calendar, Sparkles, LogOut, Menu, X, MessageCircle, WifiOff, BarChart3, User } from 'lucide-react'
+import { HiOutlineAcademicCap as GraduationCap, HiOutlineSquares2X2 as LayoutDashboard, HiOutlineBookOpen as BookOpen, HiOutlineDocumentText as FileText, HiOutlineCalendarDays as Calendar, HiOutlineSparkles as Sparkles, HiOutlineArrowRightOnRectangle as LogOut, HiOutlineBars3 as Menu, HiOutlineXMark as X, HiOutlineChatBubbleLeftRight as MessageCircle, HiOutlineSignalSlash as WifiOff, HiOutlineChartBar as BarChart3, HiOutlineUser as User } from 'react-icons/hi2'
+import { TbBrain as Brain } from 'react-icons/tb'
 import { getUser, clearUser } from '@/lib/userStore'
 import { useLang } from '@/lib/i18n'
 import { toast } from 'sonner'
@@ -63,7 +64,7 @@ export default function DashboardLayout({ children }) {
           <WifiOff className="w-4 h-4" /> You are offline. Your current test will continue but submission requires connection.
         </div>
       )}
-      <header className="sticky top-0 z-30 backdrop-blur-xl bg-cream-100/70 border-b border-cream-300">
+      <header className="sticky top-0 z-30 backdrop-blur-xl bg-white/85 border-b border-cream-300">
         <div className="container mx-auto px-4 h-16 flex items-center justify-between">
           <Link href="/dashboard" className="flex items-center gap-2.5 flex-shrink-0">
             <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-forest-700 to-forest-950 flex items-center justify-center shadow-card-soft"><GraduationCap className="w-4 h-4 text-gold-300" /></div>
@@ -89,7 +90,7 @@ export default function DashboardLayout({ children }) {
           </div>
         </div>
         {open && (
-          <div className="lg:hidden border-t border-cream-300 px-4 py-3 grid grid-cols-2 gap-2 bg-cream-100">
+          <div className="lg:hidden border-t border-cream-300 px-4 py-3 grid grid-cols-2 gap-2 bg-white">
             {nav.map(n => (
               <Link key={n.href} href={n.href} onClick={() => setOpen(false)} className="px-3 py-2 rounded-lg text-sm font-bold bg-white/60 flex items-center gap-1.5 text-forest-800">
                 <n.icon className="w-4 h-4" />{t(n.label)}
@@ -100,7 +101,7 @@ export default function DashboardLayout({ children }) {
       </header>
       <main className={`container mx-auto px-4 py-5 sm:py-8 ${inTest ? '' : 'pb-28 lg:pb-8'}`}>{children}</main>
       {!inTest && (
-        <nav aria-label="Main" className="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-cream-100 border-t border-cream-300 grid grid-cols-5" style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}>
+        <nav aria-label="Main" className="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-white border-t border-cream-300 grid grid-cols-5" style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}>
           {bottomNav.map(n => {
             const active = n.href === '/dashboard' ? pathname === n.href : pathname?.startsWith(n.href) || (n.label === 'Analysis' && pathname?.startsWith('/dashboard/results'))
             return (

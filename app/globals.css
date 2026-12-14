@@ -49,12 +49,7 @@
   html { font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif; }
   body {
     @apply text-foreground;
-    background-color: #F8F6F1;
-    background-image:
-      radial-gradient(rgba(27,77,53,0.06) 1px, transparent 1px),
-      radial-gradient(rgba(212,175,55,0.04) 1px, transparent 1px);
-    background-size: 24px 24px, 24px 24px;
-    background-position: 0 0, 12px 12px;
+    background-color: #FFFFFF;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     font-feature-settings: 'cv11', 'ss01', 'ss03';
