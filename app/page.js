@@ -23,7 +23,6 @@ export default function LandingPage() {
     <div className="min-h-screen relative overflow-x-clip bg-white">
       <Nav />
       <Hero />
-      <StatsBar />
       <ExamCards />
       <HowItWorks />
       <Features />
@@ -63,16 +62,15 @@ function Nav() {
 function Hero() {
   return (
     <section className="relative pt-8 pb-10 sm:pt-10 lg:pt-12 lg:pb-14">
-      <div className="absolute inset-0 pointer-events-none overflow-hidden">
-        <div className="absolute -top-32 -left-32 w-[480px] h-[480px] rounded-full bg-forest-100/60 blur-3xl" />
-        <div className="absolute top-1/3 -right-32 w-[420px] h-[420px] rounded-full bg-gold-100/70 blur-3xl" />
+      <div className="absolute inset-0 pointer-events-none overflow-hidden" aria-hidden>
+        {/* Photo: Unsplash (free licence), photo-1606326608606-aa0b62935f2b */}
+        <img src="/img/hero-omr.jpg" alt="" className="absolute inset-0 w-full h-full object-cover object-center" />
+        <div className="absolute inset-0 bg-gradient-to-r from-white via-white/90 to-white/30 lg:via-white/85 lg:to-transparent" />
+        <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-white to-transparent" />
       </div>
-      <div className="container mx-auto px-4 grid lg:grid-cols-2 gap-12 lg:gap-10 items-center relative">
+      <div className="container mx-auto px-4 max-w-3xl relative">
         <div>
-          <span className="inline-flex items-center gap-2 text-xs font-bold text-forest-800 bg-forest-50 border border-forest-200 rounded-full px-3 py-1.5">
-            <ShieldCheck className="w-3.5 h-3.5 text-forest-600" /> Built on the NEET 2025 syllabus
-          </span>
-          <h1 className="mt-4 font-black tracking-tight leading-[1.05] text-forest-950" style={{ fontSize: 'clamp(2rem, 3.7vw, 3.25rem)' }}>
+          <h1 className="font-black tracking-tight leading-[1.05] text-forest-950" style={{ fontSize: 'clamp(2rem, 3.7vw, 3.25rem)' }}>
             Practise on the <span className="whitespace-nowrap bg-gradient-to-r from-gold-500 to-gold-700 bg-clip-text text-transparent">real paper</span>,<br /> not a guess.
           </h1>
           <p className="mt-4 text-base sm:text-lg leading-relaxed max-w-lg font-medium text-forest-800/80">
@@ -91,7 +89,6 @@ function Hero() {
             ))}
           </div>
         </div>
-        <HeroMockup />
       </div>
     </section>
   )
@@ -244,20 +241,43 @@ function HowItWorks() {
     { n: '2', icon: FileText, title: 'Take a full mock test', body: '180 NEET questions with the real timer, sections and marking.' },
     { n: '3', icon: BarChart3, title: 'See where you stand', body: 'Score, rank estimate, topic-wise report and every answer explained.' },
   ]
+  // Animate when the section scrolls into view: line draws, steps pop in one by one,
+  // then the highlight walks 1 -> 2 -> 3 on a loop.
+  const ref = useRef(null)
+  const [shown, setShown] = useState(false)
+  const [active, setActive] = useState(-1)
+  useEffect(() => {
+    const el = ref.current
+    if (!el) return
+    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { setShown(true); io.disconnect() } }, { threshold: 0.3 })
+    io.observe(el)
+    return () => io.disconnect()
+  }, [])
+  useEffect(() => {
+    if (!shown) return
+    if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return
+    let i = 0
+    const start = setTimeout(() => setActive(0), 1400)
+    const loop = setInterval(() => { i = (i + 1) % 3; setActive(i) }, 2200)
+    return () => { clearTimeout(start); clearInterval(loop) }
+  }, [shown])
   return (
-    <section id="how" className="py-8 lg:py-10 bg-cream-50/70 border-y border-cream-200">
+    <section id="how" ref={ref} className="py-8 lg:py-10 bg-cream-50/70 border-y border-cream-200">
       <div className="container mx-auto px-4">
         <SectionTitle eyebrow="How it works" title="Three steps to your real level" />
         <div className="relative grid md:grid-cols-3 gap-3 md:gap-4">
-          <div className="hidden md:block absolute top-7 left-[16%] right-[16%] h-0.5 bg-gradient-to-r from-gold-300 via-forest-300 to-gold-300" aria-hidden />
-          {steps.map(s => (
-            <div key={s.n} className="relative flex md:flex-col md:items-center md:text-center items-start gap-3.5 rounded-2xl md:rounded-none bg-white md:bg-transparent border md:border-0 border-cream-300 p-4 md:p-0">
-              <div className="relative w-14 h-14 rounded-2xl bg-gradient-to-br from-forest-700 to-forest-950 flex items-center justify-center flex-shrink-0 shadow-card-soft ring-4 ring-cream-50">
-                <s.icon className="w-6 h-6 text-gold-300" />
+          <div className="hidden md:block absolute top-7 left-[16%] right-[16%] h-0.5 bg-cream-200" aria-hidden>
+            <div className="h-full bg-gradient-to-r from-gold-400 via-forest-500 to-gold-400 origin-left transition-transform duration-[1200ms] ease-out" style={{ transform: shown ? 'scaleX(1)' : 'scaleX(0)' }} />
+          </div>
+          {steps.map((s, i) => (
+            <div key={s.n} style={{ transitionDelay: shown ? `${i * 250}ms` : '0ms' }} className={`relative transition-all duration-700 ease-out ${shown ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'} flex md:flex-col md:items-center md:text-center items-start gap-3.5 rounded-2xl md:rounded-none bg-white md:bg-transparent border md:border-0 border-cream-300 p-4 md:p-0`}>
+              <div className={`relative w-14 h-14 rounded-2xl bg-gradient-to-br from-forest-700 to-forest-950 flex items-center justify-center flex-shrink-0 shadow-card-soft ring-4 transition-all duration-500 ${active === i ? 'scale-110 ring-gold-300 shadow-lg' : 'ring-cream-50'}`}>
+                {active === i && <span className="absolute inset-0 rounded-2xl bg-gold-400/40 animate-ping" aria-hidden />}
+                <s.icon className={`relative w-6 h-6 text-gold-300 transition-transform duration-500 ${active === i ? '-rotate-6' : ''}`} />
                 <span className="absolute -top-2 -right-2 w-6 h-6 rounded-full bg-gold-400 text-forest-950 text-xs font-black flex items-center justify-center ring-2 ring-white">{s.n}</span>
               </div>
               <div className="md:mt-3 md:max-w-[280px]">
-                <h3 className="font-black text-base md:text-lg text-forest-950">{s.title}</h3>
+                <h3 className={`font-black text-base md:text-lg transition-colors duration-500 ${active === i ? 'text-gold-700' : 'text-forest-950'}`}>{s.title}</h3>
                 <p className="mt-0.5 text-sm leading-snug text-forest-800/75">{s.body}</p>
               </div>
             </div>
@@ -271,28 +291,31 @@ function HowItWorks() {
 // ============================ FEATURES ============================
 function Features() {
   const items = [
-    { icon: ShieldCheck, title: 'NEET 2025 syllabus', body: '2,500 questions across every Physics, Chemistry and Biology unit, with diagrams.' },
-    { icon: Clock, title: 'Real exam screen', body: 'Timer, sections, mark-for-review and a question palette, like the actual exam.' },
-    { icon: BarChart3, title: 'Rank + weak areas', body: 'An estimated rank band and a topic-wise heatmap after every test.' },
-    { icon: RotateCcw, title: 'Revise your mistakes', body: 'Every question you got wrong is saved so you can solve it again.' },
-    { icon: PenLine, title: 'Rough paper', body: 'A built-in scratch pad for calculations, right on the test screen.' },
-    { icon: Smartphone, title: 'Made for mobile', body: 'Take a full test on your phone. Install it like an app.' },
+    { title: 'Questions on the whole syllabus', body: '2,500 questions across every Physics, Chemistry and Biology unit. Each test also has 20 diagram questions.' },
+    { title: 'A screen like the real exam', body: 'Timer, four sections, mark-for-review and a question palette.' },
+    { title: 'Your rank after every test', body: 'An estimated rank band, plus the topics where you lost the most marks.' },
+    { title: 'Your wrong answers, saved', body: 'Every question you got wrong goes to a revision list so you can solve it again.' },
+    { title: 'Rough paper on screen', body: 'Work out calculations without leaving the test.' },
+    { title: 'Works on your phone', body: 'Take a full test on mobile, or install it like an app.' },
   ]
   return (
-    <section id="features" className="py-8 lg:py-10">
-      <div className="container mx-auto px-4">
-        <SectionTitle eyebrow="Features" title="Everything you need on test day" />
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-5">
-          {items.map(f => (
-            <div key={f.title} className="group rounded-2xl border border-cream-300 bg-white p-5 md:p-6 hover:border-gold-400 hover:shadow-card-soft transition">
-              <div className="w-11 h-11 rounded-xl bg-gold-50 border border-gold-200 flex items-center justify-center group-hover:bg-gradient-to-br group-hover:from-gold-300 group-hover:to-gold-500 transition">
-                <f.icon className="w-5 h-5 text-gold-700 group-hover:text-forest-950 transition" />
-              </div>
-              <h3 className="mt-4 font-black text-lg text-forest-950">{f.title}</h3>
-              <p className="mt-1 text-sm text-forest-800/75 leading-relaxed">{f.body}</p>
-            </div>
-          ))}
+    <section id="features" className="py-10 lg:py-14">
+      <div className="container mx-auto px-4 grid lg:grid-cols-[1fr_2fr] gap-6 lg:gap-14">
+        <div>
+          <h2 className="font-black tracking-tight text-forest-950 leading-tight" style={{ fontSize: 'clamp(1.5rem, 3vw, 2.25rem)' }}>What you get</h2>
+          <p className="mt-2 text-forest-800/75 max-w-xs">Everything here is free while we are testing.</p>
         </div>
+        <ol className="grid sm:grid-cols-2 gap-x-10">
+          {items.map((f, i) => (
+            <li key={f.title} className="flex gap-4 py-5 border-t border-cream-300">
+              <span className="text-sm font-black text-gold-600 tabular-nums pt-0.5">{String(i + 1).padStart(2, '0')}</span>
+              <div>
+                <h3 className="font-bold text-forest-950">{f.title}</h3>
+                <p className="mt-1 text-sm text-forest-800/75 leading-relaxed">{f.body}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
       </div>
     </section>
   )
@@ -311,20 +334,14 @@ function SectionTitle({ eyebrow, title, sub }) {
 // ============================ FINAL CTA ============================
 function FinalCTA() {
   return (
-    <section className="relative pt-2 pb-8 lg:pb-10">
+    <section className="pb-10 lg:pb-14">
       <div className="container mx-auto px-4">
-        <div className="rounded-3xl px-6 py-7 sm:px-10 sm:py-9 relative overflow-hidden" style={{ background: 'linear-gradient(135deg, #235F42 0%, #1B4D35 45%, #0E2A1D 100%)' }}>
-          <div className="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-gold-400/15 blur-3xl pointer-events-none" />
-          <div className="relative z-10 flex flex-col md:flex-row md:items-center md:justify-between gap-5 text-center md:text-left">
-            <div className="max-w-xl">
-              <h2 className="font-black tracking-tight text-gold-400 text-2xl sm:text-3xl lg:text-4xl leading-tight">Find your real level today.</h2>
-              <p className="mt-2 text-cream-100/90 text-sm sm:text-base">Take a full NEET mock test free. See your score, rank estimate and weak areas.</p>
-            </div>
-            <div className="flex flex-col items-center md:items-end gap-2 flex-shrink-0">
-              <Link href="/login" className="eb-btn-gold text-base px-7 py-3.5 whitespace-nowrap">Take Free Mock Test <ArrowRight className="w-4 h-4" /></Link>
-              <p className="text-xs text-cream-200/70">No credit card. Works on any phone.</p>
-            </div>
+        <div className="border-t-2 border-forest-900 pt-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+          <div>
+            <h2 className="font-black text-forest-950 text-xl sm:text-2xl">Try one full NEET mock test.</h2>
+            <p className="mt-1 text-forest-800/75 text-sm sm:text-base">180 questions, 3 hours. Sign up with your mobile number.</p>
           </div>
+          <Link href="/login" className="eb-btn-primary px-6 py-3 whitespace-nowrap self-start sm:self-auto">Start a test <ArrowRight className="w-4 h-4" /></Link>
         </div>
       </div>
     </section>

@@ -446,7 +446,7 @@ async function handleRoute(request, { params }) {
       if (examType === 'neet') {
         const { pickPyq } = await import('@/lib/pyqBank')
         const offset = pyqYear ? 0 : (Number(testIndex) || 0) * (Number(totalInSection) || 45)
-        const pyq = pickPyq(sectionId, questionNumber, { seed: pyqSeed || 1, year: pyqYear, offset })
+        const pyq = pickPyq(sectionId, questionNumber, pyqYear ? { seed: pyqSeed || 1, year: pyqYear, offset } : { seed: pyqSeed || 1, testIndex: Number(testIndex) || 0, total: Number(totalInSection) || 45 })
         if (pyq) return ok({ question: { ...pyq, ...(await reviewedOverride(pyq.pyqId || pyq.id)), _sectionId: sectionId }, sectionId, questionNumber, totalInSection })
       }
 
