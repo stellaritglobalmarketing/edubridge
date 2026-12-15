@@ -17,6 +17,15 @@ function cors(res) {
 function ok(data) { return cors(NextResponse.json(data)) }
 function err(message, status = 400) { return cors(NextResponse.json({ error: message }, { status })) }
 
+// Today's NEET question of the day (same for everyone on a date).
+function qotdNeetId(bank) {
+  const usable = bank.filter(q => q.type !== 'numerical' && !q.imageFull && Array.isArray(q.options) && q.options.length === 4)
+  if (!usable.length) return null
+  let h = 0
+  for (const c of new Date().toISOString().slice(0, 10) + 'neet') h = (h * 31 + c.charCodeAt(0)) >>> 0
+  return usable[h % usable.length].id
+}
+
 export async function OPTIONS() { return cors(new NextResponse(null, { status: 200 })) }
 
 const CLASSES = ['Class 9', 'Class 10', 'Class 11', 'Class 12', 'Graduated']
@@ -342,7 +351,8 @@ async function handleRoute(request, { params }) {
     if (route === '/test/questions' && method === 'GET') {
       const url = new URL(request.url)
       const examType = url.searchParams.get('examType') || 'upsc'
-      const questions = await getQuestionsForExam(examType)
+      // Never send answers or explanations to the browser.
+      const questions = (await getQuestionsForExam(examType)).map(({ correctAnswer, explanation, acceptableAnswers, tolerance, ...q }) => q)
       return ok({ examType, count: questions.length, questions })
     }
 
@@ -568,7 +578,7 @@ async function handleRoute(request, { params }) {
           const id = ids[i], ov = await reviewedOverride(id)
           const correctAnswer = Number.isInteger(ov.correctAnswer) ? ov.correctAnswer : key[id]
           const e = ex[id]
-          return { ...rest, correctAnswer, explanation: ov.explanation || explanationText(e), explanationDetail: e || null }
+          return { ...rest, correctAnswer, explanation: ov.explanation || explanationText(e) }
         }))
       }
       const cfg = getExam(examType)
@@ -630,8 +640,8 @@ async function handleRoute(request, { params }) {
           attemptOrder: Number(q._attemptOrder) || null,
         }
       })
-      // The full explanations are not stored in the test doc (they would push it past Firestore's 1 MB limit).
-      const stored = questions.map(({ explanationDetail, ...q }) => q)
+      // Full explanations are not stored in the test doc: POST /test/explanation serves them one at a time.
+      const stored = questions
       if (enabled && db) {
         try {
           await db.collection('tests').doc(testId).set({ ...record, questions: stored, answers, telemetry })
@@ -639,6 +649,27 @@ async function handleRoute(request, { params }) {
         } catch (e) { console.error('[test] save failed', e?.message) }
       }
       return ok({ ...record, questions })
+    }
+
+    // Full explanation for ONE question of a SUBMITTED test, for the student who took it.
+    // The test must exist in Firestore (it is written only at submit), the question must be
+    // part of that attempt, and the caller must be the same user.
+    if (route === '/test/explanation' && method === 'POST') {
+      const { testId, idx, userId = null } = await request.json()
+      if (!testId || !Number.isInteger(Number(idx))) return err('testId and idx required')
+      const { db, enabled } = await getAdmin()
+      if (!enabled || !db) return err('Explanations are unavailable right now.', 503)
+      const snap = await db.collection('tests').doc(String(testId)).get()
+      if (!snap.exists) return err('Test not found. Explanations are shown only after you submit.', 404)
+      const t = snap.data()
+      if ((t.userId || null) !== (userId || null)) return err('This is not your test.', 403)
+      const q = (t.questions || [])[Number(idx)]
+      if (!q) return err('Question is not part of this test.', 404)
+      const id = String(q.pyqId || q.id || '')
+      const { getExplanations, studentExplanation } = await import('@/lib/neetAnswers')
+      const e = (await getExplanations([id]))[id]
+      const chosen = (t.answers || {})[Number(idx)]
+      return ok({ testId, idx: Number(idx), explanation: studentExplanation(e, chosen) })
     }
 
     if (route.startsWith('/test/results/') && method === 'GET') {
@@ -812,6 +843,8 @@ async function handleRoute(request, { params }) {
       const { id, answer } = await request.json()
       const { PYQ_BANK } = await import('@/lib/pyqBank')
       if (!id || !PYQ_BANK.some(q => q.id === id)) return err('unknown question', 404)
+      // Only today's question can be checked; otherwise this route would reveal the whole key.
+      if (id !== qotdNeetId(PYQ_BANK)) return err('Only today\'s question can be checked.', 403)
       const { getNeetAnswerKey, getExplanations, explanationText } = await import('@/lib/neetAnswers')
       let key
       try { key = await getNeetAnswerKey() } catch { return err('unavailable', 503) }
@@ -835,7 +868,7 @@ async function handleRoute(request, { params }) {
       if (usable.length) {
         let h = 0
         for (const c of seedDay + examType) h = (h * 31 + c.charCodeAt(0)) >>> 0
-        const q = usable[h % usable.length]
+        const q = examType === 'neet' ? usable.find(x => x.id === qotdNeetId(usable)) || usable[h % usable.length] : usable[h % usable.length]
         const M = { jan: 'Jan', feb: 'Feb', mar: 'Mar', apr: 'Apr', may: 'May', jun: 'Jun', jul: 'Jul', aug: 'Aug', sep: 'Sep', oct: 'Oct', nov: 'Nov', dec: 'Dec' }
         const pk = (q.paperKey || '').match(/^(jee|ssc)-(\d{4})-(\d{2})([a-z]{3})-(?:s|t)(\d)$/)
         const label = pk ?  `${pk[1] === 'jee' ? 'JEE Main' : 'SSC CGL'} ${pk[2]} · ${+pk[3]} ${M[pk[4]]} · Shift ${pk[5]}` : (q.sourceLabel || 'Official paper')

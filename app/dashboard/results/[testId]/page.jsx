@@ -270,7 +270,9 @@ export default function ResultsPage() {
                     </div>
                   )}
                   {r.reason && <p className="mt-3 text-sm p-3 rounded-lg bg-rose-50 border border-rose-200 text-rose-900"><b>{REASONS[r.reason][lang]}.</b> {lang === 'hi' ? REASONS[r.reason].fixHi : REASONS[r.reason].fixEn}</p>}
-                  {r.explanation && <p className="mt-3 text-sm text-forest-800 bg-gold-50 border border-gold-200 p-3 rounded-lg"><BookOpen className="w-3.5 h-3.5 inline mr-1 text-gold-600" /> {r.explanation}</p>}
+                  {test.examType === 'neet'
+                    ? <ExplanationPanel testId={test.id} idx={r.idx} />
+                    : r.explanation && <p className="mt-3 text-sm text-forest-800 bg-gold-50 border border-gold-200 p-3 rounded-lg"><BookOpen className="w-3.5 h-3.5 inline mr-1 text-gold-600" /> {r.explanation}</p>}
                 </div>
               )
             })}
@@ -574,4 +576,64 @@ function UnacademyCard({ worst, score, maxScore, pct, examType, examLabel, userI
 
 function Skeleton({ dark, width = '100%' }) {
   return <div className={`h-4 rounded ${dark ? 'bg-white/10' : 'bg-cream-300/60'} animate-pulse`} style={{ width }} />
+}
+
+// Full explanation for one question, fetched from the server only when the student opens it.
+// The server checks that this test was submitted and belongs to this student.
+function ExplanationPanel({ testId, idx }) {
+  const [state, setState] = useState({ open: false, loading: false, data: null, error: '' })
+  const load = async () => {
+    if (state.open) return setState(s => ({ ...s, open: false }))
+    if (state.data) return setState(s => ({ ...s, open: true }))
+    setState(s => ({ ...s, open: true, loading: true, error: '' }))
+    try {
+      const res = await fetch('/api/test/explanation', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ testId, idx, userId: getUser()?.uid || null }) })
+      const j = await res.json().catch(() => ({}))
+      if (!res.ok) throw new Error(j.error || 'Could not load the explanation.')
+      if (!j.explanation) throw new Error('No explanation for this question yet.')
+      setState({ open: true, loading: false, data: j.explanation, error: '' })
+    } catch (e) { setState({ open: true, loading: false, data: null, error: e.message }) }
+  }
+  const d = state.data
+  return (
+    <div className="mt-3">
+      <button onClick={load} className="inline-flex items-center gap-1.5 text-sm font-bold text-forest-800 hover:text-forest-950">
+        <BookOpen className="w-4 h-4 text-gold-600" /> {state.open ? 'Hide solution' : 'Show solution'}
+      </button>
+      {state.open && (
+        <div className="mt-2 rounded-xl border border-gold-200 bg-gold-50/60 p-4 text-sm text-forest-800 space-y-3">
+          {state.loading && <p className="flex items-center gap-2 text-forest-700/70"><Loader2 className="w-4 h-4 animate-spin" /> Loading solution…</p>}
+          {state.error && <p className="text-rose-700">{state.error}</p>}
+          {d && <>
+            {d.headline && <p className="font-black text-base text-forest-950">{d.headline}</p>}
+            {d.steps?.length > 0 && (
+              <div>
+                <p className="text-xs font-black uppercase tracking-wider text-forest-700/70 mb-1">Steps</p>
+                <ol className="list-decimal pl-5 space-y-1 leading-relaxed">{d.steps.map((st, i) => <li key={i}>{st}</li>)}</ol>
+              </div>
+            )}
+            {d.why_correct && (
+              <div className="rounded-lg bg-white border border-forest-200 p-3">
+                <p className="text-xs font-black uppercase tracking-wider text-forest-700 mb-1 flex items-center gap-1"><CheckCircle2 className="w-3.5 h-3.5" /> Why this is correct</p>
+                <p className="leading-relaxed">{d.why_correct}</p>
+              </div>
+            )}
+            {d.why_wrong && (
+              <div className="rounded-lg bg-rose-50 border border-rose-200 p-3 text-rose-900">
+                <p className="text-xs font-black uppercase tracking-wider mb-1 flex items-center gap-1"><XCircle className="w-3.5 h-3.5" /> Why option {d.why_wrong.option} (your answer) is wrong</p>
+                <p className="leading-relaxed">{d.why_wrong.text}</p>
+                {d.why_wrong.trap && <p className="mt-1.5 text-xs text-rose-800/80"><b>The trap:</b> {d.why_wrong.trap}</p>}
+              </div>
+            )}
+            {d.memory_trick && (
+              <div className="rounded-lg bg-forest-900 text-cream-50 p-3">
+                <p className="text-xs font-black uppercase tracking-wider text-gold-300 mb-1 flex items-center gap-1"><Sparkles className="w-3.5 h-3.5" /> Memory trick</p>
+                <p className="leading-relaxed">{d.memory_trick}</p>
+              </div>
+            )}
+          </>}
+        </div>
+      )}
+    </div>
+  )
 }

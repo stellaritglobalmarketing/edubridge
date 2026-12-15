@@ -678,9 +678,8 @@ const flushTime = () => {
       {/* ── Question strip ── */}
       <div className="flex-shrink-0 border-b border-cream-300 bg-cream-100">
         <div className="max-w-7xl mx-auto px-3 sm:px-6 h-14 flex items-center gap-3">
-          <span className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-gradient-to-br from-forest-700 to-forest-950 text-gold-300 font-black flex items-center justify-center text-sm sm:text-base flex-shrink-0">{idx - (curSection?.start || 0) + 1}</span>
+          <span className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-gradient-to-br from-forest-700 to-forest-950 text-gold-300 font-black flex items-center justify-center text-sm sm:text-base flex-shrink-0">{idx + 1}</span>
           <div className="flex items-center gap-1.5 min-w-0 overflow-hidden">
-            {cur && <span className="hidden sm:inline-flex text-[11px] font-bold px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 truncate max-w-[180px] capitalize">{cur.topic || cur.subject}</span>}
             {cur && <span className={`text-[10px] sm:text-[11px] font-bold px-2 py-0.5 rounded-full whitespace-nowrap ${cur.isPYQ ? 'bg-gold-100 text-gold-800' : cur.bankLabel ? 'bg-forest-50 text-forest-800' : 'bg-amber-50 text-amber-700'}`}>{cur.isPYQ ? tr('Official question') : (cur.bankLabel || tr('Predicted Practice'))}</span>}
             {optionalCounter && <span className="text-[10px] sm:text-[11px] font-bold px-2 py-0.5 rounded-full bg-forest-50 text-forest-800 whitespace-nowrap">Attempt {optionalCounter.attempted}/{optionalCounter.cap}</span>}
           </div>
@@ -718,7 +717,7 @@ const flushTime = () => {
                   <article className="relative w-full lg:min-h-full rounded-md bg-white border border-cream-300 shadow-card-soft px-4 sm:px-7 py-5 sm:py-6">
                     <span className="absolute left-0 top-5 bottom-5 w-[3px] rounded-r bg-gradient-to-b from-gold-400 to-forest-700" aria-hidden />
                     <div className="font-serif text-[15px] sm:text-base lg:text-[17px] text-forest-950 leading-[1.75] break-words">
-                      <PaperQuestion text={cur.question} number={idx + 1} />
+                      <PaperQuestion text={cur.question} />
                     </div>
                     {cur.image && <img src={cur.image} alt="Figure for this question" className="mt-5 mx-auto max-w-full rounded border border-cream-200 bg-white" />}
                   </article>
@@ -776,7 +775,7 @@ const flushTime = () => {
           <div className="hidden sm:block text-xs text-forest-700/70 font-semibold">{answeredCount}/{totalQuestions} answered</div>
           <button onClick={() => setPaletteOpen(true)} className="sm:col-start-2 col-span-1 inline-flex items-center gap-2 h-10 sm:h-11 px-4 sm:px-6 rounded-full bg-gradient-to-br from-forest-700 to-forest-950 text-gold-300 font-bold text-sm whitespace-nowrap shadow-card-soft hover:brightness-110">
             <span className="grid grid-cols-3 gap-[2px]" aria-hidden>{Array.from({ length: 9 }).map((_, k) => <span key={k} className="w-[3px] h-[3px] rounded-full bg-gold-300" />)}</span>
-            Question {idx + 1} of {totalQuestions}
+            {tr('All questions')}
           </button>
           <div className="flex items-center justify-end gap-2">
             <button onClick={() => goToIdx(idx - 1)} disabled={idx === 0} className="h-10 sm:h-11 px-3 sm:px-6 rounded-lg border-2 border-cream-400 bg-white font-bold text-sm text-forest-800 disabled:opacity-40 hover:border-forest-500">Back</button>
