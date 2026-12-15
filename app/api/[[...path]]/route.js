@@ -447,7 +447,11 @@ async function handleRoute(request, { params }) {
         const { pickPyq } = await import('@/lib/pyqBank')
         const offset = pyqYear ? 0 : (Number(testIndex) || 0) * (Number(totalInSection) || 45)
         const pyq = pickPyq(sectionId, questionNumber, pyqYear ? { seed: pyqSeed || 1, year: pyqYear, offset } : { seed: pyqSeed || 1, testIndex: Number(testIndex) || 0, total: Number(totalInSection) || 45 })
-        if (pyq) return ok({ question: { ...pyq, ...(await reviewedOverride(pyq.pyqId || pyq.id)), _sectionId: sectionId }, sectionId, questionNumber, totalInSection })
+        if (pyq) {
+          // Never send the answer or the explanation before submit.
+          const { correctAnswer, explanation, acceptableAnswers, ...safe } = { ...pyq, ...(await reviewedOverride(pyq.pyqId || pyq.id)) }
+          return ok({ question: { ...safe, _sectionId: sectionId }, sectionId, questionNumber, totalInSection })
+        }
       }
 
       // Test questions come only from the JSON question bank, never from AI.
@@ -548,8 +552,25 @@ async function handleRoute(request, { params }) {
     }
 
     if (route === '/test/submit' && method === 'POST') {
-      const { examType, questions, answers, timeTaken, userId, userName } = await request.json()
-      if (!questions?.length) return err('questions required')
+      const { examType, questions: clientQuestions, answers, timeTaken, userId, userName } = await request.json()
+      if (!clientQuestions?.length) return err('questions required')
+      let questions = clientQuestions
+      if (examType === 'neet') {
+        // The browser never had the key: ignore any answer fields it sends and
+        // fill them in here from Firestore (teacher fixes in questions/{id} win).
+        const { getNeetAnswerKey, getExplanations, explanationText } = await import('@/lib/neetAnswers')
+        let key
+        try { key = await getNeetAnswerKey() } catch (e) { console.error('[submit] key', e?.message); return err('Grading is unavailable right now. Your answers are saved; please retry.', 503) }
+        const ids = clientQuestions.map(q => String(q?.pyqId || q?.id || ''))
+        const ex = await getExplanations(ids)
+        questions = await Promise.all(clientQuestions.map(async (q, i) => {
+          const { correctAnswer: _c, explanation: _e, acceptableAnswers: _a, tolerance: _t, ...rest } = q || {}
+          const id = ids[i], ov = await reviewedOverride(id)
+          const correctAnswer = Number.isInteger(ov.correctAnswer) ? ov.correctAnswer : key[id]
+          const e = ex[id]
+          return { ...rest, correctAnswer, explanation: ov.explanation || explanationText(e), explanationDetail: e || null }
+        }))
+      }
       const cfg = getExam(examType)
       const marking = cfg.marking || { correct: 1, wrong: 0, unattempted: 0 }
       let rawCorrect = 0, rawWrong = 0, rawAttempted = 0, score = 0
@@ -596,8 +617,28 @@ async function handleRoute(request, { params }) {
       const accuracy = rawAttempted ? Math.round((rawCorrect / rawAttempted) * 1000) / 10 : 0
       const record = { id: testId, testId, userId: userId || null, userName: userName || null, examType, score, maxScore: cfg.maxScore || (questions.length * (marking.correct || 1)), rawCorrect, rawWrong, rawAttempted, accuracy, totalQuestions: questions.length, timeTaken: timeTaken || 0, sectionScores, topicScores, weakAreas, expectedRank: { min: rank.rankMin, max: rank.rankMax, total: rank.totalCandidates, band: rank.band, message: rank.message, percentile: rank.percentile }, completedAt: new Date().toISOString() }
       const { db, enabled } = await getAdmin()
-      if (enabled && db) { try { await db.collection('tests').doc(testId).set({ ...record, questions, answers }) } catch (e) { console.error('[test] save failed', e?.message) } }
-      return ok(record)
+      // Per-question telemetry (cannot be rebuilt later): time, changes, order attempted, option chosen.
+      const telemetry = questions.map((q, i) => {
+        const ans = answers?.[i], attempted = ans !== undefined && ans !== null && ans !== ''
+        return {
+          position: i + 1, questionId: String(q.pyqId || q.id || ''), sectionId: q.sectionId || null,
+          chosen: attempted ? (isNaN(Number(ans)) ? ans : Number(ans)) : null,
+          correct: attempted ? Number(ans) === Number(q.correctAnswer) : null,
+          timeSpentSec: Number(q._timeSpent) || 0,
+          answerChangeCount: Array.isArray(q._answerChanges) ? q._answerChanges.length : 0,
+          answerChanges: Array.isArray(q._answerChanges) ? q._answerChanges.slice(0, 50) : [],
+          attemptOrder: Number(q._attemptOrder) || null,
+        }
+      })
+      // The full explanations are not stored in the test doc (they would push it past Firestore's 1 MB limit).
+      const stored = questions.map(({ explanationDetail, ...q }) => q)
+      if (enabled && db) {
+        try {
+          await db.collection('tests').doc(testId).set({ ...record, questions: stored, answers, telemetry })
+          await db.collection('testTelemetry').doc(testId).set({ testId, userId: userId || null, examType, completedAt: record.completedAt, timeTaken: timeTaken || 0, questions: telemetry })
+        } catch (e) { console.error('[test] save failed', e?.message) }
+      }
+      return ok({ ...record, questions })
     }
 
     if (route.startsWith('/test/results/') && method === 'GET') {
@@ -767,6 +808,19 @@ async function handleRoute(request, { params }) {
       return ok({ items })
     }
 
+    if (route === '/ai/qotd/check' && method === 'POST') {
+      const { id, answer } = await request.json()
+      const { PYQ_BANK } = await import('@/lib/pyqBank')
+      if (!id || !PYQ_BANK.some(q => q.id === id)) return err('unknown question', 404)
+      const { getNeetAnswerKey, getExplanations, explanationText } = await import('@/lib/neetAnswers')
+      let key
+      try { key = await getNeetAnswerKey() } catch { return err('unavailable', 503) }
+      const ov = await reviewedOverride(id)
+      const correctAnswer = Number.isInteger(ov.correctAnswer) ? ov.correctAnswer : key[id]
+      const e = (await getExplanations([id]))[id]
+      return ok({ id, correct: Number(answer) === correctAnswer, correctAnswer, explanation: ov.explanation || explanationText(e) })
+    }
+
     if (route === '/ai/qotd' && method === 'GET') {
       const url = new URL(request.url)
       const examType = (url.searchParams.get('examType') || 'upsc').toLowerCase()
@@ -777,7 +831,7 @@ async function handleRoute(request, { params }) {
         ? (await import('@/lib/pyqBank')).PYQ_BANK
         : (await import('@/lib/paperBank')).allPaperQuestions(examType)
       const usable = pool
-        .filter(q => q.type !== 'numerical' && !q.imageFull && Array.isArray(q.options) && q.options.length === 4 && q.explanation !== undefined)
+        .filter(q => q.type !== 'numerical' && !q.imageFull && Array.isArray(q.options) && q.options.length === 4 && (examType === 'neet' || q.explanation !== undefined))
       if (usable.length) {
         let h = 0
         for (const c of seedDay + examType) h = (h * 31 + c.charCodeAt(0)) >>> 0
@@ -786,7 +840,10 @@ async function handleRoute(request, { params }) {
         const pk = (q.paperKey || '').match(/^(jee|ssc)-(\d{4})-(\d{2})([a-z]{3})-(?:s|t)(\d)$/)
         const label = pk ?  `${pk[1] === 'jee' ? 'JEE Main' : 'SSC CGL'} ${pk[2]} · ${+pk[3]} ${M[pk[4]]} · Shift ${pk[5]}` : (q.sourceLabel || 'Official paper')
         const realExplanation = /^correct answer\s*:/i.test(q.explanation || '') ? '' : (q.explanation || '')
-        return ok({ date: seedDay, examType, question: { question: q.question, options: q.options, correctAnswer: q.correctAnswer, explanation: realExplanation, topic: q.topic || q.subject || '', image: q.image || null, source: label } })
+        const base = { question: q.question, options: q.options, topic: q.topic || q.subject || '', image: q.image || null, source: label }
+        // NEET: the answer is revealed only through POST /ai/qotd/check, after the student picks.
+        if (examType === 'neet') return ok({ date: seedDay, examType, question: { ...base, id: q.id, checkable: true } })
+        return ok({ date: seedDay, examType, question: { ...base, correctAnswer: q.correctAnswer, explanation: realExplanation } })
       }
       return ok({ date: seedDay, examType, question: bank[examType] || bank.upsc })
     }

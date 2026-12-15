@@ -48,6 +48,16 @@ export default function DoubtSolverPage() {
 
   useEffect(() => { endRef.current?.scrollIntoView({ behavior: 'smooth' }) }, [history])
 
+  // NEET question of the day: fetch the answer from the server only after a pick.
+  useEffect(() => {
+    const q = qotd?.question
+    if (!q?.checkable || qotdPick === null || qotdPick === undefined || q.correctAnswer !== undefined) return
+    fetch('/api/ai/qotd/check', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: q.id, answer: qotdPick }) })
+      .then(r => r.ok ? r.json() : null)
+      .then(res => res && setQotd(d => ({ ...d, question: { ...d.question, correctAnswer: res.correctAnswer, explanation: res.explanation } })))
+      .catch(() => {})
+  }, [qotd, qotdPick])
+
   // Topic frequency for pills
   const topicStats = useMemo(() => {
     const m = {}

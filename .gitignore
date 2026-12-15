@@ -22,3 +22,10 @@ yarn-error.log*
 # vercel
 .vercel
 .next-check/
+
+# NEET answer key + explanations source (server-only, lives in Firestore)
+EduBridge_Explanations_FINAL/
+*answer_key*.json
+explanations*.jsonl
+*_with_answers.pdf
+EduBridge_Client_Status_Report_*.pdf

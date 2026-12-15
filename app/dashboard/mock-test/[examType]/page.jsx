@@ -238,6 +238,7 @@ const recentTypesRef = useRef([])
 const questionStartTimeRef = useRef(Date.now())
 const timesRef = useRef({})      // question index -> seconds on screen
 const changesRef = useRef({})    // question index -> [{ from, to }]
+const attemptOrderRef = useRef([]) // question indexes in the order first answered
 const enteredRef = useRef(null)  // { idx, at } for the question on screen
 const { t: tr } = useLang()
 const flushTime = () => {
@@ -393,7 +394,7 @@ const flushTime = () => {
     const timeTaken = Math.floor((Date.now() - startedAtRef.current) / 1000)
 
     const finalQuestions = questionsRef.current
-      .map((q, i) => (q ? { ...q, sectionId: q._sectionId || q.sectionId, _absoluteIndex: i, _timeSpent: Math.round(timesRef.current[i] || 0), _answerChanges: changesRef.current[i] || [] } : null))
+      .map((q, i) => (q ? { ...q, sectionId: q._sectionId || q.sectionId, _absoluteIndex: i, _timeSpent: Math.round(timesRef.current[i] || 0), _answerChanges: changesRef.current[i] || [], _attemptOrder: attemptOrderRef.current.indexOf(i) + 1 || null } : null))
       .filter(Boolean)
     const finalAnswers = {}
     finalQuestions.forEach((q, newIdx) => {
@@ -415,7 +416,7 @@ const flushTime = () => {
       try {
         const data = await tryOnce()
         const testId = data.testId
-        saveTest({ ...data, id: testId, examType, examName: test.examName, sections: test.sections, questions: finalQuestions, answers: finalAnswers, completedAt: Date.now(), durationMinutes: test.durationMinutes })
+        saveTest({ ...data, id: testId, examType, examName: test.examName, sections: test.sections, questions: data.questions || finalQuestions, answers: finalAnswers, completedAt: Date.now(), durationMinutes: test.durationMinutes })
         try { localStorage.removeItem('edubridge_pending_submit') } catch {}
         addSeenTopics(u?.uid || 'anon', examType, seenTopicsRef.current)
         router.push(`/dashboard/results/${testId}`)
@@ -590,9 +591,13 @@ const flushTime = () => {
     }
     const from = answers[idx]
     if (from !== undefined && from !== val) (changesRef.current[idx] ||= []).push({ from, to: val })
+    if (!attemptOrderRef.current.includes(idx)) attemptOrderRef.current.push(idx)
     setAnswers(a => ({ ...a, [idx]: val }))
   }
-  const clearAnswer = () => setAnswers(a => { const c = { ...a }; delete c[idx]; return c })
+  const clearAnswer = () => {
+    if (answers[idx] !== undefined) (changesRef.current[idx] ||= []).push({ from: answers[idx], to: null })
+    setAnswers(a => { const c = { ...a }; delete c[idx]; return c })
+  }
   const goToIdx = (i) => setIdx(Math.max(0, Math.min(totalQuestions - 1, i)))
   const saveAndNext = () => {
     const v = answers[idx]
@@ -736,6 +741,7 @@ const flushTime = () => {
                         return toast.error(`You can attempt only ${optionalCounter.cap} questions in this section. Clear another answer first.`)
                       }
                       setNumericalInput(v)
+                      if (v !== '' && !attemptOrderRef.current.includes(idx)) attemptOrderRef.current.push(idx)
                       setAnswers(a => ({ ...a, [idx]: v }))
                     }}
                     placeholder="e.g. 42 or 3.14"

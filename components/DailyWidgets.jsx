@@ -103,7 +103,15 @@ export function QuestionOfDay({ examType }) {
   }, [examType])
 
   const q = data?.question
-  const revealed = pick !== null
+  // NEET: the answer comes from the server only after the student has picked.
+  useEffect(() => {
+    if (!q?.checkable || pick === null || q.correctAnswer !== undefined) return
+    fetch('/api/ai/qotd/check', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: q.id, answer: pick }) })
+      .then(r => r.ok ? r.json() : null)
+      .then(res => res && setData(d => ({ ...d, question: { ...d.question, correctAnswer: res.correctAnswer, explanation: res.explanation } })))
+      .catch(() => {})
+  }, [q, pick])
+  const revealed = pick !== null && (!q?.checkable || q.correctAnswer !== undefined)
   const choose = i => {
     if (revealed) return
     setPick(i)

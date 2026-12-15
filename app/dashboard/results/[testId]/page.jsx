@@ -167,7 +167,9 @@ export default function ResultsPage() {
         <div className="relative z-10">
           <h2 className="font-black text-xl sm:text-2xl text-forest-950">Weak area heatmap</h2>
           <p className="text-sm text-forest-700/70 mb-5">Topic-level performance. Sorted by worst performance first.</p>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
+          {/* Mobile: compact list. Tablet/desktop: tile grid. */}
+          <TopicHeatList topics={sortedTopics} />
+          <div className="hidden sm:grid grid-cols-3 lg:grid-cols-4 gap-3">
             {sortedTopics.map((t) => (<TopicHeatCard key={t.topic} t={t} />))}
           </div>
           {worst3.length > 0 && (
@@ -362,6 +364,63 @@ function CutoffPill({ rank, need }) {
       <p className="text-[10px] tracking-widest text-forest-700/60 font-bold">{rank.toUpperCase()}</p>
       <p className="text-xl font-black text-forest-950 mt-1">{need}</p>
       <p className="text-xs text-forest-700/70">score needed</p>
+    </div>
+  )
+}
+
+const TIERS = [
+  { min: 80, label: 'Strong', dot: 'bg-forest-700', bar: 'bg-forest-700', chip: 'bg-forest-100 text-forest-800' },
+  { min: 60, label: 'Good', dot: 'bg-forest-400', bar: 'bg-forest-500', chip: 'bg-forest-50 text-forest-700' },
+  { min: 40, label: 'Average', dot: 'bg-gold-400', bar: 'bg-gold-500', chip: 'bg-gold-100 text-gold-800' },
+  { min: 20, label: 'Weak', dot: 'bg-orange-500', bar: 'bg-orange-500', chip: 'bg-orange-100 text-orange-700' },
+  { min: 0, label: 'Critical', dot: 'bg-rose-600', bar: 'bg-rose-600', chip: 'bg-rose-100 text-rose-700' },
+]
+const tierOf = pct => TIERS.find(x => pct >= x.min)
+
+function TopicHeatList({ topics }) {
+  const [all, setAll] = useState(false)
+  const LIMIT = 6
+  const shown = all ? topics : topics.slice(0, LIMIT)
+  const counts = TIERS.map(x => ({ ...x, n: topics.filter(t => tierOf(t.pct) === x).length }))
+  return (
+    <div className="sm:hidden">
+      {/* Tier summary strip */}
+      <div className="flex rounded-full overflow-hidden h-2.5 bg-cream-200">
+        {counts.filter(c => c.n).slice().reverse().map(c => <div key={c.label} className={c.bar} style={{ width: `${(c.n / topics.length) * 100}%` }} />)}
+      </div>
+      <div className="mt-2 flex flex-wrap gap-x-3 gap-y-1">
+        {counts.slice().reverse().map(c => (
+          <span key={c.label} className="flex items-center gap-1 text-[11px] font-semibold text-forest-700/80">
+            <span className={`w-2 h-2 rounded-full ${c.dot}`} />{c.label} <b className="text-forest-950">{c.n}</b>
+          </span>
+        ))}
+      </div>
+
+      <ul className="mt-4 divide-y divide-cream-200 rounded-xl border border-cream-300 bg-white/70">
+        {shown.map(t => {
+          const x = tierOf(t.pct)
+          return (
+            <li key={t.topic} className="px-3.5 py-3">
+              <div className="flex items-start justify-between gap-3">
+                <p className="text-[13px] font-bold text-forest-950 leading-snug min-w-0">{t.topic}</p>
+                <span className={`text-[10px] font-extrabold uppercase tracking-wide px-2 py-0.5 rounded-full flex-shrink-0 ${x.chip}`}>{x.label}</span>
+              </div>
+              <div className="mt-2 flex items-center gap-2.5">
+                <div className="flex-1 h-1.5 rounded-full bg-cream-200 overflow-hidden">
+                  <div className={`h-full rounded-full ${x.bar}`} style={{ width: `${Math.max(t.pct, 3)}%` }} />
+                </div>
+                <span className="text-xs font-black text-forest-950 w-9 text-right">{t.pct}%</span>
+                <span className="text-[11px] text-forest-700/60 w-10 text-right">{t.correct}/{t.total}</span>
+              </div>
+            </li>
+          )
+        })}
+      </ul>
+      {topics.length > LIMIT && (
+        <button onClick={() => setAll(v => !v)} className="mt-3 w-full py-2.5 rounded-xl border-2 border-cream-300 text-sm font-bold text-forest-800 active:bg-cream-100">
+          {all ? 'Show less' : `Show all ${topics.length} topics`}
+        </button>
+      )}
     </div>
   )
 }

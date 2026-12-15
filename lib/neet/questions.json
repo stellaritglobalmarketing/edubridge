@@ -3673,7 +3673,7 @@
   "skill": "analysis",
   "difficulty": "easy",
   "expectedTimeSec": 45,
-  "question": "Consider the following statements:\nA. The cockroach heart is neurogenic.\nB. Cockroach shows bilateral symmetry.\nC. Cuboidal epithelium forms the lining of PCT.\nD. Bone is a specialised connective tissue.\nHow many of the above are correct?",
+  "question": "Consider the following statements:\nA. Cockroach has a closed circulatory system.\nB. Cockroach shows bilateral symmetry.\nC. Cuboidal epithelium forms the lining of PCT.\nD. Bone is a specialised connective tissue.\nHow many of the above are correct?",
   "options": [
    "Only two statements",
    "All four statements",
@@ -6853,7 +6853,7 @@
   "skill": "analysis",
   "difficulty": "hard",
   "expectedTimeSec": 100,
-  "question": "Given below are two statements:\nStatement I: Actin filaments slide over myosin filaments during contraction.\nStatement II: The human skull has 29 bones.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+  "question": "Given below are two statements:\nStatement I: Actin filaments slide over myosin filaments during contraction.\nStatement II: The human skull has 22 bones.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
   "options": [
    "Both Statement I and Statement II are correct",
    "Statement I is incorrect but Statement II is correct",
@@ -8443,7 +8443,7 @@
   "skill": "analysis",
   "difficulty": "medium",
   "expectedTimeSec": 70,
-  "question": "Which of the following statements are correct?\nA. Smooth muscles have sarcomeres.\nB. The human skull has 29 bones.\nC. The knee joint is a ball and socket joint.\nD. Rheumatoid arthritis is an autoimmune disorder.\nE. Osteoarthritis is the inflammation of the synovial joint due to autoimmunity.\nChoose the correct answer from the options given below:",
+  "question": "Which of the following statements are correct?\nA. Smooth muscles have sarcomeres.\nB. The human skull has 22 bones.\nC. The knee joint is a ball and socket joint.\nD. Rheumatoid arthritis is an autoimmune disorder.\nE. Osteoarthritis is the inflammation of the synovial joint due to autoimmunity.\nChoose the correct answer from the options given below:",
   "options": [
    "C and D only",
    "B and D only",
@@ -9643,7 +9643,7 @@
   "skill": "analysis",
   "difficulty": "hard",
   "expectedTimeSec": 100,
-  "question": "Which of the following statements are correct?\nA. Red algae mainly occur in shallow waters.\nB. The sporophyte of Funaria is dependent on the gametophyte for nutrition.\nC. Pollen tube formation is a feature of seed plants.\nD. Selaginella and Salvinia are homosporous.\nE. Chlamydomonas shows zygotic meiosis.\nChoose the correct answer from the options given below:",
+  "question": "Which of the following statements are correct?\nA. Red algae store their reserve food as mannitol.\nB. The sporophyte of Funaria is dependent on the gametophyte for nutrition.\nC. Pollen tube formation is a feature of seed plants.\nD. Selaginella and Salvinia are homosporous.\nE. Chlamydomonas shows zygotic meiosis.\nChoose the correct answer from the options given below:",
   "options": [
    "B and E only",
    "B, C and E only",
@@ -12643,7 +12643,7 @@
   "skill": "analysis",
   "difficulty": "medium",
   "expectedTimeSec": 70,
-  "question": "Consider the following statements:\nA. Female frog has a bigger size than the male in general.\nB. The cockroach heart is neurogenic.\nC. Simple epithelium is made of multiple layers of cells.\nD. Cockroach is a nocturnal animal.\nHow many of the above are correct?",
+  "question": "Consider the following statements:\nA. Female frog has a bigger size than the male in general.\nB. Cockroach has a closed circulatory system.\nC. Simple epithelium is made of multiple layers of cells.\nD. Cockroach is a nocturnal animal.\nHow many of the above are correct?",
   "options": [
    "All four statements",
    "Only two statements",
@@ -17743,7 +17743,7 @@
   "skill": "application",
   "difficulty": "medium",
   "expectedTimeSec": 70,
-  "question": "Given: (i) A → B, ΔH = -394 kJ and (ii) B → C, ΔH = -283 kJ. The enthalpy change for A → C is",
+  "question": "Given: (i) A → B, ΔH = -393 kJ and (ii) B → C, ΔH = -283 kJ. The enthalpy change for A → C is",
   "options": [
    "676 kJ",
    "110 kJ",
@@ -22813,7 +22813,7 @@
   "skill": "analysis",
   "difficulty": "hard",
   "expectedTimeSec": 100,
-  "question": "Which of the following statements are correct?\nA. The gynoecium consists of carpels.\nB. Dicot seeds always contain endosperm.\nC. Monocot leaves are isobilateral.\nD. The region of elongation lies below the region of maturation.\nE. Syncarpous gynoecium has free carpels.\nChoose the correct answer from the options given below:",
+  "question": "Which of the following statements are correct?\nA. The gynoecium consists of carpels.\nB. Dicot seeds always contain endosperm.\nC. Monocot leaves are isobilateral.\nD. Root hairs are present in the region of elongation.\nE. Syncarpous gynoecium has free carpels.\nChoose the correct answer from the options given below:",
   "options": [
    "A and C only",
    "B and C only",
@@ -27853,7 +27853,7 @@
   "skill": "analysis",
   "difficulty": "hard",
   "expectedTimeSec": 100,
-  "question": "Given below are two statements:\nStatement I: Osteoarthritis is the inflammation of the synovial joint due to autoimmunity.\nStatement II: The human skull has 29 bones.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+  "question": "Given below are two statements:\nStatement I: Osteoarthritis is the inflammation of the synovial joint due to autoimmunity.\nStatement II: The human skull has 22 bones.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
   "options": [
    "Statement I is incorrect but Statement II is correct",
    "Both Statement I and Statement II are incorrect",
@@ -28813,7 +28813,7 @@
   "skill": "analysis",
   "difficulty": "medium",
   "expectedTimeSec": 70,
-  "question": "Consider the following statements:\nA. Productivity of the ocean is high because of large area.\nB. Climax community remains stable as long as the environment is unchanged.\nC. Energy flow in an ecosystem is bidirectional.\nD. In terrestrial ecosystems, the detritus food chain is the major conduit of energy flow.\nHow many of the above are correct?",
+  "question": "Consider the following statements:\nA. Productivity of the ocean is high because of large area.\nB. Climax community remains stable as long as the environment is unchanged.\nC. Energy flow in an ecosystem is bidirectional.\nD. In terrestrial ecosystems, the grazing food chain is the major conduit of energy flow.\nHow many of the above are correct?",
   "options": [
    "Only one statement",
    "All four statements",
@@ -31183,7 +31183,7 @@
   "skill": "analysis",
   "difficulty": "hard",
   "expectedTimeSec": 100,
-  "question": "Given below are two statements:\nStatement I: The sarcomere lies between two successive Z lines.\nStatement II: The human skull has 29 bones.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+  "question": "Given below are two statements:\nStatement I: The sarcomere lies between two successive Z lines.\nStatement II: The human skull has 22 bones.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
   "options": [
    "Both Statement I and Statement II are incorrect",
    "Statement I is correct but Statement II is incorrect",
@@ -31513,7 +31513,7 @@
   "skill": "analysis",
   "difficulty": "hard",
   "expectedTimeSec": 100,
-  "question": "Which of the following statements are correct?\nA. In terrestrial ecosystems, the detritus food chain is the major conduit of energy flow.\nB. Detritus is the raw material for decomposition.\nC. Energy flow in an ecosystem is bidirectional.\nD. Grazing food chain is the major conduit of energy flow in an aquatic ecosystem.\nE. Productivity of the ocean is high because of large area.\nChoose the correct answer from the options given below:",
+  "question": "Which of the following statements are correct?\nA. In terrestrial ecosystems, the grazing food chain is the major conduit of energy flow.\nB. Detritus is the raw material for decomposition.\nC. Energy flow in an ecosystem is bidirectional.\nD. Grazing food chain is the major conduit of energy flow in an aquatic ecosystem.\nE. Productivity of the ocean is high because of large area.\nChoose the correct answer from the options given below:",
   "options": [
    "B only",
    "A and B only",
@@ -31723,7 +31723,7 @@
   "skill": "analysis",
   "difficulty": "hard",
   "expectedTimeSec": 100,
-  "question": "Given below are two statements:\nStatement I: Female frog has a bigger size than the male in general.\nStatement II: The cockroach heart is neurogenic.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+  "question": "Given below are two statements:\nStatement I: Female frog has a bigger size than the male in general.\nStatement II: Cockroach has a closed circulatory system.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
   "options": [
    "Statement I is incorrect but Statement II is correct",
    "Statement I is correct but Statement II is incorrect",
@@ -32173,7 +32173,7 @@
   "skill": "analysis",
   "difficulty": "easy",
   "expectedTimeSec": 45,
-  "question": "Which of the following statements are correct?\nA. The human skull has 29 bones.\nB. Smooth muscles have sarcomeres.\nC. The knee joint is a ball and socket joint.\nD. The sarcomere lies between two successive Z lines.\nE. Osteoarthritis is the inflammation of the synovial joint due to autoimmunity.\nChoose the correct answer from the options given below:",
+  "question": "Which of the following statements are correct?\nA. The human skull has 22 bones.\nB. Smooth muscles have sarcomeres.\nC. The knee joint is a ball and socket joint.\nD. The sarcomere lies between two successive Z lines.\nE. Osteoarthritis is the inflammation of the synovial joint due to autoimmunity.\nChoose the correct answer from the options given below:",
   "options": [
    "A and D only",
    "A, C, D and E only",
@@ -34543,7 +34543,7 @@
   "skill": "analysis",
   "difficulty": "hard",
   "expectedTimeSec": 100,
-  "question": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R).\nAssertion (A): DNA is negatively charged.\nReason (R): DNA fragments migrate towards the anode in electrophoresis.\nIn the light of the above statements, choose the correct answer from the options given below:",
+  "question": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R).\nAssertion (A): DNA fragments migrate towards the anode in electrophoresis.\nReason (R): DNA is negatively charged.\nIn the light of the above statements, choose the correct answer from the options given below:",
   "options": [
    "A is not correct but R is correct",
    "Both A and R are correct but R is NOT the correct explanation of A",
@@ -34753,7 +34753,7 @@
   "skill": "analysis",
   "difficulty": "medium",
   "expectedTimeSec": 70,
-  "question": "Which of the following statements are correct?\nA. Fructose is absorbed by facilitated diffusion.\nB. Enterokinase is secreted by the pancreas.\nC. Pepsin is secreted in an active form.\nD. Trypsin converts chymotrypsinogen to chymotrypsin.\nE. Mucus protects the stomach lining.\nChoose the correct answer from the options given below:",
+  "question": "Which of the following statements are correct?\nA. Fructose is absorbed by facilitated diffusion.\nB. Enterokinase is secreted by the pancreas.\nC. Pepsin is secreted in an active form.\nD. Trypsin converts pepsinogen to pepsin.\nE. Mucus protects the stomach lining.\nChoose the correct answer from the options given below:",
   "options": [
    "A and D only",
    "A and B only",
@@ -35533,12 +35533,12 @@
   "skill": "application",
   "difficulty": "easy",
   "expectedTimeSec": 45,
-  "question": "A bar magnet of magnetic moment 4 A m² is placed in a uniform magnetic field of 0.2 T with its axis making an angle of 90° with the field. The potential energy of the magnet is",
+  "question": "A bar magnet of magnetic moment 4 A m² is placed in a uniform magnetic field of 0.2 T with its axis making an angle of 60° with the field. The potential energy of the magnet is",
   "options": [
-   "-4.9 × 10⁻¹⁷ J",
-   "-9.8 × 10⁻¹⁷ J",
-   "4.9 × 10⁻¹⁷ J",
-   "-2.45 × 10⁻¹⁷ J"
+   "-0.4 J",
+   "-0.8 J",
+   "0.4 J",
+   "-0.2 J"
   ],
   "image": null,
   "imageStatus": null,
@@ -38503,7 +38503,7 @@
   "skill": "analysis",
   "difficulty": "hard",
   "expectedTimeSec": 100,
-  "question": "Consider the following statements:\nA. Monocot leaves are isobilateral.\nB. Dicot seeds always contain endosperm.\nC. The region of elongation lies below the region of maturation.\nD. The mustard flower is hypogynous.\nHow many of the above are correct?",
+  "question": "Consider the following statements:\nA. Monocot leaves are isobilateral.\nB. Dicot seeds always contain endosperm.\nC. Root hairs are present in the region of elongation.\nD. The mustard flower is hypogynous.\nHow many of the above are correct?",
   "options": [
    "Only three statements",
    "Only one statement",
@@ -46663,7 +46663,7 @@
   "skill": "recall",
   "difficulty": "easy",
   "expectedTimeSec": 45,
-  "question": "The notochord is absent in",
+  "question": "The notochord is never present at any stage of life in",
   "options": [
    "Cephalochordata",
    "Urochordata",
@@ -49453,7 +49453,7 @@
   "skill": "analysis",
   "difficulty": "medium",
   "expectedTimeSec": 70,
-  "question": "Which of the following statements are correct?\nA. Climax community remains stable as long as the environment is unchanged.\nB. In terrestrial ecosystems, the detritus food chain is the major conduit of energy flow.\nC. Productivity of the ocean is high because of large area.\nD. Energy flow in an ecosystem is bidirectional.\nE. Nutrient cycling is cyclic.\nChoose the correct answer from the options given below:",
+  "question": "Which of the following statements are correct?\nA. Climax community remains stable as long as the environment is unchanged.\nB. In terrestrial ecosystems, the grazing food chain is the major conduit of energy flow.\nC. Productivity of the ocean is high because of large area.\nD. Energy flow in an ecosystem is bidirectional.\nE. Nutrient cycling is cyclic.\nChoose the correct answer from the options given below:",
   "options": [
    "A and E only",
    "A, C, D and E only",
@@ -52813,7 +52813,7 @@
   "skill": "analysis",
   "difficulty": "medium",
   "expectedTimeSec": 70,
-  "question": "Which of the following statements are correct?\nA. Bone is a specialised connective tissue.\nB. The cockroach heart is neurogenic.\nC. Cockroach shows bilateral symmetry.\nD. Simple epithelium is made of multiple layers of cells.\nE. Frogs are poikilotherms.\nChoose the correct answer from the options given below:",
+  "question": "Which of the following statements are correct?\nA. Bone is a specialised connective tissue.\nB. Cockroach has a closed circulatory system.\nC. Cockroach shows bilateral symmetry.\nD. Simple epithelium is made of multiple layers of cells.\nE. Frogs are poikilotherms.\nChoose the correct answer from the options given below:",
   "options": [
    "A, C and E only",
    "A, B, C and E only",
@@ -53683,7 +53683,7 @@
   "skill": "analysis",
   "difficulty": "medium",
   "expectedTimeSec": 70,
-  "question": "Which of the following statements are correct?\nA. The human skull has 29 bones.\nB. Osteoarthritis is the inflammation of the synovial joint due to autoimmunity.\nC. The knee joint is a ball and socket joint.\nD. Rheumatoid arthritis is an autoimmune disorder.\nE. The H-zone disappears in fully contracted muscle.\nChoose the correct answer from the options given below:",
+  "question": "Which of the following statements are correct?\nA. The human skull has 22 bones.\nB. Osteoarthritis is the inflammation of the synovial joint due to autoimmunity.\nC. The knee joint is a ball and socket joint.\nD. Rheumatoid arthritis is an autoimmune disorder.\nE. The H-zone disappears in fully contracted muscle.\nChoose the correct answer from the options given below:",
   "options": [
    "A and E only",
    "A, D and E only",
@@ -62833,7 +62833,7 @@
   "skill": "analysis",
   "difficulty": "medium",
   "expectedTimeSec": 70,
-  "question": "Consider the following statements:\nA. The gametophyte of liverworts is thalloid.\nB. Red algae mainly occur in shallow waters.\nC. Selaginella and Salvinia are homosporous.\nD. Zygote in all bryophytes is haploid.\nHow many of the above are correct?",
+  "question": "Consider the following statements:\nA. The gametophyte of liverworts is thalloid.\nB. Red algae store their reserve food as mannitol.\nC. Selaginella and Salvinia are homosporous.\nD. Zygote in all bryophytes is haploid.\nHow many of the above are correct?",
   "options": [
    "Only three statements",
    "Only two statements",
@@ -66823,7 +66823,7 @@
   "skill": "analysis",
   "difficulty": "hard",
   "expectedTimeSec": 100,
-  "question": "Which of the following statements are correct?\nA. Enterokinase is secreted by the pancreas.\nB. The liver is the largest gland in the body.\nC. Pepsin is secreted in an active form.\nD. Fructose is absorbed by facilitated diffusion.\nE. Trypsin converts chymotrypsinogen to chymotrypsin.\nChoose the correct answer from the options given below:",
+  "question": "Which of the following statements are correct?\nA. Enterokinase is secreted by the pancreas.\nB. The liver is the largest gland in the body.\nC. Pepsin is secreted in an active form.\nD. Fructose is absorbed by facilitated diffusion.\nE. Trypsin converts pepsinogen to pepsin.\nChoose the correct answer from the options given below:",
   "options": [
    "C and D only",
    "B only",
@@ -70723,7 +70723,7 @@
   "skill": "analysis",
   "difficulty": "hard",
   "expectedTimeSec": 100,
-  "question": "Which of the following statements are correct?\nA. The cockroach heart is neurogenic.\nB. Female frog has a bigger size than the male in general.\nC. Bone is a specialised connective tissue.\nD. Simple epithelium is made of multiple layers of cells.\nE. Cuboidal epithelium forms the lining of PCT.\nChoose the correct answer from the options given below:",
+  "question": "Which of the following statements are correct?\nA. Cockroach has a closed circulatory system.\nB. Female frog has a bigger size than the male in general.\nC. Bone is a specialised connective tissue.\nD. Simple epithelium is made of multiple layers of cells.\nE. Cuboidal epithelium forms the lining of PCT.\nChoose the correct answer from the options given below:",
   "options": [
    "A, B, C and E only",
    "B, C and E only",
@@ -71023,7 +71023,7 @@
   "skill": "analysis",
   "difficulty": "medium",
   "expectedTimeSec": 70,
-  "question": "Consider the following statements:\nA. Pepsin is secreted in an active form.\nB. Fructose is absorbed by facilitated diffusion.\nC. Trypsin converts chymotrypsinogen to chymotrypsin.\nD. Enterokinase is secreted by the pancreas.\nHow many of the above are correct?",
+  "question": "Consider the following statements:\nA. Pepsin is secreted in an active form.\nB. Fructose is absorbed by facilitated diffusion.\nC. Trypsin converts pepsinogen to pepsin.\nD. Enterokinase is secreted by the pancreas.\nHow many of the above are correct?",
   "options": [
    "Only three statements",
    "Only two statements",
@@ -71323,7 +71323,7 @@
   "skill": "analysis",
   "difficulty": "easy",
   "expectedTimeSec": 45,
-  "question": "Given below are two statements:\nStatement I: In terrestrial ecosystems, the detritus food chain is the major conduit of energy flow.\nStatement II: Energy flow in an ecosystem is bidirectional.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+  "question": "Given below are two statements:\nStatement I: In terrestrial ecosystems, the grazing food chain is the major conduit of energy flow.\nStatement II: Energy flow in an ecosystem is bidirectional.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
   "options": [
    "Statement I is incorrect but Statement II is correct",
    "Both Statement I and Statement II are incorrect",
@@ -72013,7 +72013,7 @@
   "skill": "analysis",
   "difficulty": "medium",
   "expectedTimeSec": 70,
-  "question": "Consider the following statements:\nA. Mucus protects the stomach lining.\nB. Pepsin is secreted in an active form.\nC. Trypsin converts chymotrypsinogen to chymotrypsin.\nD. Enterokinase is secreted by the pancreas.\nHow many of the above are correct?",
+  "question": "Consider the following statements:\nA. Mucus protects the stomach lining.\nB. Pepsin is secreted in an active form.\nC. Trypsin converts pepsinogen to pepsin.\nD. Enterokinase is secreted by the pancreas.\nHow many of the above are correct?",
   "options": [
    "Only one statement",
    "Only two statements",
@@ -73333,7 +73333,7 @@
   "skill": "interpretation",
   "difficulty": "hard",
   "expectedTimeSec": 100,
-  "question": "In the figure of the molecular orbital energy-level diagram, the molecule with the electron configuration filled up to π*₂p with 2 electrons in each π*₂p (σ2p below π2p) is",
+  "question": "In the figure of the molecular orbital energy-level diagram, the molecule with the electron configuration filled up to π*₂p with 1 electron in each π*₂p (σ2p below π2p) is",
   "options": [
    "O₂ (paramagnetic)",
    "F₂",
@@ -73723,7 +73723,7 @@
   "skill": "analysis",
   "difficulty": "hard",
   "expectedTimeSec": 100,
-  "question": "Which of the following statements are correct?\nA. The gynoecium consists of carpels.\nB. The region of elongation lies below the region of maturation.\nC. In Cucurbitaceae, the ovary is inferior.\nD. Syncarpous gynoecium has free carpels.\nE. Dicot seeds always contain endosperm.\nChoose the correct answer from the options given below:",
+  "question": "Which of the following statements are correct?\nA. The gynoecium consists of carpels.\nB. Root hairs are present in the region of elongation.\nC. In Cucurbitaceae, the ovary is inferior.\nD. Syncarpous gynoecium has free carpels.\nE. Dicot seeds always contain endosperm.\nChoose the correct answer from the options given below:",
   "options": [
    "C and D only",
    "A and C only",
@@ -73903,7 +73903,7 @@
   "skill": "analysis",
   "difficulty": "medium",
   "expectedTimeSec": 70,
-  "question": "Consider the following statements:\nA. In terrestrial ecosystems, the detritus food chain is the major conduit of energy flow.\nB. Nutrient cycling is cyclic.\nC. Secondary succession is faster than primary succession.\nD. Grazing food chain is the major conduit of energy flow in an aquatic ecosystem.\nHow many of the above are correct?",
+  "question": "Consider the following statements:\nA. In terrestrial ecosystems, the grazing food chain is the major conduit of energy flow.\nB. Nutrient cycling is cyclic.\nC. Secondary succession is faster than primary succession.\nD. Grazing food chain is the major conduit of energy flow in an aquatic ecosystem.\nHow many of the above are correct?",
   "options": [
    "Only two statements",
    "All four statements",
@@ -74983,7 +74983,7 @@
   "skill": "analysis",
   "difficulty": "hard",
   "expectedTimeSec": 100,
-  "question": "Which of the following statements are correct?\nA. Monocot leaves are isobilateral.\nB. The vascular bundles of dicot stem are arranged in a ring.\nC. Dicot seeds always contain endosperm.\nD. In Cucurbitaceae, the ovary is inferior.\nE. The region of elongation lies below the region of maturation.\nChoose the correct answer from the options given below:",
+  "question": "Which of the following statements are correct?\nA. Monocot leaves are isobilateral.\nB. The vascular bundles of dicot stem are arranged in a ring.\nC. Dicot seeds always contain endosperm.\nD. In Cucurbitaceae, the ovary is inferior.\nE. Root hairs are present in the region of elongation.\nChoose the correct answer from the options given below:",
   "options": [
    "B and D only",
    "A, B and E only",
