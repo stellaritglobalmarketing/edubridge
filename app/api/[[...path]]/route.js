@@ -562,17 +562,22 @@ async function handleRoute(request, { params }) {
     }
 
     if (route === '/test/submit' && method === 'POST') {
-      const { examType, questions: clientQuestions, answers, timeTaken, userId, userName } = await request.json()
+      const { examType, mode = 'exam', questions: clientQuestions, answers, timeTaken, userId, userName } = await request.json()
       if (!clientQuestions?.length) return err('questions required')
       let questions = clientQuestions
+      let trapsFor = () => ''
       if (examType === 'neet') {
         // The browser never had the key: ignore any answer fields it sends and
         // fill them in here from Firestore (teacher fixes in questions/{id} win).
-        const { getNeetAnswerKey, getExplanations, explanationText } = await import('@/lib/neetAnswers')
+        const { getNeetAnswerKey, getExplanations, explanationText, labelOptions } = await import('@/lib/neetAnswers')
         let key
         try { key = await getNeetAnswerKey() } catch (e) { console.error('[submit] key', e?.message); return err('Grading is unavailable right now. Your answers are saved; please retry.', 503) }
         const ids = clientQuestions.map(q => String(q?.pyqId || q?.id || ''))
         const ex = await getExplanations(ids)
+        trapsFor = (i, chosen) => {
+          const w = (ex[ids[i]]?.wrong_options || []).find(o => Number(o.index) === Number(chosen))
+          return w ? labelOptions(w.trap || w.why_wrong || '') : ''
+        }
         questions = await Promise.all(clientQuestions.map(async (q, i) => {
           const { correctAnswer: _c, explanation: _e, acceptableAnswers: _a, tolerance: _t, ...rest } = q || {}
           const id = ids[i], ov = await reviewedOverride(id)
@@ -638,8 +643,36 @@ async function handleRoute(request, { params }) {
           answerChangeCount: Array.isArray(q._answerChanges) ? q._answerChanges.length : 0,
           answerChanges: Array.isArray(q._answerChanges) ? q._answerChanges.slice(0, 50) : [],
           attemptOrder: Number(q._attemptOrder) || null,
+          visited: q._visited !== false,
+          confidence: ['sure', 'unsure', 'guess'].includes(q._confidence) ? q._confidence : null,
+          answeredAtSec: Number.isFinite(Number(q._answeredAtSec)) && q._answeredAtSec !== null ? Number(q._answeredAtSec) : null,
         }
       })
+      // Cognitive labels + fact sheet (lib/cognitive.mjs), computed here on the server.
+      const cap = x => x ? String(x).charAt(0).toUpperCase() + String(x).slice(1) : ''
+      const { buildFactSheet, labelAnswer, LABEL_TEXT } = await import('@/lib/cognitive.mjs')
+      const cogAnswers = questions.map((q, i) => {
+        const m = telemetry[i], chosen = m.chosen
+        const changes = Array.isArray(q._answerChanges) ? q._answerChanges : []
+        const first = changes.length ? changes[0].from : chosen
+        return {
+          id: m.questionId, subject: cap(q.section || q.sectionId) || q.sectionName || q.subject || 'General', chapter: q.chapter || q.unit || q.topic || 'General',
+          status: chosen === null ? 'skipped' : m.correct ? 'correct' : 'wrong',
+          visited: m.visited || chosen !== null, timeSec: m.timeSpentSec, confidence: mode === 'practice' ? m.confidence : null,
+          firstChoiceCorrect: first !== null && first !== undefined && Number(first) === Number(q.correctAnswer),
+          changes: m.answerChangeCount, chosenIndex: typeof chosen === 'number' ? chosen : null,
+          ...(m.answeredAtSec !== null ? { answeredAtSec: m.answeredAtSec } : {}),
+        }
+      })
+      const factSheet = buildFactSheet(cogAnswers)
+      questions = questions.map((q, i) => {
+        const label = labelAnswer(cogAnswers[i])
+        const trap = cogAnswers[i].status === 'wrong' ? trapsFor(i, cogAnswers[i].chosenIndex) : ''
+        return { ...q, label, labelText: LABEL_TEXT[label] || '', ...(trap ? { trap } : {}) }
+      })
+      telemetry.forEach((m, i) => { m.label = questions[i].label; m.firstChoiceCorrect = cogAnswers[i].firstChoiceCorrect; m.status = cogAnswers[i].status; m.chapter = cogAnswers[i].chapter; m.subject = cogAnswers[i].subject })
+      record.mode = mode === 'practice' ? 'practice' : 'exam'
+      record.factSheet = factSheet
       // Full explanations are not stored in the test doc: POST /test/explanation serves them one at a time.
       const stored = questions
       if (enabled && db) {
@@ -672,10 +705,31 @@ async function handleRoute(request, { params }) {
       return ok({ testId, idx: Number(idx), explanation: studentExplanation(e, chosen) })
     }
 
+    // A student's past tests (summaries), newest first. Works on any device after login.
+    if (route === '/test/history' && method === 'GET') {
+      const uid = new URL(request.url).searchParams.get('uid')
+      if (!uid) return err('uid required')
+      const { db, enabled } = await getAdmin()
+      if (!enabled || !db) return ok({ tests: [] })
+      const snap = await db.collection('tests').where('userId', '==', uid).limit(200)
+        .select('examType', 'score', 'maxScore', 'totalQuestions', 'rawCorrect', 'rawWrong', 'rawAttempted', 'accuracy', 'completedAt', 'expectedRank', 'mode').get()
+      const tests = snap.docs.map(d => ({ id: d.id, ...d.data() })).sort((a, b) => String(b.completedAt).localeCompare(String(a.completedAt)))
+      return ok({ tests })
+    }
+
+    // One submitted test, only for the student who took it.
     if (route.startsWith('/test/results/') && method === 'GET') {
       const id = route.split('/').pop()
+      const uid = new URL(request.url).searchParams.get('uid') || null
       const { db, enabled } = await getAdmin()
-      if (enabled && db) { const snap = await db.collection('tests').doc(id).get(); if (snap.exists) return ok(snap.data()) }
+      if (enabled && db) {
+        const snap = await db.collection('tests').doc(id).get()
+        if (snap.exists) {
+          const { telemetry, ...t } = snap.data()
+          if ((t.userId || null) !== uid) return err('This is not your test.', 403)
+          return ok({ ...t, id })
+        }
+      }
       return err('not found', 404)
     }
     if (route === '/ai/expected-topics' && method === 'POST') {

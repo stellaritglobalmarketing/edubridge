@@ -29,3 +29,6 @@ EduBridge_Explanations_FINAL/
 explanations*.jsonl
 *_with_answers.pdf
 EduBridge_Client_Status_Report_*.pdf
+
+# Client source package (copied into lib/cognitive.mjs)
+EduBridge_Analytics_v1*/

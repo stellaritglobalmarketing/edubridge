@@ -53,7 +53,7 @@ export default function StudentDashboard() {
           <div className="mt-6 grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3">
             <HeroStat icon={Target} label="Exam" value={examLabel.split(' ')[0]} sub={examLabel !== examLabel.split(' ')[0] ? examLabel : (user.targetYear ? `Target ${user.targetYear}` : '')} />
             <HeroStat icon={Flame} label="Days preparing" value={daysPreparing || '—'} sub={`${user.studyHoursPerDay || 0} hrs/day`} />
-            <HeroStat icon={TrendingUp} label="Last score" value={lastTest ? `${lastTest.score}/${lastTest.totalQuestions}` : '—'} sub={lastTest ? new Date(lastTest.completedAt).toLocaleDateString() : 'Take a mock test'} />
+            <HeroStat icon={TrendingUp} label="Last score" value={lastTest ? `${lastTest.score}/${lastTest.maxScore || 720}` : '—'} sub={lastTest ? new Date(lastTest.completedAt).toLocaleDateString() : 'Take a mock test'} />
             <HeroStat icon={Trophy} gold label="Expected rank" value={lastTest?.expectedRank ? `${(lastTest.expectedRank.min/1000).toFixed(0)}k–${(lastTest.expectedRank.max/1000).toFixed(0)}k` : '—'} sub={lastTest?.expectedRank ? `of ${(lastTest.expectedRank.total/100000).toFixed(1)}L` : 'Predict yours'} />
           </div>
         </div>
@@ -62,10 +62,9 @@ export default function StudentDashboard() {
       <ReviseMistakes />
 
       {/* Quick actions + Unacademy */}
-      <div className={`grid sm:grid-cols-2 ${SHOW_COACHING ? 'lg:grid-cols-4' : 'lg:grid-cols-3'} gap-3 sm:gap-4`}>
-        <QuickAction href="/dashboard/previous-papers" icon={FileText} title="Previous Papers" body="Last 10 years’ PYQs." />
-        <QuickAction href="/dashboard/expected-questions" icon={Sparkles} title="Expected Questions" body="AI-generated likely questions." />
-        <QuickAction href="/dashboard/study-plan" icon={Calendar} title="Study Plan" body="30/60/90 day plan." />
+      <div className={`grid sm:grid-cols-2 ${SHOW_COACHING ? 'lg:grid-cols-3' : 'lg:grid-cols-2'} gap-3 sm:gap-4`}>
+        <QuickAction href="/dashboard/mock-test/neet" icon={FileText} title="Start test" body="Full NEET mock test, 180 questions." />
+        <QuickAction href="/dashboard/analysis" icon={TrendingUp} title="My results" body="Scores and solutions of your past tests." />
         {SHOW_COACHING && <Link href="/dashboard/unacademy" className="eb-card p-4 sm:p-5 ring-1 ring-gold-400/70 hover:-translate-y-0.5 hover:shadow-card-hover transition-all group">
           <div className="relative z-10 flex items-center gap-4">
             <div className="w-11 h-11 sm:w-12 sm:h-12 flex-shrink-0 rounded-xl bg-gradient-to-br from-gold-300 to-gold-500 flex items-center justify-center">

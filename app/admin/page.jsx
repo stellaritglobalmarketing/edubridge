@@ -66,7 +66,7 @@ export default function AdminPage() {
   const nav = [
     { id: 'dashboard', label: 'Dashboard', icon: IconGrid },
     { id: 'review', label: 'Questions', icon: IconList },
-    ...(isAdmin ? [{ id: 'add', label: 'Add question', icon: IconPlus }, { id: 'upload', label: 'Upload paper', icon: IconUpload }] : []),
+    ...(isAdmin ? [{ id: 'results', label: 'Student results', icon: IconChart }, { id: 'add', label: 'Add question', icon: IconPlus }, { id: 'upload', label: 'Upload paper', icon: IconUpload }] : []),
     { id: 'activity', label: 'Activity log', icon: IconClock },
   ]
   const go = t => { setTab(t); setNavOpen(false) }
@@ -115,6 +115,7 @@ export default function AdminPage() {
           {tab === 'review' && <Review api={api} isAdmin={isAdmin} />}
           {tab === 'add' && isAdmin && <AddQuestion api={api} />}
           {tab === 'upload' && isAdmin && <Upload api={api} />}
+          {tab === 'results' && isAdmin && <Results api={api} />}
           {tab === 'activity' && <Activity api={api} />}
         </main>
       </div>
@@ -746,6 +747,127 @@ function LogList({ log }) {
   )
 }
 
+// ───────────────────────── student results ─────────────────────────
+
+const fmtDate = iso => iso ? new Date(iso).toLocaleString('en-IN', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : ''
+const fmtMin = s => s ? Math.round(s / 60) + ' min' : '—'
+const who = t => t.student?.name || t.userName || (t.userId ? 'User ' + String(t.userId).slice(0, 6) : 'Guest')
+
+function Results({ api }) {
+  const [tests, setTests] = useState(null)
+  const [err, setErr] = useState('')
+  const [q, setQ] = useState('')
+  const [open, setOpen] = useState(null)
+  useEffect(() => { api('/results').then(r => setTests(r.tests)).catch(e => setErr(e.message)) }, [api])
+  const shown = useMemo(() => {
+    if (!tests) return []
+    const s = q.trim().toLowerCase()
+    return s ? tests.filter(t => [who(t), t.student?.phone, t.student?.email, t.userId, t.examType].join(' ').toLowerCase().includes(s)) : tests
+  }, [tests, q])
+  if (err) return <ErrorBox>{err}</ErrorBox>
+  if (!tests) return <Center><Spinner /></Center>
+  const students = new Set(tests.map(t => t.userId || t.id)).size
+  const avg = tests.length ? Math.round(tests.reduce((a, t) => a + (t.score || 0), 0) / tests.length) : 0
+  const best = tests.reduce((m, t) => Math.max(m, t.score || 0), 0)
+  const csv = () => {
+    const head = ['Student', 'Email', 'Phone', 'Exam', 'Score', 'Max', 'Correct', 'Wrong', 'Attempted', 'Accuracy %', 'Minutes', 'Date']
+    const rows = shown.map(t => [who(t), t.student?.email || '', t.student?.phone || '', t.examType, t.score, t.maxScore, t.rawCorrect, t.rawWrong, t.rawAttempted, t.accuracy, Math.round((t.timeTaken || 0) / 60), t.completedAt])
+    const text = [head, ...rows].map(r => r.map(c => '"' + String(c ?? '').replace(/"/g, '""') + '"').join(',')).join('\n')
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type: 'text/csv' })); a.download = 'edubridge-results.csv'; a.click()
+  }
+  return (
+    <div className="space-y-5">
+      <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
+        {[['Tests submitted', tests.length], ['Students', students], ['Average score', avg], ['Best score', best]].map(([l, v]) => (
+          <div key={l} className="rounded-xl border border-cream-300 bg-white p-4"><div className="text-xs text-gray-500">{l}</div><div className="mt-1 text-2xl font-bold tabular-nums">{v}</div></div>
+        ))}
+      </div>
+      <Card title={`${shown.length} test${shown.length === 1 ? '' : 's'}`} action={<div className="flex gap-2"><input value={q} onChange={e => setQ(e.target.value)} placeholder="Search name, email, phone" className={`${input} w-48`} /><button onClick={csv} className={btnGhost}>Download CSV</button></div>}>
+        {shown.length === 0 ? <Empty>No tests submitted yet.</Empty> : (
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm">
+              <thead><tr className="text-left text-xs text-gray-500 border-b border-cream-200">
+                <th className="py-2 pr-3 font-medium">Student</th><th className="py-2 pr-3 font-medium">Score</th><th className="py-2 pr-3 font-medium">Correct / Wrong / Skipped</th><th className="py-2 pr-3 font-medium">Accuracy</th><th className="py-2 pr-3 font-medium">Time</th><th className="py-2 pr-3 font-medium">Expected rank</th><th className="py-2 font-medium">Date</th>
+              </tr></thead>
+              <tbody className="divide-y divide-cream-200">
+                {shown.map(t => (
+                  <tr key={t.id} onClick={() => setOpen(t.id)} className="cursor-pointer hover:bg-cream-50">
+                    <td className="py-2.5 pr-3"><div className="font-semibold">{who(t)}</div><div className="text-xs text-gray-500">{t.student?.email || t.student?.phone || ''}</div></td>
+                    <td className="py-2.5 pr-3 font-bold tabular-nums">{t.score}<span className="font-normal text-gray-400"> / {t.maxScore}</span></td>
+                    <td className="py-2.5 pr-3 tabular-nums"><span className="text-forest-700">{t.rawCorrect}</span> / <span className="text-red-600">{t.rawWrong}</span> / <span className="text-gray-500">{(t.totalQuestions || 0) - (t.rawAttempted || 0)}</span></td>
+                    <td className="py-2.5 pr-3 tabular-nums">{t.accuracy ?? 0}%</td>
+                    <td className="py-2.5 pr-3 tabular-nums">{fmtMin(t.timeTaken)}</td>
+                    <td className="py-2.5 pr-3 tabular-nums text-xs">{t.expectedRank?.min ? `${Number(t.expectedRank.min).toLocaleString('en-IN')}–${Number(t.expectedRank.max).toLocaleString('en-IN')}` : '—'}</td>
+                    <td className="py-2.5 text-xs text-gray-500 whitespace-nowrap">{fmtDate(t.completedAt)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+      </Card>
+      {open && <ResultDrawer api={api} id={open} onClose={() => setOpen(null)} />}
+    </div>
+  )
+}
+
+function ResultDrawer({ api, id, onClose }) {
+  const [d, setD] = useState(null)
+  const [err, setErr] = useState('')
+  useEffect(() => { api('/result?id=' + encodeURIComponent(id)).then(setD).catch(e => setErr(e.message)) }, [api, id])
+  const t = d?.test
+  return (
+    <Drawer onClose={onClose}>
+      <div className="h-full flex flex-col">
+        <div className="flex items-center justify-between border-b border-cream-200 px-5 py-4">
+          <div><div className="font-bold">{t ? who(t) : 'Test'}</div><div className="text-xs text-gray-500">{t ? `${t.student?.email || t.student?.phone || ''} · ${fmtDate(t.completedAt)}` : ''}</div></div>
+          <button onClick={onClose} className={btnGhost}>Close</button>
+        </div>
+        <div className="flex-1 overflow-y-auto p-5 space-y-5">
+          {err && <ErrorBox>{err}</ErrorBox>}
+          {!d && !err && <Center><Spinner /></Center>}
+          {t && <>
+            <div className="grid grid-cols-3 gap-3">
+              {[['Score', `${t.score} / ${t.maxScore}`], ['Accuracy', (t.accuracy ?? 0) + '%'], ['Time', fmtMin(t.timeTaken)]].map(([l, v]) => (
+                <div key={l} className="rounded-lg bg-cream-50 border border-cream-200 p-3"><div className="text-xs text-gray-500">{l}</div><div className="font-bold tabular-nums">{v}</div></div>
+              ))}
+            </div>
+            {t.sectionScores && (
+              <div>
+                <div className="text-sm font-semibold mb-2">By subject</div>
+                <table className="w-full text-sm"><tbody className="divide-y divide-cream-200">
+                  {Object.entries(t.sectionScores).map(([sec, v]) => (
+                    <tr key={sec}><td className="py-1.5 capitalize">{sec}</td><td className="py-1.5 tabular-nums font-semibold">{v.score}</td><td className="py-1.5 tabular-nums text-xs text-gray-500">{v.correct} correct · {v.wrong} wrong · {v.unattempted} skipped</td></tr>
+                  ))}
+                </tbody></table>
+              </div>
+            )}
+            <div>
+              <div className="text-sm font-semibold mb-2">Questions reached ({d.rows.length})</div>
+              <table className="w-full text-xs">
+                <thead><tr className="text-left text-gray-500 border-b border-cream-200"><th className="py-1.5 pr-2 font-medium">#</th><th className="py-1.5 pr-2 font-medium">Question</th><th className="py-1.5 pr-2 font-medium">Chose</th><th className="py-1.5 pr-2 font-medium">Key</th><th className="py-1.5 pr-2 font-medium">Time</th><th className="py-1.5 pr-2 font-medium">Changes</th><th className="py-1.5 font-medium">Order</th></tr></thead>
+                <tbody className="divide-y divide-cream-100">
+                  {d.rows.map(r => (
+                    <tr key={r.n} className={r.result === 'correct' ? 'bg-forest-50/50' : r.result === 'wrong' ? 'bg-red-50/50' : ''}>
+                      <td className="py-1.5 pr-2 tabular-nums">{r.n}</td>
+                      <td className="py-1.5 pr-2"><span className="font-mono">{r.id}</span><div className="text-gray-500 capitalize">{r.section} · {r.topic}</div></td>
+                      <td className="py-1.5 pr-2 font-semibold">{r.chosen === null ? <span className="text-gray-400">—</span> : L[r.chosen]}</td>
+                      <td className="py-1.5 pr-2">{r.key === null ? '—' : L[r.key]}</td>
+                      <td className="py-1.5 pr-2 tabular-nums">{r.timeSec != null ? r.timeSec + 's' : '—'}</td>
+                      <td className="py-1.5 pr-2 tabular-nums">{r.changes || 0}</td>
+                      <td className="py-1.5 tabular-nums">{r.order ?? '—'}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </>}
+        </div>
+      </div>
+    </Drawer>
+  )
+}
+
 // ───────────────────────── small UI pieces ─────────────────────────
 
 function Card({ title, action, children, className = '' }) {
@@ -799,6 +921,7 @@ const IconPlus = svg(<><circle cx="12" cy="12" r="9" /><path d="M12 8v8M8 12h8" 
 const IconUpload = svg(<><path d="M12 16V4M7 9l5-5 5 5" /><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3" /></>)
 const IconClock = svg(<><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></>)
 const IconSearch = svg(<><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></>)
+const IconChart = svg(<><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" /></>)
 const IconMenu = svg(<path d="M4 6h16M4 12h16M4 18h16" />)
 
 // ───────────────────────── helpers ─────────────────────────

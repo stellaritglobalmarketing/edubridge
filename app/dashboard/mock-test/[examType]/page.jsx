@@ -222,6 +222,9 @@ export default function MockTestRunner() {
   const [activeSection, setActiveSection] = useState(0)
   const [idx, setIdx] = useState(0)
   const [answers, setAnswers] = useState({})
+  // Practice mode adds an optional confidence tap per question; exam mode is the real-exam screen.
+  const [practice, setPractice] = useState(false)
+  const [confidence, setConfidence] = useState({}) // question index -> 'sure' | 'unsure' | 'guess'
   const [visited, setVisited] = useState({})
   const [marked, setMarked] = useState({})
   const [secondsLeft, setSecondsLeft] = useState(7200)
@@ -239,6 +242,7 @@ const questionStartTimeRef = useRef(Date.now())
 const timesRef = useRef({})      // question index -> seconds on screen
 const changesRef = useRef({})    // question index -> [{ from, to }]
 const attemptOrderRef = useRef([]) // question indexes in the order first answered
+const answeredAtRef = useRef({}) // question index -> seconds since test start of the latest answer
 const enteredRef = useRef(null)  // { idx, at } for the question on screen
 const { t: tr } = useLang()
 const flushTime = () => {
@@ -394,7 +398,7 @@ const flushTime = () => {
     const timeTaken = Math.floor((Date.now() - startedAtRef.current) / 1000)
 
     const finalQuestions = questionsRef.current
-      .map((q, i) => (q ? { ...q, sectionId: q._sectionId || q.sectionId, _absoluteIndex: i, _timeSpent: Math.round(timesRef.current[i] || 0), _answerChanges: changesRef.current[i] || [], _attemptOrder: attemptOrderRef.current.indexOf(i) + 1 || null } : null))
+      .map((q, i) => (q ? { ...q, sectionId: q._sectionId || q.sectionId, _absoluteIndex: i, _timeSpent: Math.round(timesRef.current[i] || 0), _answerChanges: changesRef.current[i] || [], _attemptOrder: attemptOrderRef.current.indexOf(i) + 1 || null, _visited: !!visited[i], _confidence: practice ? (confidence[i] || null) : null, _answeredAtSec: answeredAtRef.current[i] ?? null } : null))
       .filter(Boolean)
     const finalAnswers = {}
     finalQuestions.forEach((q, newIdx) => {
@@ -402,7 +406,7 @@ const flushTime = () => {
       if (answers[origIdx] !== undefined) finalAnswers[newIdx] = answers[origIdx]
     })
 
-    const payload = { examType, questions: finalQuestions, answers: finalAnswers, timeTaken, userId: u?.uid, userName: u?.name }
+    const payload = { examType, mode: practice ? 'practice' : 'exam', questions: finalQuestions, answers: finalAnswers, timeTaken, userId: u?.uid, userName: u?.name }
     try { localStorage.setItem('edubridge_pending_submit', JSON.stringify({ payload, savedAt: Date.now(), test })) } catch {}
 
     const tryOnce = async () => {
@@ -431,7 +435,7 @@ const flushTime = () => {
     }
     setSubmitting(false); setPhase('running')
     toast.error('Could not submit. Your answers are saved locally — please retry when your connection is stable.')
-  }, [submitting, examType, test, answers, router])
+  }, [submitting, examType, test, answers, router, visited, practice, confidence])
 
   // Warn before closing/refreshing the tab mid-test (progress would be lost)
   useEffect(() => {
@@ -499,7 +503,7 @@ const flushTime = () => {
   // ── BRIEFING ───────────────────────────────────────────────────────────────
   if (phase === 'briefing' && test) {
     const b = getBriefing(examType)
-    const startNow = () => { startedAtRef.current = Date.now(); setPhase('running') }
+    const startNow = (asPractice = false) => { setPractice(asPractice); startedAtRef.current = Date.now(); setPhase('running') }
     return (
       <div className="-mt-8 -mx-4 min-h-[calc(100vh-4rem)] flex items-center justify-center px-4 py-10">
         <div className="w-full max-w-2xl">
@@ -530,8 +534,11 @@ const flushTime = () => {
                 <p className="text-cream-50 leading-relaxed">{b.tip}</p>
               </div>
               <div className="mt-7 flex items-center justify-between flex-wrap gap-3">
-                <div className="text-xs text-cream-300">Auto-start in <span className="font-extrabold text-gold-300 text-base">{briefingSecs}s</span></div>
-                <button onClick={startNow} className="eb-btn-gold px-7 py-3.5 text-base">Start Test <ChevronRight className="w-4 h-4" /></button>
+                <div className="text-xs text-cream-300">Exam mode auto-starts in <span className="font-extrabold text-gold-300 text-base">{briefingSecs}s</span><br /><span className="text-cream-300/70">Practice mode: tap how sure you are on each question.</span></div>
+                <div className="flex flex-wrap gap-2">
+                  <button onClick={() => startNow(true)} className="px-5 py-3.5 rounded-xl border border-gold-400/50 text-gold-200 font-bold text-sm hover:bg-white/5" title="Tap Sure / Not sure / Guess on each question">Practice mode</button>
+                  <button onClick={() => startNow(false)} className="eb-btn-gold px-7 py-3.5 text-base">Start Test <ChevronRight className="w-4 h-4" /></button>
+                </div>
               </div>
             </div>
           </div>
@@ -592,10 +599,12 @@ const flushTime = () => {
     const from = answers[idx]
     if (from !== undefined && from !== val) (changesRef.current[idx] ||= []).push({ from, to: val })
     if (!attemptOrderRef.current.includes(idx)) attemptOrderRef.current.push(idx)
+    answeredAtRef.current[idx] = Math.round((Date.now() - startedAtRef.current) / 1000)
     setAnswers(a => ({ ...a, [idx]: val }))
   }
   const clearAnswer = () => {
     if (answers[idx] !== undefined) (changesRef.current[idx] ||= []).push({ from: answers[idx], to: null })
+    delete answeredAtRef.current[idx]
     setAnswers(a => { const c = { ...a }; delete c[idx]; return c })
   }
   const goToIdx = (i) => setIdx(Math.max(0, Math.min(totalQuestions - 1, i)))
@@ -741,6 +750,7 @@ const flushTime = () => {
                       }
                       setNumericalInput(v)
                       if (v !== '' && !attemptOrderRef.current.includes(idx)) attemptOrderRef.current.push(idx)
+                      if (v !== '') answeredAtRef.current[idx] = Math.round((Date.now() - startedAtRef.current) / 1000)
                       setAnswers(a => ({ ...a, [idx]: v }))
                     }}
                     placeholder="e.g. 42 or 3.14"
@@ -761,6 +771,20 @@ const flushTime = () => {
                         </button>
                       )
                     })}
+                  </div>
+                )}
+                {practice && (
+                  <div className="mt-5">
+                    <p className="text-xs font-bold uppercase tracking-wider text-forest-700/60 mb-2">How sure are you? <span className="normal-case font-semibold tracking-normal">(optional)</span></p>
+                    <div className="flex flex-wrap gap-2">
+                      {[['sure', 'Sure'], ['unsure', 'Not sure'], ['guess', 'Guess']].map(([k, l]) => {
+                        const on = confidence[idx] === k
+                        return (
+                          <button key={k} onClick={() => setConfidence(c => { const n = { ...c }; if (on) delete n[idx]; else n[idx] = k; return n })}
+                            className={`h-9 px-4 rounded-full border-2 text-sm font-bold transition ${on ? 'border-forest-700 bg-forest-800 text-gold-300' : 'border-cream-300 bg-white text-forest-800 hover:border-gold-400'}`}>{l}</button>
+                        )
+                      })}
+                    </div>
                   </div>
                 )}
               </section>

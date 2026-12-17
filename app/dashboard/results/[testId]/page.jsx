@@ -7,7 +7,6 @@ import { toast } from 'sonner'
 import { Trophy, Clock, CheckCircle2, XCircle, Target, BookOpen, ArrowRight, Share2, Sparkles, Award, Bookmark, BookmarkCheck, Loader2, TrendingUp, AlertTriangle, Flame } from 'lucide-react'
 import { getTest, getTests, isBookmarked, toggleBookmark, EXAM_LABELS, getUser } from '@/lib/userStore'
 import { REASONS, buildReview, classifyReview } from '@/lib/failureReason'
-import ReasonSummary from '@/components/ReasonSummary'
 import { useLang } from '@/lib/i18n'
 import { ConversionEngine } from '@/components/conversion/ConversionEngine'
 import { SHOW_COACHING } from '@/lib/features'
@@ -27,7 +26,17 @@ export default function ResultsPage() {
   const [notFound, setNotFound] = useState(false)
 
   useEffect(() => {
-    const t = getTest(testId)
+    let off = false
+    ;(async () => {
+    let t = getTest(testId)
+    // Not in this browser (other device, or cleared): load it from the server.
+    if (!t || !t.questions) {
+      try {
+        const r = await fetch(`/api/test/results/${encodeURIComponent(testId)}?uid=${encodeURIComponent(getUser()?.uid || '')}`)
+        if (r.ok) { const d = await r.json(); t = { ...d, completedAt: d.completedAt ? new Date(d.completedAt).getTime() : Date.now() } }
+      } catch {}
+    }
+    if (off) return
     setTest(t)
     if (!t) { setNotFound(true); return }
     // Build topic-wise score for AI analysis
@@ -39,6 +48,8 @@ export default function ResultsPage() {
       .then(r => r.json()).then(setAnalysis).catch(()=>{}).finally(() => setAnalysisLoading(false))
     fetch('/api/test/forecast-questions', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ examType: t.examType, weakAreas: wrongTopics, count: 20 }) })
       .then(r => r.json()).then(d => setForecast(d.questions || [])).catch(()=>{}).finally(() => setForecastLoading(false))
+    })()
+    return () => { off = true }
   }, [testId])
 
   if (notFound) return (
@@ -118,11 +129,11 @@ export default function ResultsPage() {
         </div>
         <div className="relative z-10 mt-6 grid grid-cols-2 sm:flex gap-2 sm:gap-3">
           <button onClick={share} className="eb-btn-gold py-3 px-3 sm:px-6 text-sm justify-center"><Share2 className="w-4 h-4" /> Share</button>
-          <Link href="/dashboard/study-plan" className="inline-flex items-center justify-center gap-1.5 rounded-xl font-semibold px-3 sm:px-6 py-3 text-sm border-2 border-white/30 text-white bg-white/5 backdrop-blur hover:bg-white/10 whitespace-nowrap">Study plan <ArrowRight className="w-4 h-4" /></Link>
+          <Link href="/dashboard/analysis" className="inline-flex items-center justify-center gap-1.5 rounded-xl font-semibold px-3 sm:px-6 py-3 text-sm border-2 border-white/30 text-white bg-white/5 backdrop-blur hover:bg-white/10 whitespace-nowrap">My results <ArrowRight className="w-4 h-4" /></Link>
         </div>
       </div>
 
-      <ReasonSummary review={review} />
+      {test.factSheet && <FactSheet facts={test.factSheet} />}
 
       {/* SECTION 2 — EXPECTED RANK with spectrum bar */}
       <RankSpectrum rank={rank} examType={test.examType} score={test.score} maxScore={maxScore} />
@@ -269,7 +280,12 @@ export default function ResultsPage() {
                       })}
                     </div>
                   )}
-                  {r.reason && <p className="mt-3 text-sm p-3 rounded-lg bg-rose-50 border border-rose-200 text-rose-900"><b>{REASONS[r.reason][lang]}.</b> {lang === 'hi' ? REASONS[r.reason].fixHi : REASONS[r.reason].fixEn}</p>}
+                  {r.label && (
+                    <div className={`mt-3 text-sm p-3 rounded-lg border ${LABEL_TONE[r.label] || 'bg-cream-50 border-cream-300 text-forest-900'}`}>
+                      <p><b>{LABEL_NAME[r.label] || r.label}.</b> {r.labelText}</p>
+                      {r.trap && <p className="mt-1.5 text-xs opacity-90"><b>The trap in option {String.fromCharCode(65 + Number(r.studentAnswer))}:</b> {r.trap}</p>}
+                    </div>
+                  )}
                   {test.examType === 'neet'
                     ? <ExplanationPanel testId={test.id} idx={r.idx} />
                     : r.explanation && <p className="mt-3 text-sm text-forest-800 bg-gold-50 border border-gold-200 p-3 rounded-lg"><BookOpen className="w-3.5 h-3.5 inline mr-1 text-gold-600" /> {r.explanation}</p>}
@@ -634,6 +650,73 @@ function ExplanationPanel({ testId, idx }) {
           </>}
         </div>
       )}
+    </div>
+  )
+}
+
+// Names and colours for the cognitive labels computed on the server (lib/cognitive.mjs).
+const LABEL_NAME = {
+  mastered: 'Mastered', fragile: 'Fragile', lucky: 'Lucky', misconception: 'Misconception', rushed: 'Rushed',
+  struggled: 'Struggled', knowledge_gap: 'Knowledge gap', second_guessed: 'Second-guessed', avoided: 'Avoided', not_attempted: 'Not attempted',
+}
+const LABEL_TONE = {
+  mastered: 'bg-forest-50 border-forest-200 text-forest-900', fragile: 'bg-gold-50 border-gold-200 text-gold-900', lucky: 'bg-gold-50 border-gold-200 text-gold-900',
+  misconception: 'bg-rose-50 border-rose-200 text-rose-900', rushed: 'bg-rose-50 border-rose-200 text-rose-900', struggled: 'bg-rose-50 border-rose-200 text-rose-900',
+  knowledge_gap: 'bg-rose-50 border-rose-200 text-rose-900', second_guessed: 'bg-rose-50 border-rose-200 text-rose-900',
+  avoided: 'bg-cream-50 border-cream-300 text-forest-900', not_attempted: 'bg-cream-50 border-cream-300 text-forest-700',
+}
+
+// Fact sheet from the server: per chapter, weakest (most marks lost) first. No AI here.
+function FactSheet({ facts }) {
+  const [all, setAll] = useState(false)
+  const chapters = facts.chapters || []
+  const shown = all ? chapters : chapters.slice(0, 8)
+  const t = facts.timing || {}, lw = facts.lastWindow
+  const labels = Object.entries(facts.overall?.labels || {}).sort((a, b) => b[1] - a[1])
+  return (
+    <div className="eb-card p-5 sm:p-7">
+      <div className="flex items-start justify-between flex-wrap gap-3">
+        <div>
+          <h2 className="font-black text-xl sm:text-2xl text-forest-950">Where you lost marks</h2>
+          <p className="text-sm text-forest-700/70">Chapter by chapter, weakest first. You lost {facts.overall?.marksLost ?? 0} marks in the questions you reached.</p>
+        </div>
+      </div>
+      {labels.length > 0 && (
+        <div className="mt-4 flex flex-wrap gap-2">
+          {labels.map(([l, n]) => <span key={l} className={`text-xs font-bold px-2.5 py-1 rounded-full border ${LABEL_TONE[l] || ''}`}>{LABEL_NAME[l] || l} · {n}</span>)}
+        </div>
+      )}
+      <div className="mt-5 overflow-x-auto">
+        <table className="w-full text-sm">
+          <thead><tr className="text-left text-xs text-forest-700/60 border-b border-cream-300">
+            <th className="py-2 pr-3 font-bold">Chapter</th><th className="py-2 pr-3 font-bold">Marks lost</th><th className="py-2 pr-3 font-bold">Correct / Wrong / Skipped</th><th className="py-2 pr-3 font-bold">Accuracy</th><th className="py-2 font-bold">Main issue</th>
+          </tr></thead>
+          <tbody className="divide-y divide-cream-200">
+            {shown.map(c => (
+              <tr key={c.subject + c.chapter}>
+                <td className="py-2.5 pr-3"><div className="font-bold text-forest-950">{c.chapter}</div><div className="text-xs text-forest-700/60">{c.subject}</div></td>
+                <td className="py-2.5 pr-3 font-black text-rose-700 tabular-nums">{c.marksLost}</td>
+                <td className="py-2.5 pr-3 tabular-nums">{c.correct} / {c.wrong} / {c.skipped}</td>
+                <td className="py-2.5 pr-3 tabular-nums">{c.accuracy === null ? '—' : c.accuracy + '%'}{c.falseStrength && <span className="ml-1.5 text-[10px] font-bold text-gold-700">lucky?</span>}</td>
+                <td className="py-2.5">{c.dominantIssue ? <span className={`text-xs font-bold px-2 py-0.5 rounded-full border ${LABEL_TONE[c.dominantIssue] || ''}`}>{LABEL_NAME[c.dominantIssue]}</span> : <span className="text-xs text-forest-700/50">—</span>}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      {chapters.length > 8 && <button onClick={() => setAll(v => !v)} className="mt-3 text-sm font-bold text-forest-800 hover:text-forest-950">{all ? 'Show fewer' : `Show all ${chapters.length} chapters`}</button>}
+      <div className="mt-5 grid grid-cols-2 sm:grid-cols-4 gap-3 text-sm">
+        {[
+          ['Avg time / question', t.avgSecPerQuestion != null ? t.avgSecPerQuestion + 's' : '—'],
+          ['Over 2 minutes', t.overTwoMinutes ?? 0],
+          ['Wrong in under 20s', t.wrongUnderTwentySec ?? 0],
+          ['Changed right → wrong', t.answersChangedRightToWrong ?? 0],
+        ].map(([l, v]) => <div key={l} className="rounded-xl bg-cream-50 border border-cream-200 p-3"><div className="text-xs text-forest-700/60">{l}</div><div className="font-black text-forest-950 tabular-nums">{v}</div></div>)}
+      </div>
+      {lw && lw.lastWindowAttempts > 0 && (
+        <p className="mt-3 text-sm text-forest-800">Last 30 minutes: <b>{lw.lastWindowAccuracy ?? '—'}%</b> accuracy on {lw.lastWindowAttempts} answers{lw.earlierAccuracy !== null ? <>, compared with <b>{lw.earlierAccuracy}%</b> earlier</> : ''}.</p>
+      )}
+      {!facts.confidenceCaptured && <p className="mt-3 text-xs text-forest-700/60">Tip: take a test in Practice mode and tap Sure / Not sure / Guess, so the labels can tell real knowledge from guesses.</p>}
     </div>
   )
 }

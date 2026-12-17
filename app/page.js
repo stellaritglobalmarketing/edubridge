@@ -236,7 +236,7 @@ function ExamCards() {
 // ============================ HOW IT WORKS ============================
 function HowItWorks() {
   const steps = [
-    { n: '1', icon: GraduationCap, title: 'Pick your exam', body: 'Sign up free with your mobile number.' },
+    { n: '1', icon: GraduationCap, title: 'Create your account', body: 'Sign up free with your email. No forms to fill.' },
     { n: '2', icon: FileText, title: 'Take a full mock test', body: '180 NEET questions with the real timer, sections and marking.' },
     { n: '3', icon: BarChart3, title: 'See where you stand', body: 'Score, rank estimate, topic-wise report and every answer explained.' },
   ]
@@ -357,7 +357,7 @@ function FinalCTA() {
               </div>
               <div>
                 <h2 className="font-black tracking-tight text-forest-950 text-2xl sm:text-3xl">Try one full NEET mock test.</h2>
-                <p className="mt-1.5 text-forest-800/75 text-sm sm:text-base">Sign up with your mobile number and start in under a minute.</p>
+                <p className="mt-1.5 text-forest-800/75 text-sm sm:text-base">Sign up with your email and start in under a minute.</p>
                 <div className="mt-3 flex flex-wrap gap-2">
                   {['180 questions', '3 hours', '+4 / −1 marking', 'Free'].map(t => (
                     <span key={t} className="rounded-full bg-white border border-forest-100 px-3 py-1 text-xs font-bold text-forest-800">{t}</span>

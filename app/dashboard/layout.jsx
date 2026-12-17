@@ -5,7 +5,7 @@ import { usePathname, useRouter } from 'next/navigation'
 import { useEffect, useState } from 'react'
 import { HiOutlineAcademicCap as GraduationCap, HiOutlineSquares2X2 as LayoutDashboard, HiOutlineBookOpen as BookOpen, HiOutlineDocumentText as FileText, HiOutlineCalendarDays as Calendar, HiOutlineSparkles as Sparkles, HiOutlineArrowRightOnRectangle as LogOut, HiOutlineBars3 as Menu, HiOutlineXMark as X, HiOutlineChatBubbleLeftRight as MessageCircle, HiOutlineSignalSlash as WifiOff, HiOutlineChartBar as BarChart3, HiOutlineUser as User } from 'react-icons/hi2'
 import { TbBrain as Brain } from 'react-icons/tb'
-import { getUser, clearUser } from '@/lib/userStore'
+import { getUser, saveUser, clearUser } from '@/lib/userStore'
 import { useLang } from '@/lib/i18n'
 import { toast } from 'sonner'
 import { SHOW_COACHING } from '@/lib/features'
@@ -21,7 +21,8 @@ export default function DashboardLayout({ children }) {
   useEffect(() => {
     const u = getUser()
     if (!u) { toast.error('Please log in to continue'); router.push('/login'); return }
-    if (!u.examType) { toast.info('Please complete your profile first'); router.push('/onboarding'); return }
+    // Onboarding questions are switched off for now: everyone is a NEET student.
+    if (!u.examType) { u.examType = 'neet'; saveUser(u) }
     setUser(u)
   }, [router])
 
@@ -38,19 +39,16 @@ export default function DashboardLayout({ children }) {
 
   const nav = [
     { href: '/dashboard', label: 'Dashboard', icon: LayoutDashboard },
-    { href: '/dashboard/mock-test', label: 'Mock Test', icon: Brain },
-    { href: '/dashboard/doubt-solver', label: 'Doubt Solver', icon: MessageCircle },
-    { href: '/dashboard/previous-papers', label: 'Previous', icon: FileText },
-    { href: '/dashboard/expected-questions', label: 'Expected Qs', icon: Sparkles },
-    { href: '/dashboard/study-plan', label: 'Study Plan', icon: Calendar },
+    // For now only these two (other pages are hidden from the menu, not deleted).
+    { href: '/dashboard/mock-test/neet', label: 'Start test', icon: Brain },
+    { href: '/dashboard/analysis', label: 'My results', icon: BarChart3 },
     ...(SHOW_COACHING ? [{ href: '/dashboard/unacademy', label: 'Unacademy', icon: BookOpen }] : []),
   ]
 
   const bottomNav = [
     { href: '/dashboard', label: 'Home', icon: LayoutDashboard },
-    { href: '/dashboard/previous-papers', label: 'Practice', icon: FileText },
-    { href: '/dashboard/mock-test', label: 'Tests', icon: Brain },
-    { href: '/dashboard/analysis', label: 'Analysis', icon: BarChart3 },
+    { href: '/dashboard/mock-test/neet', label: 'Start test', icon: Brain },
+    { href: '/dashboard/analysis', label: 'My results', icon: BarChart3 },
     { href: '/dashboard/profile', label: 'Profile', icon: User },
   ]
   // Hidden during a test so a stray tap cannot leave it.
@@ -102,9 +100,9 @@ export default function DashboardLayout({ children }) {
       </header>
       <main className={`container mx-auto px-4 py-5 sm:py-8 ${inTest ? '' : 'pb-28 lg:pb-8'}`}>{children}</main>
       {!inTest && (
-        <nav aria-label="Main" className="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-white border-t border-cream-300 grid grid-cols-5" style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}>
+        <nav aria-label="Main" className="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-white border-t border-cream-300 grid grid-cols-4" style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}>
           {bottomNav.map(n => {
-            const active = n.href === '/dashboard' ? pathname === n.href : pathname?.startsWith(n.href) || (n.label === 'Analysis' && pathname?.startsWith('/dashboard/results'))
+            const active = n.href === '/dashboard' ? pathname === n.href : pathname?.startsWith(n.href) || (n.label === 'My results' && pathname?.startsWith('/dashboard/results'))
             return (
               <Link key={n.href} href={n.href} aria-current={active ? 'page' : undefined} className={`min-h-[60px] flex flex-col items-center justify-center gap-1 text-[11px] font-bold ${active ? 'text-forest-950 bg-gold-100' : 'text-forest-700'}`}>
                 <n.icon className="w-5 h-5" />{t(n.label)}

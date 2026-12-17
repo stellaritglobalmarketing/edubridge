@@ -24,7 +24,7 @@ async function handle(request, { params }) {
   const { path = [] } = await params
   const route = '/' + path.join('/')
   const method = request.method
-  const staff = await requireStaff(request, { adminOnly: ['/import', '/question/delete', '/question/create', '/paper/delete'].includes(route) })
+  const staff = await requireStaff(request, { adminOnly: ['/import', '/question/delete', '/question/create', '/paper/delete', '/results', '/result'].includes(route) })
   if (staff.error) return json({ error: staff.error }, staff.status)
   const { db, email, role } = staff
 
@@ -146,6 +146,43 @@ async function handle(request, { params }) {
     if (done) await b.commit()
     await db.collection('reviewLog').add({ questionId: `${done} questions`, by: email, action: 'bulk', reviewStatus, fields: [], at: FieldValue.serverTimestamp() })
     return json({ ok: true, done, skipped })
+  }
+
+  // Student test results (admin only). tests/{id} is written by /api/test/submit.
+  if (route === '/results' && method === 'GET') {
+    const snap = await db.collection('tests').orderBy('completedAt', 'desc').limit(500)
+      .select('userId', 'userName', 'examType', 'score', 'maxScore', 'rawCorrect', 'rawWrong', 'rawAttempted', 'accuracy', 'totalQuestions', 'timeTaken', 'completedAt', 'expectedRank').get()
+    const tests = snap.docs.map(d => ({ id: d.id, ...d.data() }))
+    const uids = [...new Set(tests.map(t => t.userId).filter(Boolean))]
+    const users = {}
+    for (let i = 0; i < uids.length; i += 300) {
+      const docs = await db.getAll(...uids.slice(i, i + 300).map(u => db.collection('users').doc(String(u))))
+      for (const u of docs) if (u.exists) { const x = u.data(); users[u.id] = { name: x.name || '', phone: x.phone || '', email: x.email || '', city: x.city || '' } }
+    }
+    return json({ tests: tests.map(t => ({ ...t, student: users[t.userId] || null })) })
+  }
+
+  // One test: section scores + every question the student saw (answer, key, time, changes).
+  if (route === '/result' && method === 'GET') {
+    const id = new URL(request.url).searchParams.get('id')
+    if (!id) return json({ error: 'id required' }, 400)
+    const snap = await db.collection('tests').doc(id).get()
+    if (!snap.exists) return json({ error: 'Test not found' }, 404)
+    const t = snap.data()
+    const u = t.userId ? await db.collection('users').doc(String(t.userId)).get() : null
+    const tel = t.telemetry || []
+    const rows = (t.questions || []).map((q, i) => {
+      const m = tel[i] || {}, a = (t.answers || {})[i]
+      const attempted = a !== undefined && a !== null && a !== ''
+      return {
+        n: i + 1, id: q.pyqId || q.id, section: q.sectionId || q.section || '', topic: q.topic || q.unit || '',
+        chosen: attempted ? Number(a) : null, key: q.correctAnswer ?? null,
+        result: !attempted ? 'skipped' : Number(a) === Number(q.correctAnswer) ? 'correct' : 'wrong',
+        timeSec: m.timeSpentSec ?? q._timeSpent ?? null, changes: m.answerChangeCount ?? (q._answerChanges || []).length, order: m.attemptOrder ?? q._attemptOrder ?? null,
+      }
+    })
+    const { questions, answers, telemetry, ...summary } = t
+    return json({ test: { id, ...summary, student: u?.exists ? u.data() : null }, rows })
   }
 
   // Recent activity (edits, approvals, rejections, uploads).
